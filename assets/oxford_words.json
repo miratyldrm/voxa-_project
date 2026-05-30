@@ -1,0 +1,11792 @@
+[
+  {
+    "eng": "Monday",
+    "tr": "pazartesi",
+    "level": "A1"
+  },
+  {
+    "eng": "able",
+    "tr": "yapabilmek",
+    "level": "A1"
+  },
+  {
+    "eng": "about",
+    "tr": "hakkında",
+    "level": "A1"
+  },
+  {
+    "eng": "above",
+    "tr": "üstünde",
+    "level": "A1"
+  },
+  {
+    "eng": "after",
+    "tr": "sonra",
+    "level": "A1"
+  },
+  {
+    "eng": "again",
+    "tr": "tekrar",
+    "level": "A1"
+  },
+  {
+    "eng": "age",
+    "tr": "yaş",
+    "level": "A1"
+  },
+  {
+    "eng": "ago",
+    "tr": "önce",
+    "level": "A1"
+  },
+  {
+    "eng": "air",
+    "tr": "hava",
+    "level": "A1"
+  },
+  {
+    "eng": "along",
+    "tr": "boyunca",
+    "level": "A1"
+  },
+  {
+    "eng": "also",
+    "tr": "ayrıca",
+    "level": "A1"
+  },
+  {
+    "eng": "always",
+    "tr": "her zaman",
+    "level": "A1"
+  },
+  {
+    "eng": "another",
+    "tr": "bir başka",
+    "level": "A1"
+  },
+  {
+    "eng": "answer",
+    "tr": "cevap",
+    "level": "A1"
+  },
+  {
+    "eng": "ant",
+    "tr": "karınca",
+    "level": "A1"
+  },
+  {
+    "eng": "any",
+    "tr": "herhangi",
+    "level": "A1"
+  },
+  {
+    "eng": "arm",
+    "tr": "kol",
+    "level": "A1"
+  },
+  {
+    "eng": "ask",
+    "tr": "sormak",
+    "level": "A1"
+  },
+  {
+    "eng": "aunt",
+    "tr": "teyze / hala",
+    "level": "A1"
+  },
+  {
+    "eng": "autumn",
+    "tr": "sonbahar",
+    "level": "A1"
+  },
+  {
+    "eng": "away",
+    "tr": "uzakta",
+    "level": "A1"
+  },
+  {
+    "eng": "baby",
+    "tr": "bebek",
+    "level": "A1"
+  },
+  {
+    "eng": "back",
+    "tr": "geri",
+    "level": "A1"
+  },
+  {
+    "eng": "bad",
+    "tr": "kötü",
+    "level": "A1"
+  },
+  {
+    "eng": "bag",
+    "tr": "çanta",
+    "level": "A1"
+  },
+  {
+    "eng": "ball",
+    "tr": "top",
+    "level": "A1"
+  },
+  {
+    "eng": "banana",
+    "tr": "muz",
+    "level": "A1"
+  },
+  {
+    "eng": "bathroom",
+    "tr": "banyo",
+    "level": "A1"
+  },
+  {
+    "eng": "bear",
+    "tr": "ayı",
+    "level": "A1"
+  },
+  {
+    "eng": "because",
+    "tr": "çünkü",
+    "level": "A1"
+  },
+  {
+    "eng": "become",
+    "tr": "olmak",
+    "level": "A1"
+  },
+  {
+    "eng": "bed",
+    "tr": "yatak",
+    "level": "A1"
+  },
+  {
+    "eng": "bedroom",
+    "tr": "yatak odası",
+    "level": "A1"
+  },
+  {
+    "eng": "bee",
+    "tr": "arı",
+    "level": "A1"
+  },
+  {
+    "eng": "beef",
+    "tr": "sığır eti",
+    "level": "A1"
+  },
+  {
+    "eng": "before",
+    "tr": "önce",
+    "level": "A1"
+  },
+  {
+    "eng": "behind",
+    "tr": "arkasında",
+    "level": "A1"
+  },
+  {
+    "eng": "below",
+    "tr": "aşağıda",
+    "level": "A1"
+  },
+  {
+    "eng": "between",
+    "tr": "arasında",
+    "level": "A1"
+  },
+  {
+    "eng": "bicycle",
+    "tr": "bisiklet",
+    "level": "A1"
+  },
+  {
+    "eng": "big",
+    "tr": "büyük",
+    "level": "A1"
+  },
+  {
+    "eng": "bird",
+    "tr": "kuş",
+    "level": "A1"
+  },
+  {
+    "eng": "black",
+    "tr": "siyah",
+    "level": "A1"
+  },
+  {
+    "eng": "blue",
+    "tr": "mavi",
+    "level": "A1"
+  },
+  {
+    "eng": "boat",
+    "tr": "tekne",
+    "level": "A1"
+  },
+  {
+    "eng": "body",
+    "tr": "vücut",
+    "level": "A1"
+  },
+  {
+    "eng": "book",
+    "tr": "kitap",
+    "level": "A1"
+  },
+  {
+    "eng": "bottle",
+    "tr": "şişe",
+    "level": "A1"
+  },
+  {
+    "eng": "box",
+    "tr": "kutu",
+    "level": "A1"
+  },
+  {
+    "eng": "boy",
+    "tr": "erkek çocuk",
+    "level": "A1"
+  },
+  {
+    "eng": "bread",
+    "tr": "ekmek",
+    "level": "A1"
+  },
+  {
+    "eng": "bridge",
+    "tr": "köprü",
+    "level": "A1"
+  },
+  {
+    "eng": "bring",
+    "tr": "getirmek",
+    "level": "A1"
+  },
+  {
+    "eng": "brother",
+    "tr": "erkek kardeş",
+    "level": "A1"
+  },
+  {
+    "eng": "brown",
+    "tr": "kahverengi",
+    "level": "A1"
+  },
+  {
+    "eng": "building",
+    "tr": "bina",
+    "level": "A1"
+  },
+  {
+    "eng": "bus",
+    "tr": "otobüs",
+    "level": "A1"
+  },
+  {
+    "eng": "butter",
+    "tr": "tereyağı",
+    "level": "A1"
+  },
+  {
+    "eng": "butterfly",
+    "tr": "kelebek",
+    "level": "A1"
+  },
+  {
+    "eng": "buy",
+    "tr": "satın almak",
+    "level": "A1"
+  },
+  {
+    "eng": "café",
+    "tr": "kafe",
+    "level": "A1"
+  },
+  {
+    "eng": "cake",
+    "tr": "pasta",
+    "level": "A1"
+  },
+  {
+    "eng": "call",
+    "tr": "aramak",
+    "level": "A1"
+  },
+  {
+    "eng": "car",
+    "tr": "araba",
+    "level": "A1"
+  },
+  {
+    "eng": "card",
+    "tr": "kart",
+    "level": "A1"
+  },
+  {
+    "eng": "carrot",
+    "tr": "havuç",
+    "level": "A1"
+  },
+  {
+    "eng": "carry",
+    "tr": "taşımak",
+    "level": "A1"
+  },
+  {
+    "eng": "cat",
+    "tr": "kedi",
+    "level": "A1"
+  },
+  {
+    "eng": "centre",
+    "tr": "merkez",
+    "level": "A1"
+  },
+  {
+    "eng": "chair",
+    "tr": "sandalye",
+    "level": "A1"
+  },
+  {
+    "eng": "cheap",
+    "tr": "ucuz",
+    "level": "A1"
+  },
+  {
+    "eng": "cheese",
+    "tr": "peynir",
+    "level": "A1"
+  },
+  {
+    "eng": "chicken",
+    "tr": "tavuk",
+    "level": "A1"
+  },
+  {
+    "eng": "child",
+    "tr": "çocuk",
+    "level": "A1"
+  },
+  {
+    "eng": "cinema",
+    "tr": "sinema",
+    "level": "A1"
+  },
+  {
+    "eng": "city",
+    "tr": "şehir",
+    "level": "A1"
+  },
+  {
+    "eng": "class",
+    "tr": "sınıf",
+    "level": "A1"
+  },
+  {
+    "eng": "clock",
+    "tr": "saat",
+    "level": "A1"
+  },
+  {
+    "eng": "close",
+    "tr": "kapatmak/yakın",
+    "level": "A1"
+  },
+  {
+    "eng": "clothes",
+    "tr": "kıyafetler",
+    "level": "A1"
+  },
+  {
+    "eng": "cloud",
+    "tr": "bulut",
+    "level": "A1"
+  },
+  {
+    "eng": "coffee",
+    "tr": "kahve",
+    "level": "A1"
+  },
+  {
+    "eng": "cold",
+    "tr": "soğuk",
+    "level": "A1"
+  },
+  {
+    "eng": "colour",
+    "tr": "renk",
+    "level": "A1"
+  },
+  {
+    "eng": "come",
+    "tr": "gelmek",
+    "level": "A1"
+  },
+  {
+    "eng": "cook",
+    "tr": "pişirmek",
+    "level": "A1"
+  },
+  {
+    "eng": "cool",
+    "tr": "serin/harika",
+    "level": "A1"
+  },
+  {
+    "eng": "country",
+    "tr": "ülke",
+    "level": "A1"
+  },
+  {
+    "eng": "cow",
+    "tr": "inek",
+    "level": "A1"
+  },
+  {
+    "eng": "cross",
+    "tr": "geçmek",
+    "level": "A1"
+  },
+  {
+    "eng": "cry",
+    "tr": "ağlamak",
+    "level": "A1"
+  },
+  {
+    "eng": "cup",
+    "tr": "fincan",
+    "level": "A1"
+  },
+  {
+    "eng": "cupboard",
+    "tr": "dolap",
+    "level": "A1"
+  },
+  {
+    "eng": "cut",
+    "tr": "kesmek",
+    "level": "A1"
+  },
+  {
+    "eng": "dance",
+    "tr": "dans etmek",
+    "level": "A1"
+  },
+  {
+    "eng": "dark",
+    "tr": "karanlık",
+    "level": "A1"
+  },
+  {
+    "eng": "daughter",
+    "tr": "kız çocuk",
+    "level": "A1"
+  },
+  {
+    "eng": "day",
+    "tr": "gün",
+    "level": "A1"
+  },
+  {
+    "eng": "desk",
+    "tr": "sıra",
+    "level": "A1"
+  },
+  {
+    "eng": "dirty",
+    "tr": "kirli",
+    "level": "A1"
+  },
+  {
+    "eng": "dog",
+    "tr": "köpek",
+    "level": "A1"
+  },
+  {
+    "eng": "door",
+    "tr": "kapı",
+    "level": "A1"
+  },
+  {
+    "eng": "down",
+    "tr": "aşağı",
+    "level": "A1"
+  },
+  {
+    "eng": "draw",
+    "tr": "çizmek",
+    "level": "A1"
+  },
+  {
+    "eng": "dress",
+    "tr": "elbise",
+    "level": "A1"
+  },
+  {
+    "eng": "drink",
+    "tr": "içmek",
+    "level": "A1"
+  },
+  {
+    "eng": "drive",
+    "tr": "sürmek",
+    "level": "A1"
+  },
+  {
+    "eng": "duck",
+    "tr": "ördek",
+    "level": "A1"
+  },
+  {
+    "eng": "ear",
+    "tr": "kulak",
+    "level": "A1"
+  },
+  {
+    "eng": "earth",
+    "tr": "dünya",
+    "level": "A1"
+  },
+  {
+    "eng": "east",
+    "tr": "doğu",
+    "level": "A1"
+  },
+  {
+    "eng": "eat",
+    "tr": "yemek",
+    "level": "A1"
+  },
+  {
+    "eng": "egg",
+    "tr": "yumurta",
+    "level": "A1"
+  },
+  {
+    "eng": "else",
+    "tr": "başka",
+    "level": "A1"
+  },
+  {
+    "eng": "end",
+    "tr": "son",
+    "level": "A1"
+  },
+  {
+    "eng": "evening",
+    "tr": "akşam",
+    "level": "A1"
+  },
+  {
+    "eng": "every",
+    "tr": "her",
+    "level": "A1"
+  },
+  {
+    "eng": "eye",
+    "tr": "göz",
+    "level": "A1"
+  },
+  {
+    "eng": "face",
+    "tr": "yüz",
+    "level": "A1"
+  },
+  {
+    "eng": "family",
+    "tr": "aile",
+    "level": "A1"
+  },
+  {
+    "eng": "fast",
+    "tr": "hızlı",
+    "level": "A1"
+  },
+  {
+    "eng": "father",
+    "tr": "baba",
+    "level": "A1"
+  },
+  {
+    "eng": "favourite",
+    "tr": "en sevilen",
+    "level": "A1"
+  },
+  {
+    "eng": "feel",
+    "tr": "hissetmek",
+    "level": "A1"
+  },
+  {
+    "eng": "field",
+    "tr": "tarla",
+    "level": "A1"
+  },
+  {
+    "eng": "find",
+    "tr": "bulmak",
+    "level": "A1"
+  },
+  {
+    "eng": "fire",
+    "tr": "ateş",
+    "level": "A1"
+  },
+  {
+    "eng": "first",
+    "tr": "ilk",
+    "level": "A1"
+  },
+  {
+    "eng": "fish",
+    "tr": "balık",
+    "level": "A1"
+  },
+  {
+    "eng": "flower",
+    "tr": "çiçek",
+    "level": "A1"
+  },
+  {
+    "eng": "fly",
+    "tr": "uçmak",
+    "level": "A1"
+  },
+  {
+    "eng": "food",
+    "tr": "yemek",
+    "level": "A1"
+  },
+  {
+    "eng": "foot",
+    "tr": "ayak",
+    "level": "A1"
+  },
+  {
+    "eng": "fork",
+    "tr": "çatal",
+    "level": "A1"
+  },
+  {
+    "eng": "friend",
+    "tr": "arkadaş",
+    "level": "A1"
+  },
+  {
+    "eng": "fruit",
+    "tr": "meyve",
+    "level": "A1"
+  },
+  {
+    "eng": "full",
+    "tr": "dolu",
+    "level": "A1"
+  },
+  {
+    "eng": "fun",
+    "tr": "eğlence",
+    "level": "A1"
+  },
+  {
+    "eng": "game",
+    "tr": "oyun",
+    "level": "A1"
+  },
+  {
+    "eng": "garden",
+    "tr": "bahçe",
+    "level": "A1"
+  },
+  {
+    "eng": "get",
+    "tr": "almak",
+    "level": "A1"
+  },
+  {
+    "eng": "girl",
+    "tr": "kız",
+    "level": "A1"
+  },
+  {
+    "eng": "give",
+    "tr": "vermek",
+    "level": "A1"
+  },
+  {
+    "eng": "glass",
+    "tr": "bardak",
+    "level": "A1"
+  },
+  {
+    "eng": "glasses",
+    "tr": "gözlük",
+    "level": "A1"
+  },
+  {
+    "eng": "glove",
+    "tr": "eldiven",
+    "level": "A1"
+  },
+  {
+    "eng": "go",
+    "tr": "gitmek",
+    "level": "A1"
+  },
+  {
+    "eng": "gold",
+    "tr": "altın",
+    "level": "A1"
+  },
+  {
+    "eng": "good",
+    "tr": "iyi",
+    "level": "A1"
+  },
+  {
+    "eng": "grape",
+    "tr": "üzüm",
+    "level": "A1"
+  },
+  {
+    "eng": "grass",
+    "tr": "çimen",
+    "level": "A1"
+  },
+  {
+    "eng": "great",
+    "tr": "harika",
+    "level": "A1"
+  },
+  {
+    "eng": "green",
+    "tr": "yeşil",
+    "level": "A1"
+  },
+  {
+    "eng": "grey",
+    "tr": "gri",
+    "level": "A1"
+  },
+  {
+    "eng": "ground",
+    "tr": "yer/zemin",
+    "level": "A1"
+  },
+  {
+    "eng": "guitar",
+    "tr": "gitar",
+    "level": "A1"
+  },
+  {
+    "eng": "hair",
+    "tr": "saç",
+    "level": "A1"
+  },
+  {
+    "eng": "half",
+    "tr": "yarım",
+    "level": "A1"
+  },
+  {
+    "eng": "hand",
+    "tr": "el",
+    "level": "A1"
+  },
+  {
+    "eng": "happen",
+    "tr": "olmak",
+    "level": "A1"
+  },
+  {
+    "eng": "happy",
+    "tr": "mutlu",
+    "level": "A1"
+  },
+  {
+    "eng": "hard",
+    "tr": "zor/sert",
+    "level": "A1"
+  },
+  {
+    "eng": "hat",
+    "tr": "şapka",
+    "level": "A1"
+  },
+  {
+    "eng": "have",
+    "tr": "sahip olmak",
+    "level": "A1"
+  },
+  {
+    "eng": "head",
+    "tr": "baş",
+    "level": "A1"
+  },
+  {
+    "eng": "hello",
+    "tr": "merhaba",
+    "level": "A1"
+  },
+  {
+    "eng": "help",
+    "tr": "yardım",
+    "level": "A1"
+  },
+  {
+    "eng": "here",
+    "tr": "burada",
+    "level": "A1"
+  },
+  {
+    "eng": "high",
+    "tr": "yüksek",
+    "level": "A1"
+  },
+  {
+    "eng": "hill",
+    "tr": "tepe",
+    "level": "A1"
+  },
+  {
+    "eng": "hit",
+    "tr": "vurmak",
+    "level": "A1"
+  },
+  {
+    "eng": "home",
+    "tr": "ev",
+    "level": "A1"
+  },
+  {
+    "eng": "horse",
+    "tr": "at",
+    "level": "A1"
+  },
+  {
+    "eng": "hot",
+    "tr": "sıcak",
+    "level": "A1"
+  },
+  {
+    "eng": "house",
+    "tr": "ev",
+    "level": "A1"
+  },
+  {
+    "eng": "hundred",
+    "tr": "yüz",
+    "level": "A1"
+  },
+  {
+    "eng": "hungry",
+    "tr": "aç",
+    "level": "A1"
+  },
+  {
+    "eng": "husband",
+    "tr": "koca",
+    "level": "A1"
+  },
+  {
+    "eng": "ice",
+    "tr": "buz",
+    "level": "A1"
+  },
+  {
+    "eng": "ill",
+    "tr": "hasta",
+    "level": "A1"
+  },
+  {
+    "eng": "inside",
+    "tr": "içeride",
+    "level": "A1"
+  },
+  {
+    "eng": "interesting",
+    "tr": "ilginç",
+    "level": "A1"
+  },
+  {
+    "eng": "jacket",
+    "tr": "ceket",
+    "level": "A1"
+  },
+  {
+    "eng": "job",
+    "tr": "iş",
+    "level": "A1"
+  },
+  {
+    "eng": "juice",
+    "tr": "meyve suyu",
+    "level": "A1"
+  },
+  {
+    "eng": "jump",
+    "tr": "atlamak",
+    "level": "A1"
+  },
+  {
+    "eng": "key",
+    "tr": "anahtar",
+    "level": "A1"
+  },
+  {
+    "eng": "kind",
+    "tr": "nazik/çeşit",
+    "level": "A1"
+  },
+  {
+    "eng": "knife",
+    "tr": "bıçak",
+    "level": "A1"
+  },
+  {
+    "eng": "know",
+    "tr": "bilmek",
+    "level": "A1"
+  },
+  {
+    "eng": "lake",
+    "tr": "göl",
+    "level": "A1"
+  },
+  {
+    "eng": "lamp",
+    "tr": "lamba",
+    "level": "A1"
+  },
+  {
+    "eng": "large",
+    "tr": "büyük",
+    "level": "A1"
+  },
+  {
+    "eng": "last",
+    "tr": "son",
+    "level": "A1"
+  },
+  {
+    "eng": "late",
+    "tr": "geç",
+    "level": "A1"
+  },
+  {
+    "eng": "laugh",
+    "tr": "gülmek",
+    "level": "A1"
+  },
+  {
+    "eng": "leaf",
+    "tr": "yaprak",
+    "level": "A1"
+  },
+  {
+    "eng": "learn",
+    "tr": "öğrenmek",
+    "level": "A1"
+  },
+  {
+    "eng": "leave",
+    "tr": "ayrılmak",
+    "level": "A1"
+  },
+  {
+    "eng": "left",
+    "tr": "sol",
+    "level": "A1"
+  },
+  {
+    "eng": "leg",
+    "tr": "bacak",
+    "level": "A1"
+  },
+  {
+    "eng": "lemon",
+    "tr": "limon",
+    "level": "A1"
+  },
+  {
+    "eng": "lesson",
+    "tr": "ders",
+    "level": "A1"
+  },
+  {
+    "eng": "like",
+    "tr": "sevmek",
+    "level": "A1"
+  },
+  {
+    "eng": "lion",
+    "tr": "aslan",
+    "level": "A1"
+  },
+  {
+    "eng": "little",
+    "tr": "küçük",
+    "level": "A1"
+  },
+  {
+    "eng": "live",
+    "tr": "yaşamak",
+    "level": "A1"
+  },
+  {
+    "eng": "long",
+    "tr": "uzun",
+    "level": "A1"
+  },
+  {
+    "eng": "look",
+    "tr": "bakmak",
+    "level": "A1"
+  },
+  {
+    "eng": "love",
+    "tr": "sevgi",
+    "level": "A1"
+  },
+  {
+    "eng": "low",
+    "tr": "alçak",
+    "level": "A1"
+  },
+  {
+    "eng": "make",
+    "tr": "yapmak",
+    "level": "A1"
+  },
+  {
+    "eng": "man",
+    "tr": "adam",
+    "level": "A1"
+  },
+  {
+    "eng": "many",
+    "tr": "çok",
+    "level": "A1"
+  },
+  {
+    "eng": "map",
+    "tr": "harita",
+    "level": "A1"
+  },
+  {
+    "eng": "market",
+    "tr": "pazar",
+    "level": "A1"
+  },
+  {
+    "eng": "maybe",
+    "tr": "belki",
+    "level": "A1"
+  },
+  {
+    "eng": "meat",
+    "tr": "et",
+    "level": "A1"
+  },
+  {
+    "eng": "meet",
+    "tr": "tanışmak",
+    "level": "A1"
+  },
+  {
+    "eng": "milk",
+    "tr": "süt",
+    "level": "A1"
+  },
+  {
+    "eng": "mind",
+    "tr": "akıl",
+    "level": "A1"
+  },
+  {
+    "eng": "mirror",
+    "tr": "ayna",
+    "level": "A1"
+  },
+  {
+    "eng": "miss",
+    "tr": "özlemek",
+    "level": "A1"
+  },
+  {
+    "eng": "mobile",
+    "tr": "cep telefonu",
+    "level": "A1"
+  },
+  {
+    "eng": "money",
+    "tr": "para",
+    "level": "A1"
+  },
+  {
+    "eng": "month",
+    "tr": "ay",
+    "level": "A1"
+  },
+  {
+    "eng": "moon",
+    "tr": "ay",
+    "level": "A1"
+  },
+  {
+    "eng": "morning",
+    "tr": "sabah",
+    "level": "A1"
+  },
+  {
+    "eng": "mother",
+    "tr": "anne",
+    "level": "A1"
+  },
+  {
+    "eng": "mouse",
+    "tr": "fare",
+    "level": "A1"
+  },
+  {
+    "eng": "mouth",
+    "tr": "ağız",
+    "level": "A1"
+  },
+  {
+    "eng": "move",
+    "tr": "hareket etmek",
+    "level": "A1"
+  },
+  {
+    "eng": "much",
+    "tr": "çok",
+    "level": "A1"
+  },
+  {
+    "eng": "music",
+    "tr": "müzik",
+    "level": "A1"
+  },
+  {
+    "eng": "name",
+    "tr": "isim",
+    "level": "A1"
+  },
+  {
+    "eng": "near",
+    "tr": "yakın",
+    "level": "A1"
+  },
+  {
+    "eng": "need",
+    "tr": "ihtiyaç duymak",
+    "level": "A1"
+  },
+  {
+    "eng": "new",
+    "tr": "yeni",
+    "level": "A1"
+  },
+  {
+    "eng": "next",
+    "tr": "sonraki",
+    "level": "A1"
+  },
+  {
+    "eng": "nice",
+    "tr": "hoş",
+    "level": "A1"
+  },
+  {
+    "eng": "night",
+    "tr": "gece",
+    "level": "A1"
+  },
+  {
+    "eng": "nine",
+    "tr": "dokuz",
+    "level": "A1"
+  },
+  {
+    "eng": "no",
+    "tr": "hayır",
+    "level": "A1"
+  },
+  {
+    "eng": "north",
+    "tr": "kuzey",
+    "level": "A1"
+  },
+  {
+    "eng": "nose",
+    "tr": "burun",
+    "level": "A1"
+  },
+  {
+    "eng": "notebook",
+    "tr": "defter",
+    "level": "A1"
+  },
+  {
+    "eng": "now",
+    "tr": "şimdi",
+    "level": "A1"
+  },
+  {
+    "eng": "number",
+    "tr": "numara",
+    "level": "A1"
+  },
+  {
+    "eng": "often",
+    "tr": "sık sık",
+    "level": "A1"
+  },
+  {
+    "eng": "old",
+    "tr": "yaşlı",
+    "level": "A1"
+  },
+  {
+    "eng": "one",
+    "tr": "bir",
+    "level": "A1"
+  },
+  {
+    "eng": "onion",
+    "tr": "soğan",
+    "level": "A1"
+  },
+  {
+    "eng": "only",
+    "tr": "sadece",
+    "level": "A1"
+  },
+  {
+    "eng": "open",
+    "tr": "açmak",
+    "level": "A1"
+  },
+  {
+    "eng": "orange",
+    "tr": "turuncu",
+    "level": "A1"
+  },
+  {
+    "eng": "other",
+    "tr": "diğer",
+    "level": "A1"
+  },
+  {
+    "eng": "our",
+    "tr": "bizim",
+    "level": "A1"
+  },
+  {
+    "eng": "outside",
+    "tr": "dışarıda",
+    "level": "A1"
+  },
+  {
+    "eng": "page",
+    "tr": "sayfa",
+    "level": "A1"
+  },
+  {
+    "eng": "paint",
+    "tr": "boyamak",
+    "level": "A1"
+  },
+  {
+    "eng": "paper",
+    "tr": "kağıt",
+    "level": "A1"
+  },
+  {
+    "eng": "parents",
+    "tr": "ebeveynler",
+    "level": "A1"
+  },
+  {
+    "eng": "park",
+    "tr": "park",
+    "level": "A1"
+  },
+  {
+    "eng": "party",
+    "tr": "parti",
+    "level": "A1"
+  },
+  {
+    "eng": "pasta",
+    "tr": "makarna",
+    "level": "A1"
+  },
+  {
+    "eng": "pen",
+    "tr": "kalem",
+    "level": "A1"
+  },
+  {
+    "eng": "pet",
+    "tr": "evcil hayvan",
+    "level": "A1"
+  },
+  {
+    "eng": "phone",
+    "tr": "telefon",
+    "level": "A1"
+  },
+  {
+    "eng": "photo",
+    "tr": "fotoğraf",
+    "level": "A1"
+  },
+  {
+    "eng": "piano",
+    "tr": "piyano",
+    "level": "A1"
+  },
+  {
+    "eng": "picture",
+    "tr": "resim",
+    "level": "A1"
+  },
+  {
+    "eng": "pig",
+    "tr": "domuz",
+    "level": "A1"
+  },
+  {
+    "eng": "pink",
+    "tr": "pembe",
+    "level": "A1"
+  },
+  {
+    "eng": "pizza",
+    "tr": "pizza",
+    "level": "A1"
+  },
+  {
+    "eng": "place",
+    "tr": "yer",
+    "level": "A1"
+  },
+  {
+    "eng": "plant",
+    "tr": "bitki",
+    "level": "A1"
+  },
+  {
+    "eng": "plate",
+    "tr": "tabak",
+    "level": "A1"
+  },
+  {
+    "eng": "play",
+    "tr": "oynamak",
+    "level": "A1"
+  },
+  {
+    "eng": "please",
+    "tr": "lütfen",
+    "level": "A1"
+  },
+  {
+    "eng": "pocket",
+    "tr": "cep",
+    "level": "A1"
+  },
+  {
+    "eng": "police",
+    "tr": "polis",
+    "level": "A1"
+  },
+  {
+    "eng": "pool",
+    "tr": "havuz",
+    "level": "A1"
+  },
+  {
+    "eng": "poor",
+    "tr": "fakir",
+    "level": "A1"
+  },
+  {
+    "eng": "pork",
+    "tr": "domuz eti",
+    "level": "A1"
+  },
+  {
+    "eng": "post",
+    "tr": "posta",
+    "level": "A1"
+  },
+  {
+    "eng": "potato",
+    "tr": "patates",
+    "level": "A1"
+  },
+  {
+    "eng": "purple",
+    "tr": "mor",
+    "level": "A1"
+  },
+  {
+    "eng": "put",
+    "tr": "koymak",
+    "level": "A1"
+  },
+  {
+    "eng": "rabbit",
+    "tr": "tavşan",
+    "level": "A1"
+  },
+  {
+    "eng": "rain",
+    "tr": "yağmur",
+    "level": "A1"
+  },
+  {
+    "eng": "read",
+    "tr": "okumak",
+    "level": "A1"
+  },
+  {
+    "eng": "ready",
+    "tr": "hazır",
+    "level": "A1"
+  },
+  {
+    "eng": "really",
+    "tr": "gerçekten",
+    "level": "A1"
+  },
+  {
+    "eng": "red",
+    "tr": "kırmızı",
+    "level": "A1"
+  },
+  {
+    "eng": "rice",
+    "tr": "pirinç",
+    "level": "A1"
+  },
+  {
+    "eng": "rich",
+    "tr": "zengin",
+    "level": "A1"
+  },
+  {
+    "eng": "ride",
+    "tr": "binmek",
+    "level": "A1"
+  },
+  {
+    "eng": "right",
+    "tr": "sağ/doğru",
+    "level": "A1"
+  },
+  {
+    "eng": "river",
+    "tr": "nehir",
+    "level": "A1"
+  },
+  {
+    "eng": "road",
+    "tr": "yol",
+    "level": "A1"
+  },
+  {
+    "eng": "rock",
+    "tr": "kaya",
+    "level": "A1"
+  },
+  {
+    "eng": "roof",
+    "tr": "çatı",
+    "level": "A1"
+  },
+  {
+    "eng": "room",
+    "tr": "oda",
+    "level": "A1"
+  },
+  {
+    "eng": "round",
+    "tr": "yuvarlak",
+    "level": "A1"
+  },
+  {
+    "eng": "ruler",
+    "tr": "cetvel",
+    "level": "A1"
+  },
+  {
+    "eng": "run",
+    "tr": "koşmak",
+    "level": "A1"
+  },
+  {
+    "eng": "sad",
+    "tr": "üzgün",
+    "level": "A1"
+  },
+  {
+    "eng": "salt",
+    "tr": "tuz",
+    "level": "A1"
+  },
+  {
+    "eng": "same",
+    "tr": "aynı",
+    "level": "A1"
+  },
+  {
+    "eng": "sand",
+    "tr": "kum",
+    "level": "A1"
+  },
+  {
+    "eng": "say",
+    "tr": "söylemek",
+    "level": "A1"
+  },
+  {
+    "eng": "scared",
+    "tr": "korkmuş",
+    "level": "A1"
+  },
+  {
+    "eng": "school",
+    "tr": "okul",
+    "level": "A1"
+  },
+  {
+    "eng": "sea",
+    "tr": "deniz",
+    "level": "A1"
+  },
+  {
+    "eng": "second",
+    "tr": "saniye",
+    "level": "A1"
+  },
+  {
+    "eng": "see",
+    "tr": "görmek",
+    "level": "A1"
+  },
+  {
+    "eng": "sell",
+    "tr": "satmak",
+    "level": "A1"
+  },
+  {
+    "eng": "send",
+    "tr": "göndermek",
+    "level": "A1"
+  },
+  {
+    "eng": "shark",
+    "tr": "köpekbalığı",
+    "level": "A1"
+  },
+  {
+    "eng": "sheep",
+    "tr": "koyun",
+    "level": "A1"
+  },
+  {
+    "eng": "shoe",
+    "tr": "ayakkabı",
+    "level": "A1"
+  },
+  {
+    "eng": "shop",
+    "tr": "mağaza",
+    "level": "A1"
+  },
+  {
+    "eng": "short",
+    "tr": "kısa",
+    "level": "A1"
+  },
+  {
+    "eng": "shower",
+    "tr": "duş",
+    "level": "A1"
+  },
+  {
+    "eng": "silver",
+    "tr": "gümüş",
+    "level": "A1"
+  },
+  {
+    "eng": "sing",
+    "tr": "şarkı söylemek",
+    "level": "A1"
+  },
+  {
+    "eng": "sister",
+    "tr": "kız kardeş",
+    "level": "A1"
+  },
+  {
+    "eng": "sit",
+    "tr": "oturmak",
+    "level": "A1"
+  },
+  {
+    "eng": "six",
+    "tr": "altı",
+    "level": "A1"
+  },
+  {
+    "eng": "skin",
+    "tr": "deri",
+    "level": "A1"
+  },
+  {
+    "eng": "sky",
+    "tr": "gökyüzü",
+    "level": "A1"
+  },
+  {
+    "eng": "sleep",
+    "tr": "uyumak",
+    "level": "A1"
+  },
+  {
+    "eng": "slow",
+    "tr": "yavaş",
+    "level": "A1"
+  },
+  {
+    "eng": "small",
+    "tr": "küçük",
+    "level": "A1"
+  },
+  {
+    "eng": "snake",
+    "tr": "yılan",
+    "level": "A1"
+  },
+  {
+    "eng": "snow",
+    "tr": "kar",
+    "level": "A1"
+  },
+  {
+    "eng": "sock",
+    "tr": "çorap",
+    "level": "A1"
+  },
+  {
+    "eng": "sofa",
+    "tr": "kanepe",
+    "level": "A1"
+  },
+  {
+    "eng": "some",
+    "tr": "bazı",
+    "level": "A1"
+  },
+  {
+    "eng": "sometimes",
+    "tr": "bazen",
+    "level": "A1"
+  },
+  {
+    "eng": "son",
+    "tr": "oğul",
+    "level": "A1"
+  },
+  {
+    "eng": "sorry",
+    "tr": "özür dilerim",
+    "level": "A1"
+  },
+  {
+    "eng": "soup",
+    "tr": "çorba",
+    "level": "A1"
+  },
+  {
+    "eng": "south",
+    "tr": "güney",
+    "level": "A1"
+  },
+  {
+    "eng": "speak",
+    "tr": "konuşmak",
+    "level": "A1"
+  },
+  {
+    "eng": "spoon",
+    "tr": "kaşık",
+    "level": "A1"
+  },
+  {
+    "eng": "sport",
+    "tr": "spor",
+    "level": "A1"
+  },
+  {
+    "eng": "spring",
+    "tr": "bahar",
+    "level": "A1"
+  },
+  {
+    "eng": "stairs",
+    "tr": "merdiven",
+    "level": "A1"
+  },
+  {
+    "eng": "stand",
+    "tr": "ayakta durmak",
+    "level": "A1"
+  },
+  {
+    "eng": "star",
+    "tr": "yıldız",
+    "level": "A1"
+  },
+  {
+    "eng": "start",
+    "tr": "başlamak",
+    "level": "A1"
+  },
+  {
+    "eng": "stay",
+    "tr": "kalmak",
+    "level": "A1"
+  },
+  {
+    "eng": "stop",
+    "tr": "durmak",
+    "level": "A1"
+  },
+  {
+    "eng": "store",
+    "tr": "mağaza",
+    "level": "A1"
+  },
+  {
+    "eng": "street",
+    "tr": "sokak",
+    "level": "A1"
+  },
+  {
+    "eng": "strong",
+    "tr": "güçlü",
+    "level": "A1"
+  },
+  {
+    "eng": "study",
+    "tr": "çalışmak",
+    "level": "A1"
+  },
+  {
+    "eng": "sugar",
+    "tr": "şeker",
+    "level": "A1"
+  },
+  {
+    "eng": "suitcase",
+    "tr": "valiz",
+    "level": "A1"
+  },
+  {
+    "eng": "sun",
+    "tr": "güneş",
+    "level": "A1"
+  },
+  {
+    "eng": "supermarket",
+    "tr": "süpermarket",
+    "level": "A1"
+  },
+  {
+    "eng": "sweater",
+    "tr": "kazak",
+    "level": "A1"
+  },
+  {
+    "eng": "swim",
+    "tr": "yüzmek",
+    "level": "A1"
+  },
+  {
+    "eng": "table",
+    "tr": "masa",
+    "level": "A1"
+  },
+  {
+    "eng": "take",
+    "tr": "almak",
+    "level": "A1"
+  },
+  {
+    "eng": "talk",
+    "tr": "konuşmak",
+    "level": "A1"
+  },
+  {
+    "eng": "tall",
+    "tr": "uzun boylu",
+    "level": "A1"
+  },
+  {
+    "eng": "taxi",
+    "tr": "taksi",
+    "level": "A1"
+  },
+  {
+    "eng": "teach",
+    "tr": "öğretmek",
+    "level": "A1"
+  },
+  {
+    "eng": "teacher",
+    "tr": "öğretmen",
+    "level": "A1"
+  },
+  {
+    "eng": "ten",
+    "tr": "on",
+    "level": "A1"
+  },
+  {
+    "eng": "tennis",
+    "tr": "tenis",
+    "level": "A1"
+  },
+  {
+    "eng": "thank",
+    "tr": "teşekkür etmek",
+    "level": "A1"
+  },
+  {
+    "eng": "there",
+    "tr": "orada",
+    "level": "A1"
+  },
+  {
+    "eng": "thin",
+    "tr": "ince",
+    "level": "A1"
+  },
+  {
+    "eng": "thing",
+    "tr": "şey",
+    "level": "A1"
+  },
+  {
+    "eng": "think",
+    "tr": "düşünmek",
+    "level": "A1"
+  },
+  {
+    "eng": "thirsty",
+    "tr": "susuz",
+    "level": "A1"
+  },
+  {
+    "eng": "thousand",
+    "tr": "bin",
+    "level": "A1"
+  },
+  {
+    "eng": "three",
+    "tr": "üç",
+    "level": "A1"
+  },
+  {
+    "eng": "throw",
+    "tr": "fırlatmak",
+    "level": "A1"
+  },
+  {
+    "eng": "time",
+    "tr": "zaman",
+    "level": "A1"
+  },
+  {
+    "eng": "tired",
+    "tr": "yorgun",
+    "level": "A1"
+  },
+  {
+    "eng": "today",
+    "tr": "bugün",
+    "level": "A1"
+  },
+  {
+    "eng": "tomato",
+    "tr": "domates",
+    "level": "A1"
+  },
+  {
+    "eng": "tomorrow",
+    "tr": "yarın",
+    "level": "A1"
+  },
+  {
+    "eng": "touch",
+    "tr": "dokunmak",
+    "level": "A1"
+  },
+  {
+    "eng": "town",
+    "tr": "kasaba",
+    "level": "A1"
+  },
+  {
+    "eng": "toy",
+    "tr": "oyuncak",
+    "level": "A1"
+  },
+  {
+    "eng": "train",
+    "tr": "tren",
+    "level": "A1"
+  },
+  {
+    "eng": "tree",
+    "tr": "ağaç",
+    "level": "A1"
+  },
+  {
+    "eng": "trousers",
+    "tr": "pantolon",
+    "level": "A1"
+  },
+  {
+    "eng": "try",
+    "tr": "denemek",
+    "level": "A1"
+  },
+  {
+    "eng": "turn",
+    "tr": "dönmek",
+    "level": "A1"
+  },
+  {
+    "eng": "two",
+    "tr": "iki",
+    "level": "A1"
+  },
+  {
+    "eng": "ugly",
+    "tr": "çirkin",
+    "level": "A1"
+  },
+  {
+    "eng": "umbrella",
+    "tr": "şemsiye",
+    "level": "A1"
+  },
+  {
+    "eng": "uncle",
+    "tr": "amca / dayı",
+    "level": "A1"
+  },
+  {
+    "eng": "under",
+    "tr": "altında",
+    "level": "A1"
+  },
+  {
+    "eng": "understand",
+    "tr": "anlamak",
+    "level": "A1"
+  },
+  {
+    "eng": "use",
+    "tr": "kullanmak",
+    "level": "A1"
+  },
+  {
+    "eng": "vegetable",
+    "tr": "sebze",
+    "level": "A1"
+  },
+  {
+    "eng": "very",
+    "tr": "çok",
+    "level": "A1"
+  },
+  {
+    "eng": "walk",
+    "tr": "yürümek",
+    "level": "A1"
+  },
+  {
+    "eng": "wall",
+    "tr": "duvar",
+    "level": "A1"
+  },
+  {
+    "eng": "want",
+    "tr": "istemek",
+    "level": "A1"
+  },
+  {
+    "eng": "warm",
+    "tr": "sıcak",
+    "level": "A1"
+  },
+  {
+    "eng": "watch",
+    "tr": "izlemek",
+    "level": "A1"
+  },
+  {
+    "eng": "water",
+    "tr": "su",
+    "level": "A1"
+  },
+  {
+    "eng": "wear",
+    "tr": "giymek",
+    "level": "A1"
+  },
+  {
+    "eng": "week",
+    "tr": "hafta",
+    "level": "A1"
+  },
+  {
+    "eng": "west",
+    "tr": "batı",
+    "level": "A1"
+  },
+  {
+    "eng": "white",
+    "tr": "beyaz",
+    "level": "A1"
+  },
+  {
+    "eng": "wide",
+    "tr": "geniş",
+    "level": "A1"
+  },
+  {
+    "eng": "wife",
+    "tr": "eş",
+    "level": "A1"
+  },
+  {
+    "eng": "wind",
+    "tr": "rüzgar",
+    "level": "A1"
+  },
+  {
+    "eng": "window",
+    "tr": "pencere",
+    "level": "A1"
+  },
+  {
+    "eng": "wing",
+    "tr": "kanat",
+    "level": "A1"
+  },
+  {
+    "eng": "winter",
+    "tr": "kış",
+    "level": "A1"
+  },
+  {
+    "eng": "woman",
+    "tr": "kadın",
+    "level": "A1"
+  },
+  {
+    "eng": "wonderful",
+    "tr": "harika",
+    "level": "A1"
+  },
+  {
+    "eng": "word",
+    "tr": "kelime",
+    "level": "A1"
+  },
+  {
+    "eng": "work",
+    "tr": "çalışmak",
+    "level": "A1"
+  },
+  {
+    "eng": "world",
+    "tr": "dünya",
+    "level": "A1"
+  },
+  {
+    "eng": "write",
+    "tr": "yazmak",
+    "level": "A1"
+  },
+  {
+    "eng": "wrong",
+    "tr": "yanlış",
+    "level": "A1"
+  },
+  {
+    "eng": "year",
+    "tr": "yıl",
+    "level": "A1"
+  },
+  {
+    "eng": "yellow",
+    "tr": "sarı",
+    "level": "A1"
+  },
+  {
+    "eng": "yes",
+    "tr": "evet",
+    "level": "A1"
+  },
+  {
+    "eng": "young",
+    "tr": "genç",
+    "level": "A1"
+  },
+  {
+    "eng": "zebra",
+    "tr": "zebra",
+    "level": "A1"
+  },
+  {
+    "eng": "zoo",
+    "tr": "hayvanat bahçesi",
+    "level": "A1"
+  },
+  {
+    "eng": "ability",
+    "tr": "yetenek",
+    "level": "A2"
+  },
+  {
+    "eng": "abroad",
+    "tr": "yurt dışı",
+    "level": "A2"
+  },
+  {
+    "eng": "accept",
+    "tr": "kabul etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "accident",
+    "tr": "kaza",
+    "level": "A2"
+  },
+  {
+    "eng": "account",
+    "tr": "hesap",
+    "level": "A2"
+  },
+  {
+    "eng": "ache",
+    "tr": "ağrı",
+    "level": "A2"
+  },
+  {
+    "eng": "achieve",
+    "tr": "başarmak",
+    "level": "A2"
+  },
+  {
+    "eng": "active",
+    "tr": "aktif",
+    "level": "A2"
+  },
+  {
+    "eng": "activity",
+    "tr": "aktivite",
+    "level": "A2"
+  },
+  {
+    "eng": "actually",
+    "tr": "aslında",
+    "level": "A2"
+  },
+  {
+    "eng": "address",
+    "tr": "adres",
+    "level": "A2"
+  },
+  {
+    "eng": "adult",
+    "tr": "yetişkin",
+    "level": "A2"
+  },
+  {
+    "eng": "advertisement",
+    "tr": "reklam",
+    "level": "A2"
+  },
+  {
+    "eng": "advice",
+    "tr": "tavsiye",
+    "level": "A2"
+  },
+  {
+    "eng": "afraid",
+    "tr": "korkmak",
+    "level": "A2"
+  },
+  {
+    "eng": "afternoon",
+    "tr": "öğleden sonra",
+    "level": "A2"
+  },
+  {
+    "eng": "afterwards",
+    "tr": "sonradan",
+    "level": "A2"
+  },
+  {
+    "eng": "against",
+    "tr": "karşı",
+    "level": "A2"
+  },
+  {
+    "eng": "agree",
+    "tr": "katılmak",
+    "level": "A2"
+  },
+  {
+    "eng": "airline",
+    "tr": "havayolu",
+    "level": "A2"
+  },
+  {
+    "eng": "airport",
+    "tr": "havalimanı",
+    "level": "A2"
+  },
+  {
+    "eng": "alarm",
+    "tr": "alarm",
+    "level": "A2"
+  },
+  {
+    "eng": "album",
+    "tr": "albüm",
+    "level": "A2"
+  },
+  {
+    "eng": "alive",
+    "tr": "canlı",
+    "level": "A2"
+  },
+  {
+    "eng": "allow",
+    "tr": "izin vermek",
+    "level": "A2"
+  },
+  {
+    "eng": "almost",
+    "tr": "neredeyse",
+    "level": "A2"
+  },
+  {
+    "eng": "alone",
+    "tr": "yalnız",
+    "level": "A2"
+  },
+  {
+    "eng": "alphabet",
+    "tr": "alfabe",
+    "level": "A2"
+  },
+  {
+    "eng": "already",
+    "tr": "zaten",
+    "level": "A2"
+  },
+  {
+    "eng": "although",
+    "tr": "her ne kadar",
+    "level": "A2"
+  },
+  {
+    "eng": "amazing",
+    "tr": "şaşırtıcı",
+    "level": "A2"
+  },
+  {
+    "eng": "ambulance",
+    "tr": "ambulans",
+    "level": "A2"
+  },
+  {
+    "eng": "anger",
+    "tr": "öfke",
+    "level": "A2"
+  },
+  {
+    "eng": "angry",
+    "tr": "kızgın",
+    "level": "A2"
+  },
+  {
+    "eng": "animal",
+    "tr": "hayvan",
+    "level": "A2"
+  },
+  {
+    "eng": "announce",
+    "tr": "duyurmak",
+    "level": "A2"
+  },
+  {
+    "eng": "apart",
+    "tr": "ayrı",
+    "level": "A2"
+  },
+  {
+    "eng": "apartment",
+    "tr": "apartman dairesi",
+    "level": "A2"
+  },
+  {
+    "eng": "apologize",
+    "tr": "özür dilemek",
+    "level": "A2"
+  },
+  {
+    "eng": "appear",
+    "tr": "görünmek",
+    "level": "A2"
+  },
+  {
+    "eng": "apple",
+    "tr": "elma",
+    "level": "A2"
+  },
+  {
+    "eng": "apply",
+    "tr": "başvurmak",
+    "level": "A2"
+  },
+  {
+    "eng": "appointment",
+    "tr": "randevu",
+    "level": "A2"
+  },
+  {
+    "eng": "approach",
+    "tr": "yaklaşmak",
+    "level": "A2"
+  },
+  {
+    "eng": "architect",
+    "tr": "mimar",
+    "level": "A2"
+  },
+  {
+    "eng": "area",
+    "tr": "alan",
+    "level": "A2"
+  },
+  {
+    "eng": "around",
+    "tr": "etrafında",
+    "level": "A2"
+  },
+  {
+    "eng": "arrive",
+    "tr": "varmak",
+    "level": "A2"
+  },
+  {
+    "eng": "art",
+    "tr": "sanat",
+    "level": "A2"
+  },
+  {
+    "eng": "article",
+    "tr": "makale",
+    "level": "A2"
+  },
+  {
+    "eng": "artist",
+    "tr": "sanatçı",
+    "level": "A2"
+  },
+  {
+    "eng": "asleep",
+    "tr": "uykuda",
+    "level": "A2"
+  },
+  {
+    "eng": "assistant",
+    "tr": "asistan",
+    "level": "A2"
+  },
+  {
+    "eng": "athlete",
+    "tr": "sporcu",
+    "level": "A2"
+  },
+  {
+    "eng": "attend",
+    "tr": "katılmak",
+    "level": "A2"
+  },
+  {
+    "eng": "attention",
+    "tr": "dikkat",
+    "level": "A2"
+  },
+  {
+    "eng": "audience",
+    "tr": "seyirci",
+    "level": "A2"
+  },
+  {
+    "eng": "author",
+    "tr": "yazar",
+    "level": "A2"
+  },
+  {
+    "eng": "available",
+    "tr": "mevcut",
+    "level": "A2"
+  },
+  {
+    "eng": "award",
+    "tr": "ödül",
+    "level": "A2"
+  },
+  {
+    "eng": "awful",
+    "tr": "berbat",
+    "level": "A2"
+  },
+  {
+    "eng": "badly",
+    "tr": "kötü şekilde",
+    "level": "A2"
+  },
+  {
+    "eng": "band",
+    "tr": "grup",
+    "level": "A2"
+  },
+  {
+    "eng": "bank",
+    "tr": "banka",
+    "level": "A2"
+  },
+  {
+    "eng": "base",
+    "tr": "temel",
+    "level": "A2"
+  },
+  {
+    "eng": "basket",
+    "tr": "sepet",
+    "level": "A2"
+  },
+  {
+    "eng": "battle",
+    "tr": "savaş",
+    "level": "A2"
+  },
+  {
+    "eng": "beach",
+    "tr": "plaj",
+    "level": "A2"
+  },
+  {
+    "eng": "beat",
+    "tr": "yenmek",
+    "level": "A2"
+  },
+  {
+    "eng": "beautiful",
+    "tr": "güzel",
+    "level": "A2"
+  },
+  {
+    "eng": "begin",
+    "tr": "başlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "behave",
+    "tr": "davranmak",
+    "level": "A2"
+  },
+  {
+    "eng": "believe",
+    "tr": "inanmak",
+    "level": "A2"
+  },
+  {
+    "eng": "belong",
+    "tr": "ait olmak",
+    "level": "A2"
+  },
+  {
+    "eng": "belt",
+    "tr": "kemer",
+    "level": "A2"
+  },
+  {
+    "eng": "bill",
+    "tr": "fatura",
+    "level": "A2"
+  },
+  {
+    "eng": "birthday",
+    "tr": "doğum günü",
+    "level": "A2"
+  },
+  {
+    "eng": "blind",
+    "tr": "kör",
+    "level": "A2"
+  },
+  {
+    "eng": "blood",
+    "tr": "kan",
+    "level": "A2"
+  },
+  {
+    "eng": "blow",
+    "tr": "üflemek",
+    "level": "A2"
+  },
+  {
+    "eng": "board",
+    "tr": "tahta/kurul",
+    "level": "A2"
+  },
+  {
+    "eng": "bored",
+    "tr": "sıkılmış",
+    "level": "A2"
+  },
+  {
+    "eng": "boring",
+    "tr": "sıkıcı",
+    "level": "A2"
+  },
+  {
+    "eng": "borrow",
+    "tr": "ödünç almak",
+    "level": "A2"
+  },
+  {
+    "eng": "both",
+    "tr": "her ikisi",
+    "level": "A2"
+  },
+  {
+    "eng": "bother",
+    "tr": "rahatsız etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "bottom",
+    "tr": "alt",
+    "level": "A2"
+  },
+  {
+    "eng": "brain",
+    "tr": "beyin",
+    "level": "A2"
+  },
+  {
+    "eng": "branch",
+    "tr": "dal/şube",
+    "level": "A2"
+  },
+  {
+    "eng": "brave",
+    "tr": "cesur",
+    "level": "A2"
+  },
+  {
+    "eng": "break",
+    "tr": "kırmak",
+    "level": "A2"
+  },
+  {
+    "eng": "breakfast",
+    "tr": "kahvaltı",
+    "level": "A2"
+  },
+  {
+    "eng": "breathe",
+    "tr": "nefes almak",
+    "level": "A2"
+  },
+  {
+    "eng": "bright",
+    "tr": "parlak",
+    "level": "A2"
+  },
+  {
+    "eng": "broken",
+    "tr": "kırık",
+    "level": "A2"
+  },
+  {
+    "eng": "bucket",
+    "tr": "kova",
+    "level": "A2"
+  },
+  {
+    "eng": "build",
+    "tr": "inşa etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "burn",
+    "tr": "yanmak",
+    "level": "A2"
+  },
+  {
+    "eng": "busy",
+    "tr": "meşgul",
+    "level": "A2"
+  },
+  {
+    "eng": "button",
+    "tr": "düğme",
+    "level": "A2"
+  },
+  {
+    "eng": "calendar",
+    "tr": "takvim",
+    "level": "A2"
+  },
+  {
+    "eng": "calm",
+    "tr": "sakin",
+    "level": "A2"
+  },
+  {
+    "eng": "camera",
+    "tr": "fotoğraf makinesi",
+    "level": "A2"
+  },
+  {
+    "eng": "camp",
+    "tr": "kamp yapmak",
+    "level": "A2"
+  },
+  {
+    "eng": "cancel",
+    "tr": "iptal etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "capital",
+    "tr": "başkent",
+    "level": "A2"
+  },
+  {
+    "eng": "capture",
+    "tr": "yakalamak",
+    "level": "A2"
+  },
+  {
+    "eng": "careful",
+    "tr": "dikkatli",
+    "level": "A2"
+  },
+  {
+    "eng": "cartoon",
+    "tr": "çizgi film",
+    "level": "A2"
+  },
+  {
+    "eng": "cash",
+    "tr": "nakit",
+    "level": "A2"
+  },
+  {
+    "eng": "castle",
+    "tr": "kale",
+    "level": "A2"
+  },
+  {
+    "eng": "catch",
+    "tr": "yakalamak",
+    "level": "A2"
+  },
+  {
+    "eng": "cave",
+    "tr": "mağara",
+    "level": "A2"
+  },
+  {
+    "eng": "ceiling",
+    "tr": "tavan",
+    "level": "A2"
+  },
+  {
+    "eng": "celebrate",
+    "tr": "kutlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "century",
+    "tr": "yüzyıl",
+    "level": "A2"
+  },
+  {
+    "eng": "certainly",
+    "tr": "kesinlikle",
+    "level": "A2"
+  },
+  {
+    "eng": "chance",
+    "tr": "şans",
+    "level": "A2"
+  },
+  {
+    "eng": "change",
+    "tr": "değişmek",
+    "level": "A2"
+  },
+  {
+    "eng": "chapter",
+    "tr": "bölüm",
+    "level": "A2"
+  },
+  {
+    "eng": "charge",
+    "tr": "şarj etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "charity",
+    "tr": "hayır kurumu",
+    "level": "A2"
+  },
+  {
+    "eng": "chase",
+    "tr": "takip etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "chat",
+    "tr": "sohbet etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "check",
+    "tr": "kontrol etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "cheerful",
+    "tr": "neşeli",
+    "level": "A2"
+  },
+  {
+    "eng": "childhood",
+    "tr": "çocukluk",
+    "level": "A2"
+  },
+  {
+    "eng": "choice",
+    "tr": "seçim",
+    "level": "A2"
+  },
+  {
+    "eng": "choose",
+    "tr": "seçmek",
+    "level": "A2"
+  },
+  {
+    "eng": "church",
+    "tr": "kilise",
+    "level": "A2"
+  },
+  {
+    "eng": "clean",
+    "tr": "temizlemek",
+    "level": "A2"
+  },
+  {
+    "eng": "clear",
+    "tr": "açık",
+    "level": "A2"
+  },
+  {
+    "eng": "clever",
+    "tr": "zeki",
+    "level": "A2"
+  },
+  {
+    "eng": "cliff",
+    "tr": "uçurum",
+    "level": "A2"
+  },
+  {
+    "eng": "climb",
+    "tr": "tırmanmak",
+    "level": "A2"
+  },
+  {
+    "eng": "club",
+    "tr": "kulüp",
+    "level": "A2"
+  },
+  {
+    "eng": "clue",
+    "tr": "ipucu",
+    "level": "A2"
+  },
+  {
+    "eng": "coach",
+    "tr": "antrenör",
+    "level": "A2"
+  },
+  {
+    "eng": "coal",
+    "tr": "kömür",
+    "level": "A2"
+  },
+  {
+    "eng": "coast",
+    "tr": "kıyı",
+    "level": "A2"
+  },
+  {
+    "eng": "coin",
+    "tr": "madeni para",
+    "level": "A2"
+  },
+  {
+    "eng": "collect",
+    "tr": "toplamak",
+    "level": "A2"
+  },
+  {
+    "eng": "college",
+    "tr": "kolej",
+    "level": "A2"
+  },
+  {
+    "eng": "comedy",
+    "tr": "komedi",
+    "level": "A2"
+  },
+  {
+    "eng": "comfortable",
+    "tr": "rahat",
+    "level": "A2"
+  },
+  {
+    "eng": "compare",
+    "tr": "karşılaştırmak",
+    "level": "A2"
+  },
+  {
+    "eng": "complain",
+    "tr": "şikayet etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "complaint",
+    "tr": "şikayet",
+    "level": "A2"
+  },
+  {
+    "eng": "complete",
+    "tr": "tamamlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "computer",
+    "tr": "bilgisayar",
+    "level": "A2"
+  },
+  {
+    "eng": "concert",
+    "tr": "konser",
+    "level": "A2"
+  },
+  {
+    "eng": "confuse",
+    "tr": "karıştırmak",
+    "level": "A2"
+  },
+  {
+    "eng": "connect",
+    "tr": "bağlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "contact",
+    "tr": "iletişim",
+    "level": "A2"
+  },
+  {
+    "eng": "continue",
+    "tr": "devam etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "conversation",
+    "tr": "konuşma",
+    "level": "A2"
+  },
+  {
+    "eng": "copy",
+    "tr": "kopyalamak",
+    "level": "A2"
+  },
+  {
+    "eng": "corner",
+    "tr": "köşe",
+    "level": "A2"
+  },
+  {
+    "eng": "correct",
+    "tr": "doğru",
+    "level": "A2"
+  },
+  {
+    "eng": "cost",
+    "tr": "maliyet",
+    "level": "A2"
+  },
+  {
+    "eng": "cotton",
+    "tr": "pamuk",
+    "level": "A2"
+  },
+  {
+    "eng": "countryside",
+    "tr": "kırsal",
+    "level": "A2"
+  },
+  {
+    "eng": "couple",
+    "tr": "çift",
+    "level": "A2"
+  },
+  {
+    "eng": "cousin",
+    "tr": "kuzen",
+    "level": "A2"
+  },
+  {
+    "eng": "create",
+    "tr": "yaratmak",
+    "level": "A2"
+  },
+  {
+    "eng": "creativity",
+    "tr": "yaratıcılık",
+    "level": "A2"
+  },
+  {
+    "eng": "crowd",
+    "tr": "kalabalık",
+    "level": "A2"
+  },
+  {
+    "eng": "culture",
+    "tr": "kültür",
+    "level": "A2"
+  },
+  {
+    "eng": "customer",
+    "tr": "müşteri",
+    "level": "A2"
+  },
+  {
+    "eng": "cycle",
+    "tr": "bisiklete binmek",
+    "level": "A2"
+  },
+  {
+    "eng": "damage",
+    "tr": "hasar",
+    "level": "A2"
+  },
+  {
+    "eng": "danger",
+    "tr": "tehlike",
+    "level": "A2"
+  },
+  {
+    "eng": "dangerous",
+    "tr": "tehlikeli",
+    "level": "A2"
+  },
+  {
+    "eng": "date",
+    "tr": "tarih",
+    "level": "A2"
+  },
+  {
+    "eng": "dead",
+    "tr": "ölü",
+    "level": "A2"
+  },
+  {
+    "eng": "decide",
+    "tr": "karar vermek",
+    "level": "A2"
+  },
+  {
+    "eng": "deep",
+    "tr": "derin",
+    "level": "A2"
+  },
+  {
+    "eng": "definitely",
+    "tr": "kesinlikle",
+    "level": "A2"
+  },
+  {
+    "eng": "degree",
+    "tr": "derece",
+    "level": "A2"
+  },
+  {
+    "eng": "deliver",
+    "tr": "teslim etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "dentist",
+    "tr": "diş hekimi",
+    "level": "A2"
+  },
+  {
+    "eng": "department",
+    "tr": "departman",
+    "level": "A2"
+  },
+  {
+    "eng": "describe",
+    "tr": "tanımlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "desert",
+    "tr": "çöl",
+    "level": "A2"
+  },
+  {
+    "eng": "detail",
+    "tr": "detay",
+    "level": "A2"
+  },
+  {
+    "eng": "detective",
+    "tr": "dedektif",
+    "level": "A2"
+  },
+  {
+    "eng": "diary",
+    "tr": "günlük",
+    "level": "A2"
+  },
+  {
+    "eng": "difference",
+    "tr": "fark",
+    "level": "A2"
+  },
+  {
+    "eng": "different",
+    "tr": "farklı",
+    "level": "A2"
+  },
+  {
+    "eng": "difficult",
+    "tr": "zor",
+    "level": "A2"
+  },
+  {
+    "eng": "dinner",
+    "tr": "akşam yemeği",
+    "level": "A2"
+  },
+  {
+    "eng": "direct",
+    "tr": "doğrudan",
+    "level": "A2"
+  },
+  {
+    "eng": "direction",
+    "tr": "yön",
+    "level": "A2"
+  },
+  {
+    "eng": "disappointed",
+    "tr": "hayal kırıklığına uğramış",
+    "level": "A2"
+  },
+  {
+    "eng": "discovery",
+    "tr": "keşif",
+    "level": "A2"
+  },
+  {
+    "eng": "discuss",
+    "tr": "tartışmak",
+    "level": "A2"
+  },
+  {
+    "eng": "dizzy",
+    "tr": "başı dönen",
+    "level": "A2"
+  },
+  {
+    "eng": "double",
+    "tr": "iki katı",
+    "level": "A2"
+  },
+  {
+    "eng": "download",
+    "tr": "indirmek",
+    "level": "A2"
+  },
+  {
+    "eng": "dream",
+    "tr": "rüya",
+    "level": "A2"
+  },
+  {
+    "eng": "drop",
+    "tr": "düşürmek",
+    "level": "A2"
+  },
+  {
+    "eng": "dull",
+    "tr": "sıkıcı",
+    "level": "A2"
+  },
+  {
+    "eng": "during",
+    "tr": "sırasında",
+    "level": "A2"
+  },
+  {
+    "eng": "early",
+    "tr": "erken",
+    "level": "A2"
+  },
+  {
+    "eng": "earn",
+    "tr": "kazanmak",
+    "level": "A2"
+  },
+  {
+    "eng": "easy",
+    "tr": "kolay",
+    "level": "A2"
+  },
+  {
+    "eng": "either",
+    "tr": "her ikisi de/ya da",
+    "level": "A2"
+  },
+  {
+    "eng": "email",
+    "tr": "e-posta",
+    "level": "A2"
+  },
+  {
+    "eng": "emergency",
+    "tr": "acil durum",
+    "level": "A2"
+  },
+  {
+    "eng": "employ",
+    "tr": "istihdam etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "engine",
+    "tr": "motor",
+    "level": "A2"
+  },
+  {
+    "eng": "enjoy",
+    "tr": "zevk almak",
+    "level": "A2"
+  },
+  {
+    "eng": "enough",
+    "tr": "yeterli",
+    "level": "A2"
+  },
+  {
+    "eng": "entrance",
+    "tr": "giriş",
+    "level": "A2"
+  },
+  {
+    "eng": "environment",
+    "tr": "çevre",
+    "level": "A2"
+  },
+  {
+    "eng": "equipment",
+    "tr": "ekipman",
+    "level": "A2"
+  },
+  {
+    "eng": "escape",
+    "tr": "kaçmak",
+    "level": "A2"
+  },
+  {
+    "eng": "especially",
+    "tr": "özellikle",
+    "level": "A2"
+  },
+  {
+    "eng": "even",
+    "tr": "bile/hatta",
+    "level": "A2"
+  },
+  {
+    "eng": "event",
+    "tr": "etkinlik",
+    "level": "A2"
+  },
+  {
+    "eng": "everywhere",
+    "tr": "her yerde",
+    "level": "A2"
+  },
+  {
+    "eng": "exam",
+    "tr": "sınav",
+    "level": "A2"
+  },
+  {
+    "eng": "example",
+    "tr": "örnek",
+    "level": "A2"
+  },
+  {
+    "eng": "excellent",
+    "tr": "mükemmel",
+    "level": "A2"
+  },
+  {
+    "eng": "except",
+    "tr": "hariç",
+    "level": "A2"
+  },
+  {
+    "eng": "exercise",
+    "tr": "egzersiz",
+    "level": "A2"
+  },
+  {
+    "eng": "exhausted",
+    "tr": "tükenmiş",
+    "level": "A2"
+  },
+  {
+    "eng": "expensive",
+    "tr": "pahalı",
+    "level": "A2"
+  },
+  {
+    "eng": "experience",
+    "tr": "deneyim",
+    "level": "A2"
+  },
+  {
+    "eng": "explain",
+    "tr": "açıklamak",
+    "level": "A2"
+  },
+  {
+    "eng": "fact",
+    "tr": "gerçek",
+    "level": "A2"
+  },
+  {
+    "eng": "factory",
+    "tr": "fabrika",
+    "level": "A2"
+  },
+  {
+    "eng": "fail",
+    "tr": "başarısız olmak",
+    "level": "A2"
+  },
+  {
+    "eng": "fair",
+    "tr": "adil",
+    "level": "A2"
+  },
+  {
+    "eng": "fairly",
+    "tr": "oldukça",
+    "level": "A2"
+  },
+  {
+    "eng": "fall",
+    "tr": "düşmek",
+    "level": "A2"
+  },
+  {
+    "eng": "false",
+    "tr": "yanlış",
+    "level": "A2"
+  },
+  {
+    "eng": "familiar",
+    "tr": "tanıdık",
+    "level": "A2"
+  },
+  {
+    "eng": "famous",
+    "tr": "ünlü",
+    "level": "A2"
+  },
+  {
+    "eng": "fantastic",
+    "tr": "harika",
+    "level": "A2"
+  },
+  {
+    "eng": "far",
+    "tr": "uzak",
+    "level": "A2"
+  },
+  {
+    "eng": "farm",
+    "tr": "çiftlik",
+    "level": "A2"
+  },
+  {
+    "eng": "fashion",
+    "tr": "moda",
+    "level": "A2"
+  },
+  {
+    "eng": "fee",
+    "tr": "ücret",
+    "level": "A2"
+  },
+  {
+    "eng": "feed",
+    "tr": "beslemek",
+    "level": "A2"
+  },
+  {
+    "eng": "feeling",
+    "tr": "his",
+    "level": "A2"
+  },
+  {
+    "eng": "female",
+    "tr": "kadın",
+    "level": "A2"
+  },
+  {
+    "eng": "fence",
+    "tr": "çit",
+    "level": "A2"
+  },
+  {
+    "eng": "festival",
+    "tr": "festival",
+    "level": "A2"
+  },
+  {
+    "eng": "fight",
+    "tr": "savaşmak",
+    "level": "A2"
+  },
+  {
+    "eng": "fill",
+    "tr": "doldurmak",
+    "level": "A2"
+  },
+  {
+    "eng": "film",
+    "tr": "film",
+    "level": "A2"
+  },
+  {
+    "eng": "final",
+    "tr": "son/final",
+    "level": "A2"
+  },
+  {
+    "eng": "finally",
+    "tr": "sonunda",
+    "level": "A2"
+  },
+  {
+    "eng": "finish",
+    "tr": "bitirmek",
+    "level": "A2"
+  },
+  {
+    "eng": "fit",
+    "tr": "uygun/fit",
+    "level": "A2"
+  },
+  {
+    "eng": "fix",
+    "tr": "tamir etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "flag",
+    "tr": "bayrak",
+    "level": "A2"
+  },
+  {
+    "eng": "flat",
+    "tr": "daire",
+    "level": "A2"
+  },
+  {
+    "eng": "flight",
+    "tr": "uçuş",
+    "level": "A2"
+  },
+  {
+    "eng": "flood",
+    "tr": "sel",
+    "level": "A2"
+  },
+  {
+    "eng": "floor",
+    "tr": "zemin",
+    "level": "A2"
+  },
+  {
+    "eng": "follow",
+    "tr": "takip etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "football",
+    "tr": "futbol",
+    "level": "A2"
+  },
+  {
+    "eng": "forecast",
+    "tr": "tahmin",
+    "level": "A2"
+  },
+  {
+    "eng": "foreign",
+    "tr": "yabancı",
+    "level": "A2"
+  },
+  {
+    "eng": "forest",
+    "tr": "orman",
+    "level": "A2"
+  },
+  {
+    "eng": "forget",
+    "tr": "unutmak",
+    "level": "A2"
+  },
+  {
+    "eng": "form",
+    "tr": "form/şekil",
+    "level": "A2"
+  },
+  {
+    "eng": "fortunately",
+    "tr": "neyse ki",
+    "level": "A2"
+  },
+  {
+    "eng": "forward",
+    "tr": "ileri",
+    "level": "A2"
+  },
+  {
+    "eng": "free",
+    "tr": "serbest",
+    "level": "A2"
+  },
+  {
+    "eng": "freezing",
+    "tr": "dondurucu",
+    "level": "A2"
+  },
+  {
+    "eng": "fresh",
+    "tr": "taze",
+    "level": "A2"
+  },
+  {
+    "eng": "friendship",
+    "tr": "arkadaşlık",
+    "level": "A2"
+  },
+  {
+    "eng": "front",
+    "tr": "ön",
+    "level": "A2"
+  },
+  {
+    "eng": "furniture",
+    "tr": "mobilya",
+    "level": "A2"
+  },
+  {
+    "eng": "future",
+    "tr": "gelecek",
+    "level": "A2"
+  },
+  {
+    "eng": "gate",
+    "tr": "kapı",
+    "level": "A2"
+  },
+  {
+    "eng": "general",
+    "tr": "genel",
+    "level": "A2"
+  },
+  {
+    "eng": "gentle",
+    "tr": "nazik",
+    "level": "A2"
+  },
+  {
+    "eng": "gift",
+    "tr": "hediye",
+    "level": "A2"
+  },
+  {
+    "eng": "glad",
+    "tr": "memnun",
+    "level": "A2"
+  },
+  {
+    "eng": "grade",
+    "tr": "not",
+    "level": "A2"
+  },
+  {
+    "eng": "grow",
+    "tr": "büyümek",
+    "level": "A2"
+  },
+  {
+    "eng": "guess",
+    "tr": "tahmin etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "guide",
+    "tr": "rehber",
+    "level": "A2"
+  },
+  {
+    "eng": "gym",
+    "tr": "spor salonu",
+    "level": "A2"
+  },
+  {
+    "eng": "handsome",
+    "tr": "yakışıklı",
+    "level": "A2"
+  },
+  {
+    "eng": "hardly",
+    "tr": "neredeyse hiç",
+    "level": "A2"
+  },
+  {
+    "eng": "harm",
+    "tr": "zarar",
+    "level": "A2"
+  },
+  {
+    "eng": "harvest",
+    "tr": "hasat",
+    "level": "A2"
+  },
+  {
+    "eng": "headache",
+    "tr": "baş ağrısı",
+    "level": "A2"
+  },
+  {
+    "eng": "health",
+    "tr": "sağlık",
+    "level": "A2"
+  },
+  {
+    "eng": "hear",
+    "tr": "duymak",
+    "level": "A2"
+  },
+  {
+    "eng": "heart",
+    "tr": "kalp",
+    "level": "A2"
+  },
+  {
+    "eng": "heavy",
+    "tr": "ağır",
+    "level": "A2"
+  },
+  {
+    "eng": "helicopter",
+    "tr": "helikopter",
+    "level": "A2"
+  },
+  {
+    "eng": "helpful",
+    "tr": "yardımsever",
+    "level": "A2"
+  },
+  {
+    "eng": "hero",
+    "tr": "kahraman",
+    "level": "A2"
+  },
+  {
+    "eng": "hide",
+    "tr": "saklamak",
+    "level": "A2"
+  },
+  {
+    "eng": "hire",
+    "tr": "kiralamak",
+    "level": "A2"
+  },
+  {
+    "eng": "history",
+    "tr": "tarih",
+    "level": "A2"
+  },
+  {
+    "eng": "hobby",
+    "tr": "hobi",
+    "level": "A2"
+  },
+  {
+    "eng": "hold",
+    "tr": "tutmak",
+    "level": "A2"
+  },
+  {
+    "eng": "holiday",
+    "tr": "tatil",
+    "level": "A2"
+  },
+  {
+    "eng": "honest",
+    "tr": "dürüst",
+    "level": "A2"
+  },
+  {
+    "eng": "horrible",
+    "tr": "berbat",
+    "level": "A2"
+  },
+  {
+    "eng": "hospital",
+    "tr": "hastane",
+    "level": "A2"
+  },
+  {
+    "eng": "hotel",
+    "tr": "otel",
+    "level": "A2"
+  },
+  {
+    "eng": "hour",
+    "tr": "saat",
+    "level": "A2"
+  },
+  {
+    "eng": "however",
+    "tr": "ancak",
+    "level": "A2"
+  },
+  {
+    "eng": "huge",
+    "tr": "devasa",
+    "level": "A2"
+  },
+  {
+    "eng": "hunger",
+    "tr": "açlık",
+    "level": "A2"
+  },
+  {
+    "eng": "hurry",
+    "tr": "acele etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "hurt",
+    "tr": "incitmek",
+    "level": "A2"
+  },
+  {
+    "eng": "idea",
+    "tr": "fikir",
+    "level": "A2"
+  },
+  {
+    "eng": "imagine",
+    "tr": "hayal etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "important",
+    "tr": "önemli",
+    "level": "A2"
+  },
+  {
+    "eng": "improve",
+    "tr": "geliştirmek",
+    "level": "A2"
+  },
+  {
+    "eng": "include",
+    "tr": "dahil etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "independent",
+    "tr": "bağımsız",
+    "level": "A2"
+  },
+  {
+    "eng": "industry",
+    "tr": "endüstri",
+    "level": "A2"
+  },
+  {
+    "eng": "information",
+    "tr": "bilgi",
+    "level": "A2"
+  },
+  {
+    "eng": "instead",
+    "tr": "bunun yerine",
+    "level": "A2"
+  },
+  {
+    "eng": "internet",
+    "tr": "internet",
+    "level": "A2"
+  },
+  {
+    "eng": "invite",
+    "tr": "davet etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "island",
+    "tr": "ada",
+    "level": "A2"
+  },
+  {
+    "eng": "item",
+    "tr": "madde",
+    "level": "A2"
+  },
+  {
+    "eng": "jealous",
+    "tr": "kıskanç",
+    "level": "A2"
+  },
+  {
+    "eng": "jewellery",
+    "tr": "mücevher",
+    "level": "A2"
+  },
+  {
+    "eng": "joke",
+    "tr": "şaka",
+    "level": "A2"
+  },
+  {
+    "eng": "journalist",
+    "tr": "gazeteci",
+    "level": "A2"
+  },
+  {
+    "eng": "journey",
+    "tr": "yolculuk",
+    "level": "A2"
+  },
+  {
+    "eng": "keep",
+    "tr": "tutmak/saklamak",
+    "level": "A2"
+  },
+  {
+    "eng": "kingdom",
+    "tr": "krallık",
+    "level": "A2"
+  },
+  {
+    "eng": "kitchen",
+    "tr": "mutfak",
+    "level": "A2"
+  },
+  {
+    "eng": "land",
+    "tr": "iniş yapmak/kara",
+    "level": "A2"
+  },
+  {
+    "eng": "language",
+    "tr": "dil",
+    "level": "A2"
+  },
+  {
+    "eng": "laugh",
+    "tr": "gülmek",
+    "level": "A2"
+  },
+  {
+    "eng": "law",
+    "tr": "yasa",
+    "level": "A2"
+  },
+  {
+    "eng": "lawyer",
+    "tr": "avukat",
+    "level": "A2"
+  },
+  {
+    "eng": "lazy",
+    "tr": "tembel",
+    "level": "A2"
+  },
+  {
+    "eng": "leader",
+    "tr": "lider",
+    "level": "A2"
+  },
+  {
+    "eng": "lend",
+    "tr": "ödünç vermek",
+    "level": "A2"
+  },
+  {
+    "eng": "letter",
+    "tr": "mektup",
+    "level": "A2"
+  },
+  {
+    "eng": "level",
+    "tr": "seviye",
+    "level": "A2"
+  },
+  {
+    "eng": "library",
+    "tr": "kütüphane",
+    "level": "A2"
+  },
+  {
+    "eng": "lift",
+    "tr": "asansör",
+    "level": "A2"
+  },
+  {
+    "eng": "light",
+    "tr": "ışık",
+    "level": "A2"
+  },
+  {
+    "eng": "listen",
+    "tr": "dinlemek",
+    "level": "A2"
+  },
+  {
+    "eng": "lock",
+    "tr": "kilitlemek",
+    "level": "A2"
+  },
+  {
+    "eng": "lorry",
+    "tr": "kamyon",
+    "level": "A2"
+  },
+  {
+    "eng": "lose",
+    "tr": "kaybetmek",
+    "level": "A2"
+  },
+  {
+    "eng": "loud",
+    "tr": "gürültülü",
+    "level": "A2"
+  },
+  {
+    "eng": "luck",
+    "tr": "şans",
+    "level": "A2"
+  },
+  {
+    "eng": "lucky",
+    "tr": "şanslı",
+    "level": "A2"
+  },
+  {
+    "eng": "luggage",
+    "tr": "bagaj",
+    "level": "A2"
+  },
+  {
+    "eng": "lunch",
+    "tr": "öğle yemeği",
+    "level": "A2"
+  },
+  {
+    "eng": "magazine",
+    "tr": "dergi",
+    "level": "A2"
+  },
+  {
+    "eng": "main",
+    "tr": "ana",
+    "level": "A2"
+  },
+  {
+    "eng": "male",
+    "tr": "erkek",
+    "level": "A2"
+  },
+  {
+    "eng": "manager",
+    "tr": "yönetici",
+    "level": "A2"
+  },
+  {
+    "eng": "manner",
+    "tr": "davranış",
+    "level": "A2"
+  },
+  {
+    "eng": "married",
+    "tr": "evli",
+    "level": "A2"
+  },
+  {
+    "eng": "match",
+    "tr": "maç",
+    "level": "A2"
+  },
+  {
+    "eng": "maths",
+    "tr": "matematik",
+    "level": "A2"
+  },
+  {
+    "eng": "matter",
+    "tr": "önemli olmak",
+    "level": "A2"
+  },
+  {
+    "eng": "meal",
+    "tr": "yemek",
+    "level": "A2"
+  },
+  {
+    "eng": "mean",
+    "tr": "anlamına gelmek",
+    "level": "A2"
+  },
+  {
+    "eng": "medicine",
+    "tr": "ilaç",
+    "level": "A2"
+  },
+  {
+    "eng": "member",
+    "tr": "üye",
+    "level": "A2"
+  },
+  {
+    "eng": "memory",
+    "tr": "hafıza",
+    "level": "A2"
+  },
+  {
+    "eng": "menu",
+    "tr": "menü",
+    "level": "A2"
+  },
+  {
+    "eng": "message",
+    "tr": "mesaj",
+    "level": "A2"
+  },
+  {
+    "eng": "midnight",
+    "tr": "gece yarısı",
+    "level": "A2"
+  },
+  {
+    "eng": "minute",
+    "tr": "dakika",
+    "level": "A2"
+  },
+  {
+    "eng": "mistake",
+    "tr": "hata",
+    "level": "A2"
+  },
+  {
+    "eng": "model",
+    "tr": "model",
+    "level": "A2"
+  },
+  {
+    "eng": "modern",
+    "tr": "modern",
+    "level": "A2"
+  },
+  {
+    "eng": "moment",
+    "tr": "an",
+    "level": "A2"
+  },
+  {
+    "eng": "more",
+    "tr": "daha fazla",
+    "level": "A2"
+  },
+  {
+    "eng": "most",
+    "tr": "en fazla",
+    "level": "A2"
+  },
+  {
+    "eng": "motorbike",
+    "tr": "motosiklet",
+    "level": "A2"
+  },
+  {
+    "eng": "mountain",
+    "tr": "dağ",
+    "level": "A2"
+  },
+  {
+    "eng": "museum",
+    "tr": "müze",
+    "level": "A2"
+  },
+  {
+    "eng": "mystery",
+    "tr": "gizem",
+    "level": "A2"
+  },
+  {
+    "eng": "natural",
+    "tr": "doğal",
+    "level": "A2"
+  },
+  {
+    "eng": "nature",
+    "tr": "doğa",
+    "level": "A2"
+  },
+  {
+    "eng": "nervous",
+    "tr": "gergin",
+    "level": "A2"
+  },
+  {
+    "eng": "newspaper",
+    "tr": "gazete",
+    "level": "A2"
+  },
+  {
+    "eng": "noise",
+    "tr": "gürültü",
+    "level": "A2"
+  },
+  {
+    "eng": "normal",
+    "tr": "normal",
+    "level": "A2"
+  },
+  {
+    "eng": "nothing",
+    "tr": "hiçbir şey",
+    "level": "A2"
+  },
+  {
+    "eng": "notice",
+    "tr": "fark etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "novel",
+    "tr": "roman",
+    "level": "A2"
+  },
+  {
+    "eng": "nurse",
+    "tr": "hemşire",
+    "level": "A2"
+  },
+  {
+    "eng": "ocean",
+    "tr": "okyanus",
+    "level": "A2"
+  },
+  {
+    "eng": "offer",
+    "tr": "teklif",
+    "level": "A2"
+  },
+  {
+    "eng": "office",
+    "tr": "ofis",
+    "level": "A2"
+  },
+  {
+    "eng": "once",
+    "tr": "bir kez",
+    "level": "A2"
+  },
+  {
+    "eng": "opinion",
+    "tr": "görüş",
+    "level": "A2"
+  },
+  {
+    "eng": "order",
+    "tr": "sipariş",
+    "level": "A2"
+  },
+  {
+    "eng": "outdoor",
+    "tr": "açık hava",
+    "level": "A2"
+  },
+  {
+    "eng": "overnight",
+    "tr": "bir gecede",
+    "level": "A2"
+  },
+  {
+    "eng": "own",
+    "tr": "kendi",
+    "level": "A2"
+  },
+  {
+    "eng": "pair",
+    "tr": "çift",
+    "level": "A2"
+  },
+  {
+    "eng": "palace",
+    "tr": "saray",
+    "level": "A2"
+  },
+  {
+    "eng": "panic",
+    "tr": "panik",
+    "level": "A2"
+  },
+  {
+    "eng": "passport",
+    "tr": "pasaport",
+    "level": "A2"
+  },
+  {
+    "eng": "past",
+    "tr": "geçmiş",
+    "level": "A2"
+  },
+  {
+    "eng": "path",
+    "tr": "patika",
+    "level": "A2"
+  },
+  {
+    "eng": "patient",
+    "tr": "sabırlı",
+    "level": "A2"
+  },
+  {
+    "eng": "pay",
+    "tr": "ödemek",
+    "level": "A2"
+  },
+  {
+    "eng": "peaceful",
+    "tr": "huzurlu",
+    "level": "A2"
+  },
+  {
+    "eng": "pencil",
+    "tr": "kurşun kalem",
+    "level": "A2"
+  },
+  {
+    "eng": "people",
+    "tr": "insanlar",
+    "level": "A2"
+  },
+  {
+    "eng": "perfect",
+    "tr": "mükemmel",
+    "level": "A2"
+  },
+  {
+    "eng": "perhaps",
+    "tr": "belki",
+    "level": "A2"
+  },
+  {
+    "eng": "period",
+    "tr": "dönem",
+    "level": "A2"
+  },
+  {
+    "eng": "person",
+    "tr": "kişi",
+    "level": "A2"
+  },
+  {
+    "eng": "pick",
+    "tr": "seçmek/koparmak",
+    "level": "A2"
+  },
+  {
+    "eng": "piece",
+    "tr": "parça",
+    "level": "A2"
+  },
+  {
+    "eng": "pilot",
+    "tr": "pilot",
+    "level": "A2"
+  },
+  {
+    "eng": "plan",
+    "tr": "plan",
+    "level": "A2"
+  },
+  {
+    "eng": "planet",
+    "tr": "gezegen",
+    "level": "A2"
+  },
+  {
+    "eng": "plastic",
+    "tr": "plastik",
+    "level": "A2"
+  },
+  {
+    "eng": "pleased",
+    "tr": "memnun",
+    "level": "A2"
+  },
+  {
+    "eng": "plenty",
+    "tr": "bol",
+    "level": "A2"
+  },
+  {
+    "eng": "poem",
+    "tr": "şiir",
+    "level": "A2"
+  },
+  {
+    "eng": "point",
+    "tr": "nokta",
+    "level": "A2"
+  },
+  {
+    "eng": "polite",
+    "tr": "kibar",
+    "level": "A2"
+  },
+  {
+    "eng": "pond",
+    "tr": "gölet",
+    "level": "A2"
+  },
+  {
+    "eng": "popular",
+    "tr": "popüler",
+    "level": "A2"
+  },
+  {
+    "eng": "population",
+    "tr": "nüfus",
+    "level": "A2"
+  },
+  {
+    "eng": "possible",
+    "tr": "mümkün",
+    "level": "A2"
+  },
+  {
+    "eng": "practise",
+    "tr": "pratik yapmak",
+    "level": "A2"
+  },
+  {
+    "eng": "prefer",
+    "tr": "tercih etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "prepare",
+    "tr": "hazırlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "present",
+    "tr": "hediye/şimdiki",
+    "level": "A2"
+  },
+  {
+    "eng": "pretty",
+    "tr": "güzel",
+    "level": "A2"
+  },
+  {
+    "eng": "price",
+    "tr": "fiyat",
+    "level": "A2"
+  },
+  {
+    "eng": "prize",
+    "tr": "ödül",
+    "level": "A2"
+  },
+  {
+    "eng": "probably",
+    "tr": "muhtemelen",
+    "level": "A2"
+  },
+  {
+    "eng": "problem",
+    "tr": "sorun",
+    "level": "A2"
+  },
+  {
+    "eng": "produce",
+    "tr": "üretmek",
+    "level": "A2"
+  },
+  {
+    "eng": "profession",
+    "tr": "meslek",
+    "level": "A2"
+  },
+  {
+    "eng": "programme",
+    "tr": "program",
+    "level": "A2"
+  },
+  {
+    "eng": "project",
+    "tr": "proje",
+    "level": "A2"
+  },
+  {
+    "eng": "promise",
+    "tr": "söz vermek",
+    "level": "A2"
+  },
+  {
+    "eng": "proud",
+    "tr": "gururlu",
+    "level": "A2"
+  },
+  {
+    "eng": "pull",
+    "tr": "çekmek",
+    "level": "A2"
+  },
+  {
+    "eng": "punishment",
+    "tr": "ceza",
+    "level": "A2"
+  },
+  {
+    "eng": "push",
+    "tr": "itmek",
+    "level": "A2"
+  },
+  {
+    "eng": "question",
+    "tr": "soru",
+    "level": "A2"
+  },
+  {
+    "eng": "queue",
+    "tr": "sıra",
+    "level": "A2"
+  },
+  {
+    "eng": "quick",
+    "tr": "hızlı",
+    "level": "A2"
+  },
+  {
+    "eng": "quiet",
+    "tr": "sessiz",
+    "level": "A2"
+  },
+  {
+    "eng": "race",
+    "tr": "yarış",
+    "level": "A2"
+  },
+  {
+    "eng": "reach",
+    "tr": "ulaşmak",
+    "level": "A2"
+  },
+  {
+    "eng": "realise",
+    "tr": "fark etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "reason",
+    "tr": "neden",
+    "level": "A2"
+  },
+  {
+    "eng": "receive",
+    "tr": "almak",
+    "level": "A2"
+  },
+  {
+    "eng": "recipe",
+    "tr": "tarif",
+    "level": "A2"
+  },
+  {
+    "eng": "record",
+    "tr": "kayıt",
+    "level": "A2"
+  },
+  {
+    "eng": "recycle",
+    "tr": "geri dönüştürmek",
+    "level": "A2"
+  },
+  {
+    "eng": "reduce",
+    "tr": "azaltmak",
+    "level": "A2"
+  },
+  {
+    "eng": "refuse",
+    "tr": "reddetmek",
+    "level": "A2"
+  },
+  {
+    "eng": "regret",
+    "tr": "pişman olmak",
+    "level": "A2"
+  },
+  {
+    "eng": "relative",
+    "tr": "akraba",
+    "level": "A2"
+  },
+  {
+    "eng": "relax",
+    "tr": "rahatlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "remember",
+    "tr": "hatırlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "remind",
+    "tr": "hatırlatmak",
+    "level": "A2"
+  },
+  {
+    "eng": "repair",
+    "tr": "tamir etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "repeat",
+    "tr": "tekrar etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "reply",
+    "tr": "yanıt vermek",
+    "level": "A2"
+  },
+  {
+    "eng": "report",
+    "tr": "rapor",
+    "level": "A2"
+  },
+  {
+    "eng": "rescue",
+    "tr": "kurtarmak",
+    "level": "A2"
+  },
+  {
+    "eng": "reservation",
+    "tr": "rezervasyon",
+    "level": "A2"
+  },
+  {
+    "eng": "restaurant",
+    "tr": "restoran",
+    "level": "A2"
+  },
+  {
+    "eng": "result",
+    "tr": "sonuç",
+    "level": "A2"
+  },
+  {
+    "eng": "retire",
+    "tr": "emekli olmak",
+    "level": "A2"
+  },
+  {
+    "eng": "return",
+    "tr": "dönmek",
+    "level": "A2"
+  },
+  {
+    "eng": "ring",
+    "tr": "yüzük/zil",
+    "level": "A2"
+  },
+  {
+    "eng": "rob",
+    "tr": "soymak",
+    "level": "A2"
+  },
+  {
+    "eng": "rude",
+    "tr": "kaba",
+    "level": "A2"
+  },
+  {
+    "eng": "rule",
+    "tr": "kural",
+    "level": "A2"
+  },
+  {
+    "eng": "rush",
+    "tr": "acele etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "safe",
+    "tr": "güvenli",
+    "level": "A2"
+  },
+  {
+    "eng": "safety",
+    "tr": "güvenlik",
+    "level": "A2"
+  },
+  {
+    "eng": "satisfy",
+    "tr": "tatmin etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "save",
+    "tr": "kurtarmak",
+    "level": "A2"
+  },
+  {
+    "eng": "scene",
+    "tr": "sahne",
+    "level": "A2"
+  },
+  {
+    "eng": "science",
+    "tr": "bilim",
+    "level": "A2"
+  },
+  {
+    "eng": "score",
+    "tr": "puan",
+    "level": "A2"
+  },
+  {
+    "eng": "search",
+    "tr": "aramak",
+    "level": "A2"
+  },
+  {
+    "eng": "season",
+    "tr": "mevsim",
+    "level": "A2"
+  },
+  {
+    "eng": "seat",
+    "tr": "oturmak/koltuk",
+    "level": "A2"
+  },
+  {
+    "eng": "secret",
+    "tr": "sır",
+    "level": "A2"
+  },
+  {
+    "eng": "seem",
+    "tr": "görünmek",
+    "level": "A2"
+  },
+  {
+    "eng": "selfish",
+    "tr": "bencil",
+    "level": "A2"
+  },
+  {
+    "eng": "sentence",
+    "tr": "cümle",
+    "level": "A2"
+  },
+  {
+    "eng": "serious",
+    "tr": "ciddi",
+    "level": "A2"
+  },
+  {
+    "eng": "service",
+    "tr": "hizmet",
+    "level": "A2"
+  },
+  {
+    "eng": "share",
+    "tr": "paylaşmak",
+    "level": "A2"
+  },
+  {
+    "eng": "shelf",
+    "tr": "raf",
+    "level": "A2"
+  },
+  {
+    "eng": "shine",
+    "tr": "parlamak",
+    "level": "A2"
+  },
+  {
+    "eng": "shirt",
+    "tr": "gömlek",
+    "level": "A2"
+  },
+  {
+    "eng": "shocking",
+    "tr": "şok edici",
+    "level": "A2"
+  },
+  {
+    "eng": "shy",
+    "tr": "utangaç",
+    "level": "A2"
+  },
+  {
+    "eng": "side",
+    "tr": "taraf",
+    "level": "A2"
+  },
+  {
+    "eng": "sign",
+    "tr": "işaret",
+    "level": "A2"
+  },
+  {
+    "eng": "similar",
+    "tr": "benzer",
+    "level": "A2"
+  },
+  {
+    "eng": "simple",
+    "tr": "basit",
+    "level": "A2"
+  },
+  {
+    "eng": "since",
+    "tr": "beri/çünkü",
+    "level": "A2"
+  },
+  {
+    "eng": "size",
+    "tr": "boyut",
+    "level": "A2"
+  },
+  {
+    "eng": "skill",
+    "tr": "beceri",
+    "level": "A2"
+  },
+  {
+    "eng": "skirt",
+    "tr": "etek",
+    "level": "A2"
+  },
+  {
+    "eng": "smell",
+    "tr": "koklamak",
+    "level": "A2"
+  },
+  {
+    "eng": "smile",
+    "tr": "gülümsemek",
+    "level": "A2"
+  },
+  {
+    "eng": "smooth",
+    "tr": "pürüzsüz",
+    "level": "A2"
+  },
+  {
+    "eng": "snack",
+    "tr": "atıştırmalık",
+    "level": "A2"
+  },
+  {
+    "eng": "social",
+    "tr": "sosyal",
+    "level": "A2"
+  },
+  {
+    "eng": "solve",
+    "tr": "çözmek",
+    "level": "A2"
+  },
+  {
+    "eng": "somewhere",
+    "tr": "bir yerde",
+    "level": "A2"
+  },
+  {
+    "eng": "sound",
+    "tr": "ses",
+    "level": "A2"
+  },
+  {
+    "eng": "space",
+    "tr": "uzay",
+    "level": "A2"
+  },
+  {
+    "eng": "special",
+    "tr": "özel",
+    "level": "A2"
+  },
+  {
+    "eng": "spell",
+    "tr": "hecelemek",
+    "level": "A2"
+  },
+  {
+    "eng": "spend",
+    "tr": "harcamak",
+    "level": "A2"
+  },
+  {
+    "eng": "spot",
+    "tr": "nokta/fark etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "spread",
+    "tr": "yaymak",
+    "level": "A2"
+  },
+  {
+    "eng": "stadium",
+    "tr": "stadyum",
+    "level": "A2"
+  },
+  {
+    "eng": "stage",
+    "tr": "sahne",
+    "level": "A2"
+  },
+  {
+    "eng": "stamp",
+    "tr": "pul",
+    "level": "A2"
+  },
+  {
+    "eng": "station",
+    "tr": "istasyon",
+    "level": "A2"
+  },
+  {
+    "eng": "statue",
+    "tr": "heykel",
+    "level": "A2"
+  },
+  {
+    "eng": "steal",
+    "tr": "çalmak",
+    "level": "A2"
+  },
+  {
+    "eng": "step",
+    "tr": "adım",
+    "level": "A2"
+  },
+  {
+    "eng": "still",
+    "tr": "hâlâ",
+    "level": "A2"
+  },
+  {
+    "eng": "stone",
+    "tr": "taş",
+    "level": "A2"
+  },
+  {
+    "eng": "storm",
+    "tr": "fırtına",
+    "level": "A2"
+  },
+  {
+    "eng": "story",
+    "tr": "hikaye",
+    "level": "A2"
+  },
+  {
+    "eng": "straight",
+    "tr": "düz",
+    "level": "A2"
+  },
+  {
+    "eng": "strange",
+    "tr": "garip",
+    "level": "A2"
+  },
+  {
+    "eng": "stranger",
+    "tr": "yabancı",
+    "level": "A2"
+  },
+  {
+    "eng": "strict",
+    "tr": "katı",
+    "level": "A2"
+  },
+  {
+    "eng": "student",
+    "tr": "öğrenci",
+    "level": "A2"
+  },
+  {
+    "eng": "stupid",
+    "tr": "aptal",
+    "level": "A2"
+  },
+  {
+    "eng": "subject",
+    "tr": "ders",
+    "level": "A2"
+  },
+  {
+    "eng": "suburb",
+    "tr": "banliyö",
+    "level": "A2"
+  },
+  {
+    "eng": "successful",
+    "tr": "başarılı",
+    "level": "A2"
+  },
+  {
+    "eng": "suddenly",
+    "tr": "aniden",
+    "level": "A2"
+  },
+  {
+    "eng": "suggest",
+    "tr": "önermek",
+    "level": "A2"
+  },
+  {
+    "eng": "summer",
+    "tr": "yaz",
+    "level": "A2"
+  },
+  {
+    "eng": "surprised",
+    "tr": "şaşırmış",
+    "level": "A2"
+  },
+  {
+    "eng": "survey",
+    "tr": "anket",
+    "level": "A2"
+  },
+  {
+    "eng": "suspect",
+    "tr": "şüphelenmek",
+    "level": "A2"
+  },
+  {
+    "eng": "swap",
+    "tr": "takas etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "taste",
+    "tr": "tatmak",
+    "level": "A2"
+  },
+  {
+    "eng": "team",
+    "tr": "takım",
+    "level": "A2"
+  },
+  {
+    "eng": "temperature",
+    "tr": "sıcaklık",
+    "level": "A2"
+  },
+  {
+    "eng": "tent",
+    "tr": "çadır",
+    "level": "A2"
+  },
+  {
+    "eng": "terrible",
+    "tr": "korkunç",
+    "level": "A2"
+  },
+  {
+    "eng": "test",
+    "tr": "test",
+    "level": "A2"
+  },
+  {
+    "eng": "thick",
+    "tr": "kalın",
+    "level": "A2"
+  },
+  {
+    "eng": "through",
+    "tr": "boyunca",
+    "level": "A2"
+  },
+  {
+    "eng": "throughout",
+    "tr": "boyunca",
+    "level": "A2"
+  },
+  {
+    "eng": "ticket",
+    "tr": "bilet",
+    "level": "A2"
+  },
+  {
+    "eng": "tidy",
+    "tr": "düzenli",
+    "level": "A2"
+  },
+  {
+    "eng": "tie",
+    "tr": "bağlamak/kravat",
+    "level": "A2"
+  },
+  {
+    "eng": "timetable",
+    "tr": "program",
+    "level": "A2"
+  },
+  {
+    "eng": "tip",
+    "tr": "ipucu/bahşiş",
+    "level": "A2"
+  },
+  {
+    "eng": "title",
+    "tr": "başlık",
+    "level": "A2"
+  },
+  {
+    "eng": "together",
+    "tr": "birlikte",
+    "level": "A2"
+  },
+  {
+    "eng": "toilet",
+    "tr": "tuvalet",
+    "level": "A2"
+  },
+  {
+    "eng": "top",
+    "tr": "tepe/üst",
+    "level": "A2"
+  },
+  {
+    "eng": "total",
+    "tr": "toplam",
+    "level": "A2"
+  },
+  {
+    "eng": "tourist",
+    "tr": "turist",
+    "level": "A2"
+  },
+  {
+    "eng": "towards",
+    "tr": "doğru",
+    "level": "A2"
+  },
+  {
+    "eng": "trade",
+    "tr": "ticaret",
+    "level": "A2"
+  },
+  {
+    "eng": "traditional",
+    "tr": "geleneksel",
+    "level": "A2"
+  },
+  {
+    "eng": "travel",
+    "tr": "seyahat etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "trip",
+    "tr": "gezi",
+    "level": "A2"
+  },
+  {
+    "eng": "trouble",
+    "tr": "sorun",
+    "level": "A2"
+  },
+  {
+    "eng": "true",
+    "tr": "doğru",
+    "level": "A2"
+  },
+  {
+    "eng": "trust",
+    "tr": "güvenmek",
+    "level": "A2"
+  },
+  {
+    "eng": "truth",
+    "tr": "gerçek",
+    "level": "A2"
+  },
+  {
+    "eng": "twice",
+    "tr": "iki kez",
+    "level": "A2"
+  },
+  {
+    "eng": "type",
+    "tr": "tür/yazmak",
+    "level": "A2"
+  },
+  {
+    "eng": "typical",
+    "tr": "tipik",
+    "level": "A2"
+  },
+  {
+    "eng": "underground",
+    "tr": "metro",
+    "level": "A2"
+  },
+  {
+    "eng": "unhappy",
+    "tr": "mutsuz",
+    "level": "A2"
+  },
+  {
+    "eng": "uniform",
+    "tr": "üniforma",
+    "level": "A2"
+  },
+  {
+    "eng": "university",
+    "tr": "üniversite",
+    "level": "A2"
+  },
+  {
+    "eng": "useful",
+    "tr": "faydalı",
+    "level": "A2"
+  },
+  {
+    "eng": "usually",
+    "tr": "genellikle",
+    "level": "A2"
+  },
+  {
+    "eng": "vacation",
+    "tr": "tatil",
+    "level": "A2"
+  },
+  {
+    "eng": "valley",
+    "tr": "vadi",
+    "level": "A2"
+  },
+  {
+    "eng": "various",
+    "tr": "çeşitli",
+    "level": "A2"
+  },
+  {
+    "eng": "victim",
+    "tr": "kurban",
+    "level": "A2"
+  },
+  {
+    "eng": "view",
+    "tr": "manzara",
+    "level": "A2"
+  },
+  {
+    "eng": "village",
+    "tr": "köy",
+    "level": "A2"
+  },
+  {
+    "eng": "visit",
+    "tr": "ziyaret etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "voice",
+    "tr": "ses",
+    "level": "A2"
+  },
+  {
+    "eng": "vote",
+    "tr": "oy vermek",
+    "level": "A2"
+  },
+  {
+    "eng": "wages",
+    "tr": "ücret",
+    "level": "A2"
+  },
+  {
+    "eng": "wait",
+    "tr": "beklemek",
+    "level": "A2"
+  },
+  {
+    "eng": "wake",
+    "tr": "uyanmak",
+    "level": "A2"
+  },
+  {
+    "eng": "war",
+    "tr": "savaş",
+    "level": "A2"
+  },
+  {
+    "eng": "warn",
+    "tr": "uyarmak",
+    "level": "A2"
+  },
+  {
+    "eng": "waste",
+    "tr": "israf etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "way",
+    "tr": "yol/yöntem",
+    "level": "A2"
+  },
+  {
+    "eng": "weather",
+    "tr": "hava durumu",
+    "level": "A2"
+  },
+  {
+    "eng": "website",
+    "tr": "web sitesi",
+    "level": "A2"
+  },
+  {
+    "eng": "wedding",
+    "tr": "düğün",
+    "level": "A2"
+  },
+  {
+    "eng": "weight",
+    "tr": "ağırlık",
+    "level": "A2"
+  },
+  {
+    "eng": "wheel",
+    "tr": "tekerlek",
+    "level": "A2"
+  },
+  {
+    "eng": "while",
+    "tr": "iken",
+    "level": "A2"
+  },
+  {
+    "eng": "wildlife",
+    "tr": "yaban hayatı",
+    "level": "A2"
+  },
+  {
+    "eng": "win",
+    "tr": "kazanmak",
+    "level": "A2"
+  },
+  {
+    "eng": "winner",
+    "tr": "kazanan",
+    "level": "A2"
+  },
+  {
+    "eng": "wish",
+    "tr": "dilemek",
+    "level": "A2"
+  },
+  {
+    "eng": "wonder",
+    "tr": "merak etmek",
+    "level": "A2"
+  },
+  {
+    "eng": "wood",
+    "tr": "ahşap",
+    "level": "A2"
+  },
+  {
+    "eng": "worried",
+    "tr": "endişeli",
+    "level": "A2"
+  },
+  {
+    "eng": "worry",
+    "tr": "endişelenmek",
+    "level": "A2"
+  },
+  {
+    "eng": "yard",
+    "tr": "avlu",
+    "level": "A2"
+  },
+  {
+    "eng": "yet",
+    "tr": "henüz",
+    "level": "A2"
+  },
+  {
+    "eng": "abandon",
+    "tr": "terk etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "absence",
+    "tr": "yokluk",
+    "level": "B1"
+  },
+  {
+    "eng": "absolutely",
+    "tr": "kesinlikle",
+    "level": "B1"
+  },
+  {
+    "eng": "abstract",
+    "tr": "soyut",
+    "level": "B1"
+  },
+  {
+    "eng": "academic",
+    "tr": "akademik",
+    "level": "B1"
+  },
+  {
+    "eng": "access",
+    "tr": "erişim",
+    "level": "B1"
+  },
+  {
+    "eng": "accommodation",
+    "tr": "konaklama",
+    "level": "B1"
+  },
+  {
+    "eng": "accomplish",
+    "tr": "başarmak",
+    "level": "B1"
+  },
+  {
+    "eng": "accurate",
+    "tr": "doğru",
+    "level": "B1"
+  },
+  {
+    "eng": "achieve",
+    "tr": "başarmak",
+    "level": "B1"
+  },
+  {
+    "eng": "acquire",
+    "tr": "edinmek",
+    "level": "B1"
+  },
+  {
+    "eng": "action",
+    "tr": "eylem",
+    "level": "B1"
+  },
+  {
+    "eng": "adapt",
+    "tr": "uyum sağlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "addiction",
+    "tr": "bağımlılık",
+    "level": "B1"
+  },
+  {
+    "eng": "additional",
+    "tr": "ek",
+    "level": "B1"
+  },
+  {
+    "eng": "adequate",
+    "tr": "yeterli",
+    "level": "B1"
+  },
+  {
+    "eng": "adjust",
+    "tr": "ayarlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "administration",
+    "tr": "idare",
+    "level": "B1"
+  },
+  {
+    "eng": "admire",
+    "tr": "hayran olmak",
+    "level": "B1"
+  },
+  {
+    "eng": "adopt",
+    "tr": "benimsemek",
+    "level": "B1"
+  },
+  {
+    "eng": "advance",
+    "tr": "ilerleme",
+    "level": "B1"
+  },
+  {
+    "eng": "advantage",
+    "tr": "avantaj",
+    "level": "B1"
+  },
+  {
+    "eng": "adventure",
+    "tr": "macera",
+    "level": "B1"
+  },
+  {
+    "eng": "advertisement",
+    "tr": "reklam",
+    "level": "B1"
+  },
+  {
+    "eng": "affect",
+    "tr": "etkilemek",
+    "level": "B1"
+  },
+  {
+    "eng": "affection",
+    "tr": "şefkat",
+    "level": "B1"
+  },
+  {
+    "eng": "afford",
+    "tr": "karşılayabilmek",
+    "level": "B1"
+  },
+  {
+    "eng": "affordable",
+    "tr": "uygun fiyatlı",
+    "level": "B1"
+  },
+  {
+    "eng": "agenda",
+    "tr": "gündem",
+    "level": "B1"
+  },
+  {
+    "eng": "aggressive",
+    "tr": "saldırgan",
+    "level": "B1"
+  },
+  {
+    "eng": "agreement",
+    "tr": "anlaşma",
+    "level": "B1"
+  },
+  {
+    "eng": "agriculture",
+    "tr": "tarım",
+    "level": "B1"
+  },
+  {
+    "eng": "aid",
+    "tr": "yardım",
+    "level": "B1"
+  },
+  {
+    "eng": "aim",
+    "tr": "hedeflemek",
+    "level": "B1"
+  },
+  {
+    "eng": "alarming",
+    "tr": "endişe verici",
+    "level": "B1"
+  },
+  {
+    "eng": "algorithm",
+    "tr": "algoritma",
+    "level": "B1"
+  },
+  {
+    "eng": "alliance",
+    "tr": "ittifak",
+    "level": "B1"
+  },
+  {
+    "eng": "allowance",
+    "tr": "ödenek",
+    "level": "B1"
+  },
+  {
+    "eng": "alter",
+    "tr": "değiştirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "alternative",
+    "tr": "alternatif",
+    "level": "B1"
+  },
+  {
+    "eng": "ambition",
+    "tr": "hırs",
+    "level": "B1"
+  },
+  {
+    "eng": "ambitious",
+    "tr": "hırslı",
+    "level": "B1"
+  },
+  {
+    "eng": "amount",
+    "tr": "miktar",
+    "level": "B1"
+  },
+  {
+    "eng": "ancestor",
+    "tr": "ata",
+    "level": "B1"
+  },
+  {
+    "eng": "ancient",
+    "tr": "antik",
+    "level": "B1"
+  },
+  {
+    "eng": "annual",
+    "tr": "yıllık",
+    "level": "B1"
+  },
+  {
+    "eng": "anxiety",
+    "tr": "kaygı",
+    "level": "B1"
+  },
+  {
+    "eng": "anxious",
+    "tr": "kaygılı",
+    "level": "B1"
+  },
+  {
+    "eng": "apologise",
+    "tr": "özür dilemek",
+    "level": "B1"
+  },
+  {
+    "eng": "appeal",
+    "tr": "çekici gelmek",
+    "level": "B1"
+  },
+  {
+    "eng": "appreciate",
+    "tr": "takdir etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "appropriate",
+    "tr": "uygun",
+    "level": "B1"
+  },
+  {
+    "eng": "approval",
+    "tr": "onay",
+    "level": "B1"
+  },
+  {
+    "eng": "argument",
+    "tr": "tartışma",
+    "level": "B1"
+  },
+  {
+    "eng": "arise",
+    "tr": "ortaya çıkmak",
+    "level": "B1"
+  },
+  {
+    "eng": "arrange",
+    "tr": "düzenlemek",
+    "level": "B1"
+  },
+  {
+    "eng": "arrest",
+    "tr": "tutuklamak",
+    "level": "B1"
+  },
+  {
+    "eng": "artificial",
+    "tr": "yapay",
+    "level": "B1"
+  },
+  {
+    "eng": "assessment",
+    "tr": "değerlendirme",
+    "level": "B1"
+  },
+  {
+    "eng": "assist",
+    "tr": "yardım etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "assume",
+    "tr": "varsaymak",
+    "level": "B1"
+  },
+  {
+    "eng": "atmosphere",
+    "tr": "atmosfer",
+    "level": "B1"
+  },
+  {
+    "eng": "attach",
+    "tr": "eklemek",
+    "level": "B1"
+  },
+  {
+    "eng": "attempt",
+    "tr": "denemek",
+    "level": "B1"
+  },
+  {
+    "eng": "attitude",
+    "tr": "tutum",
+    "level": "B1"
+  },
+  {
+    "eng": "attract",
+    "tr": "çekmek",
+    "level": "B1"
+  },
+  {
+    "eng": "authority",
+    "tr": "otorite",
+    "level": "B1"
+  },
+  {
+    "eng": "average",
+    "tr": "ortalama",
+    "level": "B1"
+  },
+  {
+    "eng": "avoid",
+    "tr": "kaçınmak",
+    "level": "B1"
+  },
+  {
+    "eng": "aware",
+    "tr": "farkında",
+    "level": "B1"
+  },
+  {
+    "eng": "balance",
+    "tr": "denge",
+    "level": "B1"
+  },
+  {
+    "eng": "balanced",
+    "tr": "dengeli",
+    "level": "B1"
+  },
+  {
+    "eng": "ban",
+    "tr": "yasaklamak",
+    "level": "B1"
+  },
+  {
+    "eng": "barrier",
+    "tr": "engel",
+    "level": "B1"
+  },
+  {
+    "eng": "behavior",
+    "tr": "davranış",
+    "level": "B1"
+  },
+  {
+    "eng": "behaviour",
+    "tr": "davranış",
+    "level": "B1"
+  },
+  {
+    "eng": "belief",
+    "tr": "inanç",
+    "level": "B1"
+  },
+  {
+    "eng": "benefit",
+    "tr": "fayda",
+    "level": "B1"
+  },
+  {
+    "eng": "bias",
+    "tr": "önyargı",
+    "level": "B1"
+  },
+  {
+    "eng": "blame",
+    "tr": "suçlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "bond",
+    "tr": "bağ",
+    "level": "B1"
+  },
+  {
+    "eng": "border",
+    "tr": "sınır",
+    "level": "B1"
+  },
+  {
+    "eng": "brilliant",
+    "tr": "parlak/harika",
+    "level": "B1"
+  },
+  {
+    "eng": "broadcast",
+    "tr": "yayın yapmak",
+    "level": "B1"
+  },
+  {
+    "eng": "budget",
+    "tr": "bütçe",
+    "level": "B1"
+  },
+  {
+    "eng": "campaign",
+    "tr": "kampanya",
+    "level": "B1"
+  },
+  {
+    "eng": "capable",
+    "tr": "yetenekli",
+    "level": "B1"
+  },
+  {
+    "eng": "capacity",
+    "tr": "kapasite",
+    "level": "B1"
+  },
+  {
+    "eng": "career",
+    "tr": "kariyer",
+    "level": "B1"
+  },
+  {
+    "eng": "category",
+    "tr": "kategori",
+    "level": "B1"
+  },
+  {
+    "eng": "cause",
+    "tr": "neden",
+    "level": "B1"
+  },
+  {
+    "eng": "cautious",
+    "tr": "ihtiyatlı",
+    "level": "B1"
+  },
+  {
+    "eng": "ceremony",
+    "tr": "tören",
+    "level": "B1"
+  },
+  {
+    "eng": "certain",
+    "tr": "belirli",
+    "level": "B1"
+  },
+  {
+    "eng": "challenge",
+    "tr": "meydan okuma",
+    "level": "B1"
+  },
+  {
+    "eng": "character",
+    "tr": "karakter",
+    "level": "B1"
+  },
+  {
+    "eng": "circumstance",
+    "tr": "koşul",
+    "level": "B1"
+  },
+  {
+    "eng": "citizen",
+    "tr": "vatandaş",
+    "level": "B1"
+  },
+  {
+    "eng": "civilization",
+    "tr": "medeniyet",
+    "level": "B1"
+  },
+  {
+    "eng": "claim",
+    "tr": "iddia etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "clarify",
+    "tr": "açıklamak",
+    "level": "B1"
+  },
+  {
+    "eng": "classify",
+    "tr": "sınıflandırmak",
+    "level": "B1"
+  },
+  {
+    "eng": "climate",
+    "tr": "iklim",
+    "level": "B1"
+  },
+  {
+    "eng": "coherent",
+    "tr": "tutarlı",
+    "level": "B1"
+  },
+  {
+    "eng": "collapse",
+    "tr": "çökmek",
+    "level": "B1"
+  },
+  {
+    "eng": "colleague",
+    "tr": "meslektaş",
+    "level": "B1"
+  },
+  {
+    "eng": "combat",
+    "tr": "mücadele etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "combine",
+    "tr": "birleştirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "comfort",
+    "tr": "rahatlık",
+    "level": "B1"
+  },
+  {
+    "eng": "comment",
+    "tr": "yorum",
+    "level": "B1"
+  },
+  {
+    "eng": "commission",
+    "tr": "komisyon",
+    "level": "B1"
+  },
+  {
+    "eng": "committee",
+    "tr": "komite",
+    "level": "B1"
+  },
+  {
+    "eng": "communicate",
+    "tr": "iletişim kurmak",
+    "level": "B1"
+  },
+  {
+    "eng": "community",
+    "tr": "topluluk",
+    "level": "B1"
+  },
+  {
+    "eng": "compact",
+    "tr": "sıkı",
+    "level": "B1"
+  },
+  {
+    "eng": "comparison",
+    "tr": "karşılaştırma",
+    "level": "B1"
+  },
+  {
+    "eng": "compassion",
+    "tr": "şefkat",
+    "level": "B1"
+  },
+  {
+    "eng": "compete",
+    "tr": "rekabet etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "competent",
+    "tr": "yetkin",
+    "level": "B1"
+  },
+  {
+    "eng": "competition",
+    "tr": "yarışma",
+    "level": "B1"
+  },
+  {
+    "eng": "complement",
+    "tr": "tamamlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "complex",
+    "tr": "karmaşık",
+    "level": "B1"
+  },
+  {
+    "eng": "complicated",
+    "tr": "karmaşık",
+    "level": "B1"
+  },
+  {
+    "eng": "comply",
+    "tr": "uymak",
+    "level": "B1"
+  },
+  {
+    "eng": "comprise",
+    "tr": "oluşturmak",
+    "level": "B1"
+  },
+  {
+    "eng": "conceive",
+    "tr": "tasarlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "concentrate",
+    "tr": "konsantre olmak",
+    "level": "B1"
+  },
+  {
+    "eng": "concept",
+    "tr": "kavram",
+    "level": "B1"
+  },
+  {
+    "eng": "concern",
+    "tr": "endişe",
+    "level": "B1"
+  },
+  {
+    "eng": "condition",
+    "tr": "koşul",
+    "level": "B1"
+  },
+  {
+    "eng": "confidence",
+    "tr": "güven",
+    "level": "B1"
+  },
+  {
+    "eng": "confident",
+    "tr": "kendinden emin",
+    "level": "B1"
+  },
+  {
+    "eng": "confirm",
+    "tr": "onaylamak",
+    "level": "B1"
+  },
+  {
+    "eng": "conflict",
+    "tr": "çatışma",
+    "level": "B1"
+  },
+  {
+    "eng": "connection",
+    "tr": "bağlantı",
+    "level": "B1"
+  },
+  {
+    "eng": "consent",
+    "tr": "rıza",
+    "level": "B1"
+  },
+  {
+    "eng": "consider",
+    "tr": "düşünmek",
+    "level": "B1"
+  },
+  {
+    "eng": "consideration",
+    "tr": "değerlendirme",
+    "level": "B1"
+  },
+  {
+    "eng": "construct",
+    "tr": "inşa etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "contribute",
+    "tr": "katkıda bulunmak",
+    "level": "B1"
+  },
+  {
+    "eng": "control",
+    "tr": "kontrol etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "convenient",
+    "tr": "uygun",
+    "level": "B1"
+  },
+  {
+    "eng": "convince",
+    "tr": "ikna etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "cooperate",
+    "tr": "işbirliği yapmak",
+    "level": "B1"
+  },
+  {
+    "eng": "cooperation",
+    "tr": "işbirliği",
+    "level": "B1"
+  },
+  {
+    "eng": "cope",
+    "tr": "başa çıkmak",
+    "level": "B1"
+  },
+  {
+    "eng": "corporation",
+    "tr": "şirket",
+    "level": "B1"
+  },
+  {
+    "eng": "creative",
+    "tr": "yaratıcı",
+    "level": "B1"
+  },
+  {
+    "eng": "crime",
+    "tr": "suç",
+    "level": "B1"
+  },
+  {
+    "eng": "criminal",
+    "tr": "suçlu",
+    "level": "B1"
+  },
+  {
+    "eng": "crisis",
+    "tr": "kriz",
+    "level": "B1"
+  },
+  {
+    "eng": "critical",
+    "tr": "eleştirel",
+    "level": "B1"
+  },
+  {
+    "eng": "criticise",
+    "tr": "eleştirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "curiosity",
+    "tr": "merak",
+    "level": "B1"
+  },
+  {
+    "eng": "curious",
+    "tr": "meraklı",
+    "level": "B1"
+  },
+  {
+    "eng": "current",
+    "tr": "güncel",
+    "level": "B1"
+  },
+  {
+    "eng": "custom",
+    "tr": "gelenek",
+    "level": "B1"
+  },
+  {
+    "eng": "database",
+    "tr": "veri tabanı",
+    "level": "B1"
+  },
+  {
+    "eng": "deadline",
+    "tr": "son tarih",
+    "level": "B1"
+  },
+  {
+    "eng": "deal",
+    "tr": "anlaşma",
+    "level": "B1"
+  },
+  {
+    "eng": "debate",
+    "tr": "tartışma",
+    "level": "B1"
+  },
+  {
+    "eng": "decade",
+    "tr": "on yıl",
+    "level": "B1"
+  },
+  {
+    "eng": "decision",
+    "tr": "karar",
+    "level": "B1"
+  },
+  {
+    "eng": "decline",
+    "tr": "düşmek",
+    "level": "B1"
+  },
+  {
+    "eng": "decrease",
+    "tr": "azalmak",
+    "level": "B1"
+  },
+  {
+    "eng": "define",
+    "tr": "tanımlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "delay",
+    "tr": "gecikme",
+    "level": "B1"
+  },
+  {
+    "eng": "demand",
+    "tr": "talep",
+    "level": "B1"
+  },
+  {
+    "eng": "deny",
+    "tr": "inkâr etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "depend",
+    "tr": "bağlı olmak",
+    "level": "B1"
+  },
+  {
+    "eng": "depression",
+    "tr": "depresyon",
+    "level": "B1"
+  },
+  {
+    "eng": "deserve",
+    "tr": "hak etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "design",
+    "tr": "tasarım",
+    "level": "B1"
+  },
+  {
+    "eng": "despite",
+    "tr": "rağmen",
+    "level": "B1"
+  },
+  {
+    "eng": "determination",
+    "tr": "kararlılık",
+    "level": "B1"
+  },
+  {
+    "eng": "determine",
+    "tr": "belirlemek",
+    "level": "B1"
+  },
+  {
+    "eng": "develop",
+    "tr": "geliştirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "device",
+    "tr": "cihaz",
+    "level": "B1"
+  },
+  {
+    "eng": "difference",
+    "tr": "fark",
+    "level": "B1"
+  },
+  {
+    "eng": "digital",
+    "tr": "dijital",
+    "level": "B1"
+  },
+  {
+    "eng": "dignity",
+    "tr": "onur",
+    "level": "B1"
+  },
+  {
+    "eng": "disadvantage",
+    "tr": "dezavantaj",
+    "level": "B1"
+  },
+  {
+    "eng": "disappear",
+    "tr": "kaybolmak",
+    "level": "B1"
+  },
+  {
+    "eng": "disaster",
+    "tr": "felaket",
+    "level": "B1"
+  },
+  {
+    "eng": "discipline",
+    "tr": "disiplin",
+    "level": "B1"
+  },
+  {
+    "eng": "discover",
+    "tr": "keşfetmek",
+    "level": "B1"
+  },
+  {
+    "eng": "discrimination",
+    "tr": "ayrımcılık",
+    "level": "B1"
+  },
+  {
+    "eng": "disease",
+    "tr": "hastalık",
+    "level": "B1"
+  },
+  {
+    "eng": "distance",
+    "tr": "mesafe",
+    "level": "B1"
+  },
+  {
+    "eng": "distribute",
+    "tr": "dağıtmak",
+    "level": "B1"
+  },
+  {
+    "eng": "diversity",
+    "tr": "çeşitlilik",
+    "level": "B1"
+  },
+  {
+    "eng": "documentary",
+    "tr": "belgesel",
+    "level": "B1"
+  },
+  {
+    "eng": "domestic",
+    "tr": "iç",
+    "level": "B1"
+  },
+  {
+    "eng": "donate",
+    "tr": "bağışlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "doubt",
+    "tr": "şüphe",
+    "level": "B1"
+  },
+  {
+    "eng": "dramatic",
+    "tr": "dramatik",
+    "level": "B1"
+  },
+  {
+    "eng": "drought",
+    "tr": "kuraklık",
+    "level": "B1"
+  },
+  {
+    "eng": "economy",
+    "tr": "ekonomi",
+    "level": "B1"
+  },
+  {
+    "eng": "education",
+    "tr": "eğitim",
+    "level": "B1"
+  },
+  {
+    "eng": "effective",
+    "tr": "etkili",
+    "level": "B1"
+  },
+  {
+    "eng": "efficient",
+    "tr": "verimli",
+    "level": "B1"
+  },
+  {
+    "eng": "effort",
+    "tr": "çaba",
+    "level": "B1"
+  },
+  {
+    "eng": "elderly",
+    "tr": "yaşlı",
+    "level": "B1"
+  },
+  {
+    "eng": "elect",
+    "tr": "seçmek",
+    "level": "B1"
+  },
+  {
+    "eng": "election",
+    "tr": "seçim",
+    "level": "B1"
+  },
+  {
+    "eng": "emotion",
+    "tr": "duygu",
+    "level": "B1"
+  },
+  {
+    "eng": "employment",
+    "tr": "istihdam",
+    "level": "B1"
+  },
+  {
+    "eng": "enable",
+    "tr": "sağlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "encourage",
+    "tr": "teşvik etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "energy",
+    "tr": "enerji",
+    "level": "B1"
+  },
+  {
+    "eng": "enormous",
+    "tr": "devasa",
+    "level": "B1"
+  },
+  {
+    "eng": "enthusiasm",
+    "tr": "coşku",
+    "level": "B1"
+  },
+  {
+    "eng": "equality",
+    "tr": "eşitlik",
+    "level": "B1"
+  },
+  {
+    "eng": "essential",
+    "tr": "temel/esansiyel",
+    "level": "B1"
+  },
+  {
+    "eng": "eventually",
+    "tr": "sonunda",
+    "level": "B1"
+  },
+  {
+    "eng": "evidence",
+    "tr": "kanıt",
+    "level": "B1"
+  },
+  {
+    "eng": "evolution",
+    "tr": "evrim",
+    "level": "B1"
+  },
+  {
+    "eng": "exclude",
+    "tr": "dışlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "exist",
+    "tr": "var olmak",
+    "level": "B1"
+  },
+  {
+    "eng": "expand",
+    "tr": "genişlemek",
+    "level": "B1"
+  },
+  {
+    "eng": "expect",
+    "tr": "beklemek",
+    "level": "B1"
+  },
+  {
+    "eng": "experiment",
+    "tr": "deney",
+    "level": "B1"
+  },
+  {
+    "eng": "expert",
+    "tr": "uzman",
+    "level": "B1"
+  },
+  {
+    "eng": "exploit",
+    "tr": "sömürmek",
+    "level": "B1"
+  },
+  {
+    "eng": "explore",
+    "tr": "keşfetmek",
+    "level": "B1"
+  },
+  {
+    "eng": "export",
+    "tr": "ihraç etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "express",
+    "tr": "ifade etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "extend",
+    "tr": "uzatmak",
+    "level": "B1"
+  },
+  {
+    "eng": "extreme",
+    "tr": "aşırı",
+    "level": "B1"
+  },
+  {
+    "eng": "facility",
+    "tr": "tesis",
+    "level": "B1"
+  },
+  {
+    "eng": "factor",
+    "tr": "etken",
+    "level": "B1"
+  },
+  {
+    "eng": "failure",
+    "tr": "başarısızlık",
+    "level": "B1"
+  },
+  {
+    "eng": "faith",
+    "tr": "inanç",
+    "level": "B1"
+  },
+  {
+    "eng": "familiar",
+    "tr": "tanıdık",
+    "level": "B1"
+  },
+  {
+    "eng": "fault",
+    "tr": "hata/kusur",
+    "level": "B1"
+  },
+  {
+    "eng": "feature",
+    "tr": "özellik",
+    "level": "B1"
+  },
+  {
+    "eng": "finance",
+    "tr": "finans",
+    "level": "B1"
+  },
+  {
+    "eng": "flexible",
+    "tr": "esnek",
+    "level": "B1"
+  },
+  {
+    "eng": "focus",
+    "tr": "odaklanmak",
+    "level": "B1"
+  },
+  {
+    "eng": "force",
+    "tr": "zorlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "formal",
+    "tr": "resmi",
+    "level": "B1"
+  },
+  {
+    "eng": "foundation",
+    "tr": "vakıf",
+    "level": "B1"
+  },
+  {
+    "eng": "freedom",
+    "tr": "özgürlük",
+    "level": "B1"
+  },
+  {
+    "eng": "frequently",
+    "tr": "sık sık",
+    "level": "B1"
+  },
+  {
+    "eng": "fund",
+    "tr": "fon",
+    "level": "B1"
+  },
+  {
+    "eng": "gap",
+    "tr": "boşluk",
+    "level": "B1"
+  },
+  {
+    "eng": "gender",
+    "tr": "cinsiyet",
+    "level": "B1"
+  },
+  {
+    "eng": "generation",
+    "tr": "nesil",
+    "level": "B1"
+  },
+  {
+    "eng": "genuine",
+    "tr": "gerçek",
+    "level": "B1"
+  },
+  {
+    "eng": "global",
+    "tr": "küresel",
+    "level": "B1"
+  },
+  {
+    "eng": "goal",
+    "tr": "hedef",
+    "level": "B1"
+  },
+  {
+    "eng": "government",
+    "tr": "hükümet",
+    "level": "B1"
+  },
+  {
+    "eng": "grateful",
+    "tr": "minnettar",
+    "level": "B1"
+  },
+  {
+    "eng": "growth",
+    "tr": "büyüme",
+    "level": "B1"
+  },
+  {
+    "eng": "guarantee",
+    "tr": "garanti vermek",
+    "level": "B1"
+  },
+  {
+    "eng": "guideline",
+    "tr": "kılavuz",
+    "level": "B1"
+  },
+  {
+    "eng": "guilty",
+    "tr": "suçlu",
+    "level": "B1"
+  },
+  {
+    "eng": "habit",
+    "tr": "alışkanlık",
+    "level": "B1"
+  },
+  {
+    "eng": "habitat",
+    "tr": "habitat",
+    "level": "B1"
+  },
+  {
+    "eng": "handle",
+    "tr": "başa çıkmak",
+    "level": "B1"
+  },
+  {
+    "eng": "hardship",
+    "tr": "zorluk",
+    "level": "B1"
+  },
+  {
+    "eng": "heritage",
+    "tr": "miras",
+    "level": "B1"
+  },
+  {
+    "eng": "historical",
+    "tr": "tarihi",
+    "level": "B1"
+  },
+  {
+    "eng": "honour",
+    "tr": "onur",
+    "level": "B1"
+  },
+  {
+    "eng": "huge",
+    "tr": "devasa",
+    "level": "B1"
+  },
+  {
+    "eng": "humanity",
+    "tr": "insanlık",
+    "level": "B1"
+  },
+  {
+    "eng": "ideal",
+    "tr": "ideal",
+    "level": "B1"
+  },
+  {
+    "eng": "identify",
+    "tr": "tanımlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "illegal",
+    "tr": "yasadışı",
+    "level": "B1"
+  },
+  {
+    "eng": "immediately",
+    "tr": "hemen",
+    "level": "B1"
+  },
+  {
+    "eng": "immigration",
+    "tr": "göç",
+    "level": "B1"
+  },
+  {
+    "eng": "impact",
+    "tr": "etki",
+    "level": "B1"
+  },
+  {
+    "eng": "impression",
+    "tr": "izlenim",
+    "level": "B1"
+  },
+  {
+    "eng": "improve",
+    "tr": "iyileştirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "income",
+    "tr": "gelir",
+    "level": "B1"
+  },
+  {
+    "eng": "increase",
+    "tr": "artırmak",
+    "level": "B1"
+  },
+  {
+    "eng": "individual",
+    "tr": "birey",
+    "level": "B1"
+  },
+  {
+    "eng": "industrial",
+    "tr": "endüstriyel",
+    "level": "B1"
+  },
+  {
+    "eng": "inflation",
+    "tr": "enflasyon",
+    "level": "B1"
+  },
+  {
+    "eng": "influence",
+    "tr": "etki",
+    "level": "B1"
+  },
+  {
+    "eng": "ingredient",
+    "tr": "malzeme",
+    "level": "B1"
+  },
+  {
+    "eng": "inherit",
+    "tr": "miras almak",
+    "level": "B1"
+  },
+  {
+    "eng": "injury",
+    "tr": "yaralanma",
+    "level": "B1"
+  },
+  {
+    "eng": "innocent",
+    "tr": "masum",
+    "level": "B1"
+  },
+  {
+    "eng": "inspiration",
+    "tr": "ilham",
+    "level": "B1"
+  },
+  {
+    "eng": "inspire",
+    "tr": "ilham vermek",
+    "level": "B1"
+  },
+  {
+    "eng": "intelligent",
+    "tr": "zeki",
+    "level": "B1"
+  },
+  {
+    "eng": "intention",
+    "tr": "niyet",
+    "level": "B1"
+  },
+  {
+    "eng": "interaction",
+    "tr": "etkileşim",
+    "level": "B1"
+  },
+  {
+    "eng": "interest",
+    "tr": "ilgi",
+    "level": "B1"
+  },
+  {
+    "eng": "introduce",
+    "tr": "tanıştırmak",
+    "level": "B1"
+  },
+  {
+    "eng": "invest",
+    "tr": "yatırım yapmak",
+    "level": "B1"
+  },
+  {
+    "eng": "involve",
+    "tr": "dahil etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "issue",
+    "tr": "sorun",
+    "level": "B1"
+  },
+  {
+    "eng": "judge",
+    "tr": "yargılamak",
+    "level": "B1"
+  },
+  {
+    "eng": "justice",
+    "tr": "adalet",
+    "level": "B1"
+  },
+  {
+    "eng": "knowledge",
+    "tr": "bilgi",
+    "level": "B1"
+  },
+  {
+    "eng": "lack",
+    "tr": "eksiklik",
+    "level": "B1"
+  },
+  {
+    "eng": "landscape",
+    "tr": "manzara",
+    "level": "B1"
+  },
+  {
+    "eng": "launch",
+    "tr": "başlatmak",
+    "level": "B1"
+  },
+  {
+    "eng": "leadership",
+    "tr": "liderlik",
+    "level": "B1"
+  },
+  {
+    "eng": "legal",
+    "tr": "yasal",
+    "level": "B1"
+  },
+  {
+    "eng": "limit",
+    "tr": "sınır",
+    "level": "B1"
+  },
+  {
+    "eng": "literacy",
+    "tr": "okuryazarlık",
+    "level": "B1"
+  },
+  {
+    "eng": "local",
+    "tr": "yerel",
+    "level": "B1"
+  },
+  {
+    "eng": "logical",
+    "tr": "mantıklı",
+    "level": "B1"
+  },
+  {
+    "eng": "lonely",
+    "tr": "yalnız",
+    "level": "B1"
+  },
+  {
+    "eng": "loyalty",
+    "tr": "sadakat",
+    "level": "B1"
+  },
+  {
+    "eng": "major",
+    "tr": "büyük/önemli",
+    "level": "B1"
+  },
+  {
+    "eng": "majority",
+    "tr": "çoğunluk",
+    "level": "B1"
+  },
+  {
+    "eng": "manage",
+    "tr": "yönetmek",
+    "level": "B1"
+  },
+  {
+    "eng": "manufacture",
+    "tr": "üretmek",
+    "level": "B1"
+  },
+  {
+    "eng": "maximum",
+    "tr": "maksimum",
+    "level": "B1"
+  },
+  {
+    "eng": "measurement",
+    "tr": "ölçüm",
+    "level": "B1"
+  },
+  {
+    "eng": "media",
+    "tr": "medya",
+    "level": "B1"
+  },
+  {
+    "eng": "mental",
+    "tr": "zihinsel",
+    "level": "B1"
+  },
+  {
+    "eng": "mention",
+    "tr": "bahsetmek",
+    "level": "B1"
+  },
+  {
+    "eng": "method",
+    "tr": "yöntem",
+    "level": "B1"
+  },
+  {
+    "eng": "minimum",
+    "tr": "minimum",
+    "level": "B1"
+  },
+  {
+    "eng": "minor",
+    "tr": "küçük/önemsiz",
+    "level": "B1"
+  },
+  {
+    "eng": "minority",
+    "tr": "azınlık",
+    "level": "B1"
+  },
+  {
+    "eng": "mission",
+    "tr": "görev",
+    "level": "B1"
+  },
+  {
+    "eng": "mix",
+    "tr": "karıştırmak",
+    "level": "B1"
+  },
+  {
+    "eng": "moderate",
+    "tr": "ılımlı",
+    "level": "B1"
+  },
+  {
+    "eng": "moral",
+    "tr": "ahlaki",
+    "level": "B1"
+  },
+  {
+    "eng": "motivate",
+    "tr": "motive etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "motivation",
+    "tr": "motivasyon",
+    "level": "B1"
+  },
+  {
+    "eng": "movement",
+    "tr": "hareket",
+    "level": "B1"
+  },
+  {
+    "eng": "necessary",
+    "tr": "gerekli",
+    "level": "B1"
+  },
+  {
+    "eng": "negative",
+    "tr": "olumsuz",
+    "level": "B1"
+  },
+  {
+    "eng": "negotiate",
+    "tr": "müzakere etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "negotiation",
+    "tr": "müzakere",
+    "level": "B1"
+  },
+  {
+    "eng": "network",
+    "tr": "ağ",
+    "level": "B1"
+  },
+  {
+    "eng": "numerous",
+    "tr": "çok sayıda",
+    "level": "B1"
+  },
+  {
+    "eng": "observe",
+    "tr": "gözlemlemek",
+    "level": "B1"
+  },
+  {
+    "eng": "obvious",
+    "tr": "açık/belirgin",
+    "level": "B1"
+  },
+  {
+    "eng": "occupation",
+    "tr": "meslek",
+    "level": "B1"
+  },
+  {
+    "eng": "official",
+    "tr": "resmi",
+    "level": "B1"
+  },
+  {
+    "eng": "ongoing",
+    "tr": "devam eden",
+    "level": "B1"
+  },
+  {
+    "eng": "operate",
+    "tr": "işletmek",
+    "level": "B1"
+  },
+  {
+    "eng": "opportunity",
+    "tr": "fırsat",
+    "level": "B1"
+  },
+  {
+    "eng": "option",
+    "tr": "seçenek",
+    "level": "B1"
+  },
+  {
+    "eng": "ordinary",
+    "tr": "sıradan",
+    "level": "B1"
+  },
+  {
+    "eng": "organize",
+    "tr": "düzenlemek",
+    "level": "B1"
+  },
+  {
+    "eng": "original",
+    "tr": "orijinal",
+    "level": "B1"
+  },
+  {
+    "eng": "participate",
+    "tr": "katılmak",
+    "level": "B1"
+  },
+  {
+    "eng": "particular",
+    "tr": "belirli",
+    "level": "B1"
+  },
+  {
+    "eng": "particularly",
+    "tr": "özellikle",
+    "level": "B1"
+  },
+  {
+    "eng": "passion",
+    "tr": "tutku",
+    "level": "B1"
+  },
+  {
+    "eng": "pattern",
+    "tr": "desen",
+    "level": "B1"
+  },
+  {
+    "eng": "percentage",
+    "tr": "yüzde",
+    "level": "B1"
+  },
+  {
+    "eng": "perception",
+    "tr": "algı",
+    "level": "B1"
+  },
+  {
+    "eng": "perform",
+    "tr": "gerçekleştirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "permission",
+    "tr": "izin",
+    "level": "B1"
+  },
+  {
+    "eng": "persistent",
+    "tr": "ısrarcı",
+    "level": "B1"
+  },
+  {
+    "eng": "philosophy",
+    "tr": "felsefe",
+    "level": "B1"
+  },
+  {
+    "eng": "physical",
+    "tr": "fiziksel",
+    "level": "B1"
+  },
+  {
+    "eng": "political",
+    "tr": "siyasi",
+    "level": "B1"
+  },
+  {
+    "eng": "politician",
+    "tr": "politikacı",
+    "level": "B1"
+  },
+  {
+    "eng": "pollution",
+    "tr": "kirlilik",
+    "level": "B1"
+  },
+  {
+    "eng": "positive",
+    "tr": "olumlu",
+    "level": "B1"
+  },
+  {
+    "eng": "poverty",
+    "tr": "yoksulluk",
+    "level": "B1"
+  },
+  {
+    "eng": "powerful",
+    "tr": "güçlü",
+    "level": "B1"
+  },
+  {
+    "eng": "predict",
+    "tr": "tahmin etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "pressure",
+    "tr": "baskı",
+    "level": "B1"
+  },
+  {
+    "eng": "prevent",
+    "tr": "önlemek",
+    "level": "B1"
+  },
+  {
+    "eng": "principle",
+    "tr": "ilke",
+    "level": "B1"
+  },
+  {
+    "eng": "priority",
+    "tr": "öncelik",
+    "level": "B1"
+  },
+  {
+    "eng": "process",
+    "tr": "süreç",
+    "level": "B1"
+  },
+  {
+    "eng": "professional",
+    "tr": "profesyonel",
+    "level": "B1"
+  },
+  {
+    "eng": "profit",
+    "tr": "kar",
+    "level": "B1"
+  },
+  {
+    "eng": "progress",
+    "tr": "ilerleme",
+    "level": "B1"
+  },
+  {
+    "eng": "protect",
+    "tr": "korumak",
+    "level": "B1"
+  },
+  {
+    "eng": "protest",
+    "tr": "protesto",
+    "level": "B1"
+  },
+  {
+    "eng": "prove",
+    "tr": "kanıtlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "provide",
+    "tr": "sağlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "psychological",
+    "tr": "psikolojik",
+    "level": "B1"
+  },
+  {
+    "eng": "public",
+    "tr": "halka açık",
+    "level": "B1"
+  },
+  {
+    "eng": "publish",
+    "tr": "yayınlamak",
+    "level": "B1"
+  },
+  {
+    "eng": "purpose",
+    "tr": "amaç",
+    "level": "B1"
+  },
+  {
+    "eng": "quality",
+    "tr": "kalite",
+    "level": "B1"
+  },
+  {
+    "eng": "raise",
+    "tr": "yükseltmek",
+    "level": "B1"
+  },
+  {
+    "eng": "react",
+    "tr": "tepki vermek",
+    "level": "B1"
+  },
+  {
+    "eng": "realistic",
+    "tr": "gerçekçi",
+    "level": "B1"
+  },
+  {
+    "eng": "realize",
+    "tr": "fark etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "recognise",
+    "tr": "tanımak",
+    "level": "B1"
+  },
+  {
+    "eng": "recognize",
+    "tr": "tanımak",
+    "level": "B1"
+  },
+  {
+    "eng": "recommend",
+    "tr": "tavsiye etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "recovery",
+    "tr": "iyileşme",
+    "level": "B1"
+  },
+  {
+    "eng": "reflect",
+    "tr": "yansıtmak",
+    "level": "B1"
+  },
+  {
+    "eng": "reform",
+    "tr": "reform",
+    "level": "B1"
+  },
+  {
+    "eng": "refugee",
+    "tr": "mülteci",
+    "level": "B1"
+  },
+  {
+    "eng": "region",
+    "tr": "bölge",
+    "level": "B1"
+  },
+  {
+    "eng": "regulation",
+    "tr": "düzenleme",
+    "level": "B1"
+  },
+  {
+    "eng": "relationship",
+    "tr": "ilişki",
+    "level": "B1"
+  },
+  {
+    "eng": "release",
+    "tr": "serbest bırakmak",
+    "level": "B1"
+  },
+  {
+    "eng": "reliable",
+    "tr": "güvenilir",
+    "level": "B1"
+  },
+  {
+    "eng": "religion",
+    "tr": "din",
+    "level": "B1"
+  },
+  {
+    "eng": "replace",
+    "tr": "değiştirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "represent",
+    "tr": "temsil etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "require",
+    "tr": "gerektirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "research",
+    "tr": "araştırma",
+    "level": "B1"
+  },
+  {
+    "eng": "resource",
+    "tr": "kaynak",
+    "level": "B1"
+  },
+  {
+    "eng": "respect",
+    "tr": "saygı",
+    "level": "B1"
+  },
+  {
+    "eng": "respond",
+    "tr": "yanıt vermek",
+    "level": "B1"
+  },
+  {
+    "eng": "responsibility",
+    "tr": "sorumluluk",
+    "level": "B1"
+  },
+  {
+    "eng": "responsible",
+    "tr": "sorumlu",
+    "level": "B1"
+  },
+  {
+    "eng": "review",
+    "tr": "incelemek",
+    "level": "B1"
+  },
+  {
+    "eng": "risk",
+    "tr": "risk",
+    "level": "B1"
+  },
+  {
+    "eng": "role",
+    "tr": "rol",
+    "level": "B1"
+  },
+  {
+    "eng": "routine",
+    "tr": "rutin",
+    "level": "B1"
+  },
+  {
+    "eng": "schedule",
+    "tr": "program",
+    "level": "B1"
+  },
+  {
+    "eng": "scientific",
+    "tr": "bilimsel",
+    "level": "B1"
+  },
+  {
+    "eng": "section",
+    "tr": "bölüm",
+    "level": "B1"
+  },
+  {
+    "eng": "secure",
+    "tr": "güvenli",
+    "level": "B1"
+  },
+  {
+    "eng": "seek",
+    "tr": "aramak",
+    "level": "B1"
+  },
+  {
+    "eng": "select",
+    "tr": "seçmek",
+    "level": "B1"
+  },
+  {
+    "eng": "sensitive",
+    "tr": "hassas",
+    "level": "B1"
+  },
+  {
+    "eng": "series",
+    "tr": "dizi",
+    "level": "B1"
+  },
+  {
+    "eng": "severe",
+    "tr": "şiddetli",
+    "level": "B1"
+  },
+  {
+    "eng": "shortage",
+    "tr": "kıtlık",
+    "level": "B1"
+  },
+  {
+    "eng": "situation",
+    "tr": "durum",
+    "level": "B1"
+  },
+  {
+    "eng": "society",
+    "tr": "toplum",
+    "level": "B1"
+  },
+  {
+    "eng": "solidarity",
+    "tr": "dayanışma",
+    "level": "B1"
+  },
+  {
+    "eng": "solution",
+    "tr": "çözüm",
+    "level": "B1"
+  },
+  {
+    "eng": "source",
+    "tr": "kaynak",
+    "level": "B1"
+  },
+  {
+    "eng": "specific",
+    "tr": "belirli",
+    "level": "B1"
+  },
+  {
+    "eng": "stability",
+    "tr": "istikrar",
+    "level": "B1"
+  },
+  {
+    "eng": "statement",
+    "tr": "açıklama",
+    "level": "B1"
+  },
+  {
+    "eng": "statistics",
+    "tr": "istatistik",
+    "level": "B1"
+  },
+  {
+    "eng": "status",
+    "tr": "durum",
+    "level": "B1"
+  },
+  {
+    "eng": "strengthen",
+    "tr": "güçlendirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "stress",
+    "tr": "stres",
+    "level": "B1"
+  },
+  {
+    "eng": "structure",
+    "tr": "yapı",
+    "level": "B1"
+  },
+  {
+    "eng": "struggle",
+    "tr": "mücadele etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "success",
+    "tr": "başarı",
+    "level": "B1"
+  },
+  {
+    "eng": "suffering",
+    "tr": "acı çekme",
+    "level": "B1"
+  },
+  {
+    "eng": "supply",
+    "tr": "tedarik",
+    "level": "B1"
+  },
+  {
+    "eng": "support",
+    "tr": "desteklemek",
+    "level": "B1"
+  },
+  {
+    "eng": "survive",
+    "tr": "hayatta kalmak",
+    "level": "B1"
+  },
+  {
+    "eng": "system",
+    "tr": "sistem",
+    "level": "B1"
+  },
+  {
+    "eng": "talent",
+    "tr": "yetenek",
+    "level": "B1"
+  },
+  {
+    "eng": "task",
+    "tr": "görev",
+    "level": "B1"
+  },
+  {
+    "eng": "technology",
+    "tr": "teknoloji",
+    "level": "B1"
+  },
+  {
+    "eng": "teenager",
+    "tr": "ergen",
+    "level": "B1"
+  },
+  {
+    "eng": "tension",
+    "tr": "gerilim",
+    "level": "B1"
+  },
+  {
+    "eng": "territory",
+    "tr": "toprak",
+    "level": "B1"
+  },
+  {
+    "eng": "threat",
+    "tr": "tehdit",
+    "level": "B1"
+  },
+  {
+    "eng": "tolerance",
+    "tr": "hoşgörü",
+    "level": "B1"
+  },
+  {
+    "eng": "topic",
+    "tr": "konu",
+    "level": "B1"
+  },
+  {
+    "eng": "tradition",
+    "tr": "gelenek",
+    "level": "B1"
+  },
+  {
+    "eng": "training",
+    "tr": "eğitim",
+    "level": "B1"
+  },
+  {
+    "eng": "translate",
+    "tr": "çevirmek",
+    "level": "B1"
+  },
+  {
+    "eng": "treat",
+    "tr": "tedavi etmek",
+    "level": "B1"
+  },
+  {
+    "eng": "treatment",
+    "tr": "tedavi",
+    "level": "B1"
+  },
+  {
+    "eng": "typical",
+    "tr": "tipik",
+    "level": "B1"
+  },
+  {
+    "eng": "unemployment",
+    "tr": "işsizlik",
+    "level": "B1"
+  },
+  {
+    "eng": "unfair",
+    "tr": "haksız",
+    "level": "B1"
+  },
+  {
+    "eng": "unique",
+    "tr": "benzersiz",
+    "level": "B1"
+  },
+  {
+    "eng": "universe",
+    "tr": "evren",
+    "level": "B1"
+  },
+  {
+    "eng": "upset",
+    "tr": "üzgün",
+    "level": "B1"
+  },
+  {
+    "eng": "urban",
+    "tr": "kentsel",
+    "level": "B1"
+  },
+  {
+    "eng": "value",
+    "tr": "değer",
+    "level": "B1"
+  },
+  {
+    "eng": "variety",
+    "tr": "çeşitlilik",
+    "level": "B1"
+  },
+  {
+    "eng": "violence",
+    "tr": "şiddet",
+    "level": "B1"
+  },
+  {
+    "eng": "violent",
+    "tr": "şiddetli",
+    "level": "B1"
+  },
+  {
+    "eng": "volunteer",
+    "tr": "gönüllü",
+    "level": "B1"
+  },
+  {
+    "eng": "wealth",
+    "tr": "servet",
+    "level": "B1"
+  },
+  {
+    "eng": "weapon",
+    "tr": "silah",
+    "level": "B1"
+  },
+  {
+    "eng": "welfare",
+    "tr": "refah",
+    "level": "B1"
+  },
+  {
+    "eng": "whereas",
+    "tr": "oysa",
+    "level": "B1"
+  },
+  {
+    "eng": "whether",
+    "tr": "olup olmadığı",
+    "level": "B1"
+  },
+  {
+    "eng": "widespread",
+    "tr": "yaygın",
+    "level": "B1"
+  },
+  {
+    "eng": "willing",
+    "tr": "istekli",
+    "level": "B1"
+  },
+  {
+    "eng": "abolish",
+    "tr": "kaldırmak",
+    "level": "B2"
+  },
+  {
+    "eng": "abstain",
+    "tr": "kaçınmak",
+    "level": "B2"
+  },
+  {
+    "eng": "accommodate",
+    "tr": "barındırmak",
+    "level": "B2"
+  },
+  {
+    "eng": "accountability",
+    "tr": "hesap verebilirlik",
+    "level": "B2"
+  },
+  {
+    "eng": "accumulate",
+    "tr": "biriktirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "acknowledge",
+    "tr": "kabul etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "acute",
+    "tr": "şiddetli",
+    "level": "B2"
+  },
+  {
+    "eng": "adamant",
+    "tr": "kararlı",
+    "level": "B2"
+  },
+  {
+    "eng": "adaptive",
+    "tr": "uyarlanabilir",
+    "level": "B2"
+  },
+  {
+    "eng": "adhere",
+    "tr": "bağlı kalmak",
+    "level": "B2"
+  },
+  {
+    "eng": "adversity",
+    "tr": "zorluk",
+    "level": "B2"
+  },
+  {
+    "eng": "advocate",
+    "tr": "savunmak",
+    "level": "B2"
+  },
+  {
+    "eng": "aesthetic",
+    "tr": "estetik",
+    "level": "B2"
+  },
+  {
+    "eng": "affluent",
+    "tr": "varlıklı",
+    "level": "B2"
+  },
+  {
+    "eng": "aggregate",
+    "tr": "toplam",
+    "level": "B2"
+  },
+  {
+    "eng": "agile",
+    "tr": "çevik",
+    "level": "B2"
+  },
+  {
+    "eng": "allocate",
+    "tr": "tahsis etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "ambiguity",
+    "tr": "belirsizlik",
+    "level": "B2"
+  },
+  {
+    "eng": "ambiguous",
+    "tr": "belirsiz",
+    "level": "B2"
+  },
+  {
+    "eng": "analyse",
+    "tr": "analiz etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "analyze",
+    "tr": "analiz etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "anecdote",
+    "tr": "fıkra",
+    "level": "B2"
+  },
+  {
+    "eng": "anomaly",
+    "tr": "anomali",
+    "level": "B2"
+  },
+  {
+    "eng": "anticipate",
+    "tr": "beklemek",
+    "level": "B2"
+  },
+  {
+    "eng": "apparent",
+    "tr": "görünür",
+    "level": "B2"
+  },
+  {
+    "eng": "approximately",
+    "tr": "yaklaşık",
+    "level": "B2"
+  },
+  {
+    "eng": "aspect",
+    "tr": "yön",
+    "level": "B2"
+  },
+  {
+    "eng": "assert",
+    "tr": "ileri sürmek",
+    "level": "B2"
+  },
+  {
+    "eng": "assess",
+    "tr": "değerlendirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "assign",
+    "tr": "atamak",
+    "level": "B2"
+  },
+  {
+    "eng": "assumption",
+    "tr": "varsayım",
+    "level": "B2"
+  },
+  {
+    "eng": "attribute",
+    "tr": "özellik",
+    "level": "B2"
+  },
+  {
+    "eng": "audit",
+    "tr": "denetim",
+    "level": "B2"
+  },
+  {
+    "eng": "awareness",
+    "tr": "farkındalık",
+    "level": "B2"
+  },
+  {
+    "eng": "benchmark",
+    "tr": "ölçüt",
+    "level": "B2"
+  },
+  {
+    "eng": "bilateral",
+    "tr": "ikili",
+    "level": "B2"
+  },
+  {
+    "eng": "blueprint",
+    "tr": "plan",
+    "level": "B2"
+  },
+  {
+    "eng": "boundary",
+    "tr": "sınır",
+    "level": "B2"
+  },
+  {
+    "eng": "breakthrough",
+    "tr": "atılım",
+    "level": "B2"
+  },
+  {
+    "eng": "bureaucratic",
+    "tr": "bürokratik",
+    "level": "B2"
+  },
+  {
+    "eng": "catalyst",
+    "tr": "katalizör",
+    "level": "B2"
+  },
+  {
+    "eng": "catastrophe",
+    "tr": "felaket",
+    "level": "B2"
+  },
+  {
+    "eng": "cognitive",
+    "tr": "bilişsel",
+    "level": "B2"
+  },
+  {
+    "eng": "coherence",
+    "tr": "tutarlılık",
+    "level": "B2"
+  },
+  {
+    "eng": "cohesion",
+    "tr": "uyum",
+    "level": "B2"
+  },
+  {
+    "eng": "collaborate",
+    "tr": "işbirliği yapmak",
+    "level": "B2"
+  },
+  {
+    "eng": "commitment",
+    "tr": "taahhüt",
+    "level": "B2"
+  },
+  {
+    "eng": "commodity",
+    "tr": "ticari mal",
+    "level": "B2"
+  },
+  {
+    "eng": "compensate",
+    "tr": "telafi etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "compensation",
+    "tr": "tazminat",
+    "level": "B2"
+  },
+  {
+    "eng": "competence",
+    "tr": "yetkinlik",
+    "level": "B2"
+  },
+  {
+    "eng": "component",
+    "tr": "bileşen",
+    "level": "B2"
+  },
+  {
+    "eng": "comprehensive",
+    "tr": "kapsamlı",
+    "level": "B2"
+  },
+  {
+    "eng": "compromise",
+    "tr": "uzlaşma",
+    "level": "B2"
+  },
+  {
+    "eng": "concede",
+    "tr": "kabul etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "concurrent",
+    "tr": "eş zamanlı",
+    "level": "B2"
+  },
+  {
+    "eng": "confiscate",
+    "tr": "el koymak",
+    "level": "B2"
+  },
+  {
+    "eng": "conform",
+    "tr": "uymak",
+    "level": "B2"
+  },
+  {
+    "eng": "confront",
+    "tr": "yüzleşmek",
+    "level": "B2"
+  },
+  {
+    "eng": "consequence",
+    "tr": "sonuç",
+    "level": "B2"
+  },
+  {
+    "eng": "considerable",
+    "tr": "önemli miktarda",
+    "level": "B2"
+  },
+  {
+    "eng": "consist",
+    "tr": "oluşmak",
+    "level": "B2"
+  },
+  {
+    "eng": "consistent",
+    "tr": "tutarlı",
+    "level": "B2"
+  },
+  {
+    "eng": "consolidate",
+    "tr": "pekiştirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "constitute",
+    "tr": "oluşturmak",
+    "level": "B2"
+  },
+  {
+    "eng": "constitution",
+    "tr": "anayasa",
+    "level": "B2"
+  },
+  {
+    "eng": "constraint",
+    "tr": "kısıtlama",
+    "level": "B2"
+  },
+  {
+    "eng": "contaminate",
+    "tr": "kirletmek",
+    "level": "B2"
+  },
+  {
+    "eng": "contempt",
+    "tr": "küçümseme",
+    "level": "B2"
+  },
+  {
+    "eng": "context",
+    "tr": "bağlam",
+    "level": "B2"
+  },
+  {
+    "eng": "contradict",
+    "tr": "çelişmek",
+    "level": "B2"
+  },
+  {
+    "eng": "contradiction",
+    "tr": "çelişki",
+    "level": "B2"
+  },
+  {
+    "eng": "controversial",
+    "tr": "tartışmalı",
+    "level": "B2"
+  },
+  {
+    "eng": "controversy",
+    "tr": "tartışma",
+    "level": "B2"
+  },
+  {
+    "eng": "convene",
+    "tr": "toplamak",
+    "level": "B2"
+  },
+  {
+    "eng": "convention",
+    "tr": "kongre",
+    "level": "B2"
+  },
+  {
+    "eng": "coordinate",
+    "tr": "koordine etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "coordination",
+    "tr": "koordinasyon",
+    "level": "B2"
+  },
+  {
+    "eng": "correlate",
+    "tr": "ilişkilendirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "corruption",
+    "tr": "yolsuzluk",
+    "level": "B2"
+  },
+  {
+    "eng": "counterpart",
+    "tr": "muadil",
+    "level": "B2"
+  },
+  {
+    "eng": "credible",
+    "tr": "güvenilir",
+    "level": "B2"
+  },
+  {
+    "eng": "crucial",
+    "tr": "kritik",
+    "level": "B2"
+  },
+  {
+    "eng": "cumulative",
+    "tr": "birikimli",
+    "level": "B2"
+  },
+  {
+    "eng": "curriculum",
+    "tr": "müfredat",
+    "level": "B2"
+  },
+  {
+    "eng": "cynical",
+    "tr": "sinik",
+    "level": "B2"
+  },
+  {
+    "eng": "decentralize",
+    "tr": "ademi merkezileştirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "deception",
+    "tr": "aldatma",
+    "level": "B2"
+  },
+  {
+    "eng": "decisive",
+    "tr": "kararlı",
+    "level": "B2"
+  },
+  {
+    "eng": "deduce",
+    "tr": "çıkarsama yapmak",
+    "level": "B2"
+  },
+  {
+    "eng": "default",
+    "tr": "varsayılan",
+    "level": "B2"
+  },
+  {
+    "eng": "deferred",
+    "tr": "ertelenmiş",
+    "level": "B2"
+  },
+  {
+    "eng": "deficit",
+    "tr": "açık",
+    "level": "B2"
+  },
+  {
+    "eng": "definition",
+    "tr": "tanım",
+    "level": "B2"
+  },
+  {
+    "eng": "delegate",
+    "tr": "yetki devretmek",
+    "level": "B2"
+  },
+  {
+    "eng": "deliberate",
+    "tr": "kasıtlı",
+    "level": "B2"
+  },
+  {
+    "eng": "democracy",
+    "tr": "demokrasi",
+    "level": "B2"
+  },
+  {
+    "eng": "demographic",
+    "tr": "demografik",
+    "level": "B2"
+  },
+  {
+    "eng": "demonstrate",
+    "tr": "göstermek",
+    "level": "B2"
+  },
+  {
+    "eng": "deplete",
+    "tr": "tüketmek",
+    "level": "B2"
+  },
+  {
+    "eng": "deprive",
+    "tr": "yoksun bırakmak",
+    "level": "B2"
+  },
+  {
+    "eng": "derive",
+    "tr": "türetmek",
+    "level": "B2"
+  },
+  {
+    "eng": "detect",
+    "tr": "tespit etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "deterioration",
+    "tr": "kötüleşme",
+    "level": "B2"
+  },
+  {
+    "eng": "diagnose",
+    "tr": "teşhis koymak",
+    "level": "B2"
+  },
+  {
+    "eng": "diminish",
+    "tr": "azaltmak",
+    "level": "B2"
+  },
+  {
+    "eng": "disclose",
+    "tr": "açıklamak",
+    "level": "B2"
+  },
+  {
+    "eng": "discourse",
+    "tr": "söylem",
+    "level": "B2"
+  },
+  {
+    "eng": "discriminate",
+    "tr": "ayrımcılık yapmak",
+    "level": "B2"
+  },
+  {
+    "eng": "dismiss",
+    "tr": "reddetmek",
+    "level": "B2"
+  },
+  {
+    "eng": "disparity",
+    "tr": "eşitsizlik",
+    "level": "B2"
+  },
+  {
+    "eng": "disseminate",
+    "tr": "yaymak",
+    "level": "B2"
+  },
+  {
+    "eng": "distinguish",
+    "tr": "ayırt etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "distribution",
+    "tr": "dağıtım",
+    "level": "B2"
+  },
+  {
+    "eng": "diverse",
+    "tr": "çeşitli",
+    "level": "B2"
+  },
+  {
+    "eng": "diversify",
+    "tr": "çeşitlendirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "dominant",
+    "tr": "baskın",
+    "level": "B2"
+  },
+  {
+    "eng": "dominate",
+    "tr": "hükmetmek",
+    "level": "B2"
+  },
+  {
+    "eng": "duration",
+    "tr": "süre",
+    "level": "B2"
+  },
+  {
+    "eng": "dynamic",
+    "tr": "dinamik",
+    "level": "B2"
+  },
+  {
+    "eng": "economic",
+    "tr": "ekonomik",
+    "level": "B2"
+  },
+  {
+    "eng": "ecosystem",
+    "tr": "ekosistem",
+    "level": "B2"
+  },
+  {
+    "eng": "elaborate",
+    "tr": "ayrıntılı",
+    "level": "B2"
+  },
+  {
+    "eng": "eliminate",
+    "tr": "ortadan kaldırmak",
+    "level": "B2"
+  },
+  {
+    "eng": "embrace",
+    "tr": "kucaklamak",
+    "level": "B2"
+  },
+  {
+    "eng": "emerge",
+    "tr": "ortaya çıkmak",
+    "level": "B2"
+  },
+  {
+    "eng": "emphasise",
+    "tr": "vurgulamak",
+    "level": "B2"
+  },
+  {
+    "eng": "enforce",
+    "tr": "uygulamak",
+    "level": "B2"
+  },
+  {
+    "eng": "enhance",
+    "tr": "geliştirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "equity",
+    "tr": "hakkaniyet",
+    "level": "B2"
+  },
+  {
+    "eng": "establish",
+    "tr": "kurmak",
+    "level": "B2"
+  },
+  {
+    "eng": "evaluate",
+    "tr": "değerlendirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "evolve",
+    "tr": "evrilmek",
+    "level": "B2"
+  },
+  {
+    "eng": "exception",
+    "tr": "istisna",
+    "level": "B2"
+  },
+  {
+    "eng": "explicit",
+    "tr": "açık",
+    "level": "B2"
+  },
+  {
+    "eng": "extinction",
+    "tr": "neslin tükenmesi",
+    "level": "B2"
+  },
+  {
+    "eng": "facilitate",
+    "tr": "kolaylaştırmak",
+    "level": "B2"
+  },
+  {
+    "eng": "flaw",
+    "tr": "kusur",
+    "level": "B2"
+  },
+  {
+    "eng": "fluctuation",
+    "tr": "dalgalanma",
+    "level": "B2"
+  },
+  {
+    "eng": "framework",
+    "tr": "çerçeve",
+    "level": "B2"
+  },
+  {
+    "eng": "function",
+    "tr": "işlev",
+    "level": "B2"
+  },
+  {
+    "eng": "fundamental",
+    "tr": "temel",
+    "level": "B2"
+  },
+  {
+    "eng": "generate",
+    "tr": "üretmek",
+    "level": "B2"
+  },
+  {
+    "eng": "globalization",
+    "tr": "küreselleşme",
+    "level": "B2"
+  },
+  {
+    "eng": "governance",
+    "tr": "yönetişim",
+    "level": "B2"
+  },
+  {
+    "eng": "grant",
+    "tr": "hibe/vermek",
+    "level": "B2"
+  },
+  {
+    "eng": "hierarchy",
+    "tr": "hiyerarşi",
+    "level": "B2"
+  },
+  {
+    "eng": "highlight",
+    "tr": "vurgulamak",
+    "level": "B2"
+  },
+  {
+    "eng": "hypothesis",
+    "tr": "hipotez",
+    "level": "B2"
+  },
+  {
+    "eng": "identical",
+    "tr": "özdeş",
+    "level": "B2"
+  },
+  {
+    "eng": "ideology",
+    "tr": "ideoloji",
+    "level": "B2"
+  },
+  {
+    "eng": "illustrate",
+    "tr": "örneklemek",
+    "level": "B2"
+  },
+  {
+    "eng": "implement",
+    "tr": "uygulamak",
+    "level": "B2"
+  },
+  {
+    "eng": "imply",
+    "tr": "ima etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "impose",
+    "tr": "dayatmak",
+    "level": "B2"
+  },
+  {
+    "eng": "impress",
+    "tr": "etkilemek",
+    "level": "B2"
+  },
+  {
+    "eng": "incorporate",
+    "tr": "dahil etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "indicate",
+    "tr": "belirtmek",
+    "level": "B2"
+  },
+  {
+    "eng": "inevitable",
+    "tr": "kaçınılmaz",
+    "level": "B2"
+  },
+  {
+    "eng": "infrastructure",
+    "tr": "altyapı",
+    "level": "B2"
+  },
+  {
+    "eng": "initiative",
+    "tr": "girişim",
+    "level": "B2"
+  },
+  {
+    "eng": "innovation",
+    "tr": "yenilik",
+    "level": "B2"
+  },
+  {
+    "eng": "insight",
+    "tr": "içgörü",
+    "level": "B2"
+  },
+  {
+    "eng": "institution",
+    "tr": "kurum",
+    "level": "B2"
+  },
+  {
+    "eng": "integration",
+    "tr": "entegrasyon",
+    "level": "B2"
+  },
+  {
+    "eng": "intense",
+    "tr": "yoğun",
+    "level": "B2"
+  },
+  {
+    "eng": "interpret",
+    "tr": "yorumlamak",
+    "level": "B2"
+  },
+  {
+    "eng": "intervention",
+    "tr": "müdahale",
+    "level": "B2"
+  },
+  {
+    "eng": "intricate",
+    "tr": "karmaşık",
+    "level": "B2"
+  },
+  {
+    "eng": "investigate",
+    "tr": "araştırmak",
+    "level": "B2"
+  },
+  {
+    "eng": "investigation",
+    "tr": "soruşturma",
+    "level": "B2"
+  },
+  {
+    "eng": "justify",
+    "tr": "haklı çıkarmak",
+    "level": "B2"
+  },
+  {
+    "eng": "labour",
+    "tr": "emek/işgücü",
+    "level": "B2"
+  },
+  {
+    "eng": "legislation",
+    "tr": "mevzuat",
+    "level": "B2"
+  },
+  {
+    "eng": "maintain",
+    "tr": "sürdürmek",
+    "level": "B2"
+  },
+  {
+    "eng": "manipulate",
+    "tr": "manipüle etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "mechanism",
+    "tr": "mekanizma",
+    "level": "B2"
+  },
+  {
+    "eng": "mediate",
+    "tr": "arabuluculuk yapmak",
+    "level": "B2"
+  },
+  {
+    "eng": "migrate",
+    "tr": "göç etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "migration",
+    "tr": "göç",
+    "level": "B2"
+  },
+  {
+    "eng": "minimize",
+    "tr": "en aza indirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "mobilise",
+    "tr": "seferber etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "modify",
+    "tr": "değiştirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "momentum",
+    "tr": "ivme",
+    "level": "B2"
+  },
+  {
+    "eng": "monitor",
+    "tr": "izlemek",
+    "level": "B2"
+  },
+  {
+    "eng": "narrative",
+    "tr": "anlatı",
+    "level": "B2"
+  },
+  {
+    "eng": "notion",
+    "tr": "kavram",
+    "level": "B2"
+  },
+  {
+    "eng": "objective",
+    "tr": "amaç",
+    "level": "B2"
+  },
+  {
+    "eng": "obligation",
+    "tr": "yükümlülük",
+    "level": "B2"
+  },
+  {
+    "eng": "obstacle",
+    "tr": "engel",
+    "level": "B2"
+  },
+  {
+    "eng": "obtain",
+    "tr": "elde etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "occur",
+    "tr": "meydana gelmek",
+    "level": "B2"
+  },
+  {
+    "eng": "opposition",
+    "tr": "muhalefet",
+    "level": "B2"
+  },
+  {
+    "eng": "oppression",
+    "tr": "baskı",
+    "level": "B2"
+  },
+  {
+    "eng": "optimal",
+    "tr": "optimal",
+    "level": "B2"
+  },
+  {
+    "eng": "outcome",
+    "tr": "sonuç",
+    "level": "B2"
+  },
+  {
+    "eng": "overcome",
+    "tr": "üstesinden gelmek",
+    "level": "B2"
+  },
+  {
+    "eng": "overlap",
+    "tr": "örtüşmek",
+    "level": "B2"
+  },
+  {
+    "eng": "perceive",
+    "tr": "algılamak",
+    "level": "B2"
+  },
+  {
+    "eng": "perspective",
+    "tr": "bakış açısı",
+    "level": "B2"
+  },
+  {
+    "eng": "phenomenon",
+    "tr": "fenomen",
+    "level": "B2"
+  },
+  {
+    "eng": "polarisation",
+    "tr": "kutuplaşma",
+    "level": "B2"
+  },
+  {
+    "eng": "policy",
+    "tr": "politika",
+    "level": "B2"
+  },
+  {
+    "eng": "potential",
+    "tr": "potansiyel",
+    "level": "B2"
+  },
+  {
+    "eng": "precedent",
+    "tr": "emsal",
+    "level": "B2"
+  },
+  {
+    "eng": "precise",
+    "tr": "kesin",
+    "level": "B2"
+  },
+  {
+    "eng": "preserve",
+    "tr": "korumak",
+    "level": "B2"
+  },
+  {
+    "eng": "prevailing",
+    "tr": "hâkim",
+    "level": "B2"
+  },
+  {
+    "eng": "prior",
+    "tr": "önceki",
+    "level": "B2"
+  },
+  {
+    "eng": "proactive",
+    "tr": "proaktif",
+    "level": "B2"
+  },
+  {
+    "eng": "procedure",
+    "tr": "prosedür",
+    "level": "B2"
+  },
+  {
+    "eng": "proliferation",
+    "tr": "çoğalma",
+    "level": "B2"
+  },
+  {
+    "eng": "prominent",
+    "tr": "öne çıkan",
+    "level": "B2"
+  },
+  {
+    "eng": "promote",
+    "tr": "teşvik etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "proportion",
+    "tr": "oran",
+    "level": "B2"
+  },
+  {
+    "eng": "pursue",
+    "tr": "takip etmek",
+    "level": "B2"
+  },
+  {
+    "eng": "reconciliation",
+    "tr": "uzlaşma",
+    "level": "B2"
+  },
+  {
+    "eng": "regulate",
+    "tr": "düzenlemek",
+    "level": "B2"
+  },
+  {
+    "eng": "reinforce",
+    "tr": "pekiştirmek",
+    "level": "B2"
+  },
+  {
+    "eng": "relevant",
+    "tr": "ilgili",
+    "level": "B2"
+  },
+  {
+    "eng": "rely",
+    "tr": "güvenmek",
+    "level": "B2"
+  },
+  {
+    "eng": "resilience",
+    "tr": "dayanıklılık",
+    "level": "B2"
+  },
+  {
+    "eng": "resistance",
+    "tr": "direnç",
+    "level": "B2"
+  },
+  {
+    "eng": "resolution",
+    "tr": "çözüm",
+    "level": "B2"
+  },
+  {
+    "eng": "resolve",
+    "tr": "çözmek",
+    "level": "B2"
+  },
+  {
+    "eng": "restrict",
+    "tr": "kısıtlamak",
+    "level": "B2"
+  },
+  {
+    "eng": "reveal",
+    "tr": "ortaya çıkarmak",
+    "level": "B2"
+  },
+  {
+    "eng": "revenue",
+    "tr": "gelir",
+    "level": "B2"
+  },
+  {
+    "eng": "revolution",
+    "tr": "devrim",
+    "level": "B2"
+  },
+  {
+    "eng": "scenario",
+    "tr": "senaryo",
+    "level": "B2"
+  },
+  {
+    "eng": "scheme",
+    "tr": "plan/şema",
+    "level": "B2"
+  },
+  {
+    "eng": "scrutiny",
+    "tr": "inceleme",
+    "level": "B2"
+  },
+  {
+    "eng": "sector",
+    "tr": "sektör",
+    "level": "B2"
+  },
+  {
+    "eng": "segregation",
+    "tr": "ayrımcılık",
+    "level": "B2"
+  },
+  {
+    "eng": "sequence",
+    "tr": "dizi",
+    "level": "B2"
+  },
+  {
+    "eng": "shift",
+    "tr": "kaymak/vardiya",
+    "level": "B2"
+  },
+  {
+    "eng": "significant",
+    "tr": "önemli",
+    "level": "B2"
+  },
+  {
+    "eng": "stagnation",
+    "tr": "durgunluk",
+    "level": "B2"
+  },
+  {
+    "eng": "stimulate",
+    "tr": "uyarmak",
+    "level": "B2"
+  },
+  {
+    "eng": "stimulus",
+    "tr": "uyaran",
+    "level": "B2"
+  },
+  {
+    "eng": "strategy",
+    "tr": "strateji",
+    "level": "B2"
+  },
+  {
+    "eng": "subsequent",
+    "tr": "sonraki",
+    "level": "B2"
+  },
+  {
+    "eng": "sufficient",
+    "tr": "yeterli",
+    "level": "B2"
+  },
+  {
+    "eng": "summarise",
+    "tr": "özetlemek",
+    "level": "B2"
+  },
+  {
+    "eng": "sustainable",
+    "tr": "sürdürülebilir",
+    "level": "B2"
+  },
+  {
+    "eng": "systemic",
+    "tr": "sistemik",
+    "level": "B2"
+  },
+  {
+    "eng": "tendency",
+    "tr": "eğilim",
+    "level": "B2"
+  },
+  {
+    "eng": "theme",
+    "tr": "tema",
+    "level": "B2"
+  },
+  {
+    "eng": "theory",
+    "tr": "teori",
+    "level": "B2"
+  },
+  {
+    "eng": "thereby",
+    "tr": "böylece",
+    "level": "B2"
+  },
+  {
+    "eng": "threshold",
+    "tr": "eşik",
+    "level": "B2"
+  },
+  {
+    "eng": "trajectory",
+    "tr": "yörünge",
+    "level": "B2"
+  },
+  {
+    "eng": "transform",
+    "tr": "dönüştürmek",
+    "level": "B2"
+  },
+  {
+    "eng": "transition",
+    "tr": "geçiş",
+    "level": "B2"
+  },
+  {
+    "eng": "trend",
+    "tr": "eğilim",
+    "level": "B2"
+  },
+  {
+    "eng": "trigger",
+    "tr": "tetiklemek",
+    "level": "B2"
+  },
+  {
+    "eng": "turbulence",
+    "tr": "çalkantı",
+    "level": "B2"
+  },
+  {
+    "eng": "ultimately",
+    "tr": "nihayetinde",
+    "level": "B2"
+  },
+  {
+    "eng": "urbanisation",
+    "tr": "kentleşme",
+    "level": "B2"
+  },
+  {
+    "eng": "utilize",
+    "tr": "kullanmak",
+    "level": "B2"
+  },
+  {
+    "eng": "variable",
+    "tr": "değişken",
+    "level": "B2"
+  },
+  {
+    "eng": "vision",
+    "tr": "vizyon",
+    "level": "B2"
+  },
+  {
+    "eng": "vulnerability",
+    "tr": "kırılganlık",
+    "level": "B2"
+  },
+  {
+    "eng": "abdicate",
+    "tr": "vazgeçmek",
+    "level": "C1"
+  },
+  {
+    "eng": "aberration",
+    "tr": "sapma",
+    "level": "C1"
+  },
+  {
+    "eng": "abrogate",
+    "tr": "feshetmek",
+    "level": "C1"
+  },
+  {
+    "eng": "acquiesce",
+    "tr": "razı olmak",
+    "level": "C1"
+  },
+  {
+    "eng": "acrimony",
+    "tr": "sertlik",
+    "level": "C1"
+  },
+  {
+    "eng": "admonish",
+    "tr": "uyarmak",
+    "level": "C1"
+  },
+  {
+    "eng": "admonition",
+    "tr": "uyarı",
+    "level": "C1"
+  },
+  {
+    "eng": "aggravate",
+    "tr": "kötüleştirmek",
+    "level": "C1"
+  },
+  {
+    "eng": "agnostic",
+    "tr": "agnostik",
+    "level": "C1"
+  },
+  {
+    "eng": "alacrity",
+    "tr": "şevk",
+    "level": "C1"
+  },
+  {
+    "eng": "alienate",
+    "tr": "yabancılaştırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "allegation",
+    "tr": "iddia",
+    "level": "C1"
+  },
+  {
+    "eng": "alleviate",
+    "tr": "hafifletmek",
+    "level": "C1"
+  },
+  {
+    "eng": "allure",
+    "tr": "çekicilik",
+    "level": "C1"
+  },
+  {
+    "eng": "altruistic",
+    "tr": "fedakarca",
+    "level": "C1"
+  },
+  {
+    "eng": "ambivalence",
+    "tr": "kararsızlık",
+    "level": "C1"
+  },
+  {
+    "eng": "ambivalent",
+    "tr": "kararsız",
+    "level": "C1"
+  },
+  {
+    "eng": "ameliorate",
+    "tr": "iyileştirmek",
+    "level": "C1"
+  },
+  {
+    "eng": "anachronistic",
+    "tr": "zamana aykırı",
+    "level": "C1"
+  },
+  {
+    "eng": "analogy",
+    "tr": "benzetme",
+    "level": "C1"
+  },
+  {
+    "eng": "anarchy",
+    "tr": "anarşi",
+    "level": "C1"
+  },
+  {
+    "eng": "antagonism",
+    "tr": "düşmanlık",
+    "level": "C1"
+  },
+  {
+    "eng": "antagonist",
+    "tr": "düşman",
+    "level": "C1"
+  },
+  {
+    "eng": "antagonize",
+    "tr": "düşman kazanmak",
+    "level": "C1"
+  },
+  {
+    "eng": "antipathy",
+    "tr": "antipatik",
+    "level": "C1"
+  },
+  {
+    "eng": "apathy",
+    "tr": "ilgisizlik",
+    "level": "C1"
+  },
+  {
+    "eng": "apprehensive",
+    "tr": "kaygılı",
+    "level": "C1"
+  },
+  {
+    "eng": "arbitrary",
+    "tr": "keyfi",
+    "level": "C1"
+  },
+  {
+    "eng": "archaic",
+    "tr": "arkaik",
+    "level": "C1"
+  },
+  {
+    "eng": "arduous",
+    "tr": "güç",
+    "level": "C1"
+  },
+  {
+    "eng": "articulate",
+    "tr": "açık sözlü",
+    "level": "C1"
+  },
+  {
+    "eng": "ascendancy",
+    "tr": "üstünlük",
+    "level": "C1"
+  },
+  {
+    "eng": "aspiration",
+    "tr": "özlem",
+    "level": "C1"
+  },
+  {
+    "eng": "aspire",
+    "tr": "arzulamak",
+    "level": "C1"
+  },
+  {
+    "eng": "assiduous",
+    "tr": "gayretli",
+    "level": "C1"
+  },
+  {
+    "eng": "astute",
+    "tr": "kurnaz",
+    "level": "C1"
+  },
+  {
+    "eng": "atone",
+    "tr": "kefaret ödemek",
+    "level": "C1"
+  },
+  {
+    "eng": "atrocity",
+    "tr": "vahşet",
+    "level": "C1"
+  },
+  {
+    "eng": "audacious",
+    "tr": "gözüpek",
+    "level": "C1"
+  },
+  {
+    "eng": "audacity",
+    "tr": "cüret",
+    "level": "C1"
+  },
+  {
+    "eng": "augment",
+    "tr": "artırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "austerity",
+    "tr": "kemer sıkma",
+    "level": "C1"
+  },
+  {
+    "eng": "authoritarian",
+    "tr": "otoriter",
+    "level": "C1"
+  },
+  {
+    "eng": "autonomy",
+    "tr": "otonomi",
+    "level": "C1"
+  },
+  {
+    "eng": "aversion",
+    "tr": "tiksinti",
+    "level": "C1"
+  },
+  {
+    "eng": "axiom",
+    "tr": "aksiyom",
+    "level": "C1"
+  },
+  {
+    "eng": "belligerent",
+    "tr": "saldırgan",
+    "level": "C1"
+  },
+  {
+    "eng": "benevolent",
+    "tr": "hayırsever",
+    "level": "C1"
+  },
+  {
+    "eng": "benign",
+    "tr": "iyi huylu",
+    "level": "C1"
+  },
+  {
+    "eng": "blatant",
+    "tr": "açık",
+    "level": "C1"
+  },
+  {
+    "eng": "brevity",
+    "tr": "kısalık",
+    "level": "C1"
+  },
+  {
+    "eng": "bureaucracy",
+    "tr": "bürokrasi",
+    "level": "C1"
+  },
+  {
+    "eng": "callous",
+    "tr": "duygusuz",
+    "level": "C1"
+  },
+  {
+    "eng": "candid",
+    "tr": "samimi",
+    "level": "C1"
+  },
+  {
+    "eng": "candor",
+    "tr": "dürüstlük",
+    "level": "C1"
+  },
+  {
+    "eng": "capitulate",
+    "tr": "teslim olmak",
+    "level": "C1"
+  },
+  {
+    "eng": "capricious",
+    "tr": "kaprisli",
+    "level": "C1"
+  },
+  {
+    "eng": "caustic",
+    "tr": "yakıcı",
+    "level": "C1"
+  },
+  {
+    "eng": "censorship",
+    "tr": "sansür",
+    "level": "C1"
+  },
+  {
+    "eng": "censure",
+    "tr": "kınamak",
+    "level": "C1"
+  },
+  {
+    "eng": "chronic",
+    "tr": "kronik",
+    "level": "C1"
+  },
+  {
+    "eng": "circumspect",
+    "tr": "ihtiyatlı",
+    "level": "C1"
+  },
+  {
+    "eng": "circumvent",
+    "tr": "atlatmak",
+    "level": "C1"
+  },
+  {
+    "eng": "clandestine",
+    "tr": "gizli",
+    "level": "C1"
+  },
+  {
+    "eng": "clemency",
+    "tr": "merhamet",
+    "level": "C1"
+  },
+  {
+    "eng": "coerce",
+    "tr": "zorlamak",
+    "level": "C1"
+  },
+  {
+    "eng": "cogent",
+    "tr": "ikna edici",
+    "level": "C1"
+  },
+  {
+    "eng": "coincide",
+    "tr": "çakışmak",
+    "level": "C1"
+  },
+  {
+    "eng": "colonialism",
+    "tr": "sömürgecilik",
+    "level": "C1"
+  },
+  {
+    "eng": "compelling",
+    "tr": "zorlayıcı/çarpıcı",
+    "level": "C1"
+  },
+  {
+    "eng": "complacency",
+    "tr": "rehavet",
+    "level": "C1"
+  },
+  {
+    "eng": "complacent",
+    "tr": "kendinden memnun",
+    "level": "C1"
+  },
+  {
+    "eng": "compliance",
+    "tr": "uyum",
+    "level": "C1"
+  },
+  {
+    "eng": "concise",
+    "tr": "özlü",
+    "level": "C1"
+  },
+  {
+    "eng": "condescending",
+    "tr": "küçümseyici",
+    "level": "C1"
+  },
+  {
+    "eng": "conjecture",
+    "tr": "tahmin",
+    "level": "C1"
+  },
+  {
+    "eng": "consensus",
+    "tr": "uzlaşma",
+    "level": "C1"
+  },
+  {
+    "eng": "contemplate",
+    "tr": "düşünmek",
+    "level": "C1"
+  },
+  {
+    "eng": "contentious",
+    "tr": "tartışmalı",
+    "level": "C1"
+  },
+  {
+    "eng": "convoluted",
+    "tr": "girift",
+    "level": "C1"
+  },
+  {
+    "eng": "corroborate",
+    "tr": "doğrulamak",
+    "level": "C1"
+  },
+  {
+    "eng": "corrosive",
+    "tr": "aşındırıcı",
+    "level": "C1"
+  },
+  {
+    "eng": "criterion",
+    "tr": "kriter",
+    "level": "C1"
+  },
+  {
+    "eng": "cryptic",
+    "tr": "gizemli",
+    "level": "C1"
+  },
+  {
+    "eng": "cunning",
+    "tr": "kurnaz",
+    "level": "C1"
+  },
+  {
+    "eng": "curtail",
+    "tr": "kısaltmak",
+    "level": "C1"
+  },
+  {
+    "eng": "cynicism",
+    "tr": "sinizm",
+    "level": "C1"
+  },
+  {
+    "eng": "debacle",
+    "tr": "bozgun",
+    "level": "C1"
+  },
+  {
+    "eng": "decadent",
+    "tr": "çökmekte olan",
+    "level": "C1"
+  },
+  {
+    "eng": "deceptive",
+    "tr": "yanıltıcı",
+    "level": "C1"
+  },
+  {
+    "eng": "decipher",
+    "tr": "çözmek",
+    "level": "C1"
+  },
+  {
+    "eng": "decry",
+    "tr": "kötülemek",
+    "level": "C1"
+  },
+  {
+    "eng": "deference",
+    "tr": "saygı",
+    "level": "C1"
+  },
+  {
+    "eng": "deficiency",
+    "tr": "eksiklik",
+    "level": "C1"
+  },
+  {
+    "eng": "defunct",
+    "tr": "artık var olmayan",
+    "level": "C1"
+  },
+  {
+    "eng": "demagogue",
+    "tr": "demagog",
+    "level": "C1"
+  },
+  {
+    "eng": "demeaning",
+    "tr": "aşağılayıcı",
+    "level": "C1"
+  },
+  {
+    "eng": "demographics",
+    "tr": "demografik",
+    "level": "C1"
+  },
+  {
+    "eng": "denounce",
+    "tr": "kınamak",
+    "level": "C1"
+  },
+  {
+    "eng": "depict",
+    "tr": "tasvir etmek",
+    "level": "C1"
+  },
+  {
+    "eng": "derogatory",
+    "tr": "aşağılayıcı",
+    "level": "C1"
+  },
+  {
+    "eng": "desolate",
+    "tr": "ıssız",
+    "level": "C1"
+  },
+  {
+    "eng": "destabilise",
+    "tr": "istikrarsızlaştırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "deteriorate",
+    "tr": "kötüleşmek",
+    "level": "C1"
+  },
+  {
+    "eng": "devastating",
+    "tr": "yıkıcı",
+    "level": "C1"
+  },
+  {
+    "eng": "deviate",
+    "tr": "sapmak",
+    "level": "C1"
+  },
+  {
+    "eng": "devious",
+    "tr": "hilekâr",
+    "level": "C1"
+  },
+  {
+    "eng": "dichotomy",
+    "tr": "ikilik",
+    "level": "C1"
+  },
+  {
+    "eng": "diffident",
+    "tr": "utangaç",
+    "level": "C1"
+  },
+  {
+    "eng": "dilemma",
+    "tr": "ikilem",
+    "level": "C1"
+  },
+  {
+    "eng": "dilettante",
+    "tr": "amatör",
+    "level": "C1"
+  },
+  {
+    "eng": "diligent",
+    "tr": "çalışkan",
+    "level": "C1"
+  },
+  {
+    "eng": "discreet",
+    "tr": "ihtiyatlı",
+    "level": "C1"
+  },
+  {
+    "eng": "discrepancy",
+    "tr": "tutarsızlık",
+    "level": "C1"
+  },
+  {
+    "eng": "disdainful",
+    "tr": "küçümseyici",
+    "level": "C1"
+  },
+  {
+    "eng": "disillusioned",
+    "tr": "hayali kırılmış",
+    "level": "C1"
+  },
+  {
+    "eng": "dismantle",
+    "tr": "sökmek",
+    "level": "C1"
+  },
+  {
+    "eng": "disparate",
+    "tr": "farklı",
+    "level": "C1"
+  },
+  {
+    "eng": "disposition",
+    "tr": "eğilim",
+    "level": "C1"
+  },
+  {
+    "eng": "dissent",
+    "tr": "muhalefet",
+    "level": "C1"
+  },
+  {
+    "eng": "distinction",
+    "tr": "ayrım",
+    "level": "C1"
+  },
+  {
+    "eng": "diverge",
+    "tr": "ayrılmak",
+    "level": "C1"
+  },
+  {
+    "eng": "dogma",
+    "tr": "dogma",
+    "level": "C1"
+  },
+  {
+    "eng": "dogmatic",
+    "tr": "dogmatik",
+    "level": "C1"
+  },
+  {
+    "eng": "dubious",
+    "tr": "şüpheli",
+    "level": "C1"
+  },
+  {
+    "eng": "duplicitous",
+    "tr": "ikiyüzlü",
+    "level": "C1"
+  },
+  {
+    "eng": "durable",
+    "tr": "dayanıklı",
+    "level": "C1"
+  },
+  {
+    "eng": "ebullient",
+    "tr": "coşkulu",
+    "level": "C1"
+  },
+  {
+    "eng": "eccentric",
+    "tr": "eksantrik",
+    "level": "C1"
+  },
+  {
+    "eng": "eclectic",
+    "tr": "seçmeci",
+    "level": "C1"
+  },
+  {
+    "eng": "effusive",
+    "tr": "coşkun",
+    "level": "C1"
+  },
+  {
+    "eng": "egregious",
+    "tr": "skandal",
+    "level": "C1"
+  },
+  {
+    "eng": "eloquent",
+    "tr": "belagatlı",
+    "level": "C1"
+  },
+  {
+    "eng": "elusive",
+    "tr": "anlaşılması güç",
+    "level": "C1"
+  },
+  {
+    "eng": "emancipate",
+    "tr": "özgürleştirmek",
+    "level": "C1"
+  },
+  {
+    "eng": "empirical",
+    "tr": "ampirik",
+    "level": "C1"
+  },
+  {
+    "eng": "empower",
+    "tr": "güçlendirmek",
+    "level": "C1"
+  },
+  {
+    "eng": "emulate",
+    "tr": "taklit etmek",
+    "level": "C1"
+  },
+  {
+    "eng": "encompass",
+    "tr": "kapsamak",
+    "level": "C1"
+  },
+  {
+    "eng": "endemic",
+    "tr": "endemik",
+    "level": "C1"
+  },
+  {
+    "eng": "enigmatic",
+    "tr": "gizemli",
+    "level": "C1"
+  },
+  {
+    "eng": "enlighten",
+    "tr": "aydınlatmak",
+    "level": "C1"
+  },
+  {
+    "eng": "enormous",
+    "tr": "muazzam",
+    "level": "C1"
+  },
+  {
+    "eng": "entitlement",
+    "tr": "hak",
+    "level": "C1"
+  },
+  {
+    "eng": "ephemeral",
+    "tr": "geçici",
+    "level": "C1"
+  },
+  {
+    "eng": "equivocal",
+    "tr": "muğlak",
+    "level": "C1"
+  },
+  {
+    "eng": "eradicate",
+    "tr": "kökünü kazımak",
+    "level": "C1"
+  },
+  {
+    "eng": "erudite",
+    "tr": "bilgili",
+    "level": "C1"
+  },
+  {
+    "eng": "esoteric",
+    "tr": "ezoterik",
+    "level": "C1"
+  },
+  {
+    "eng": "ethical",
+    "tr": "etik",
+    "level": "C1"
+  },
+  {
+    "eng": "euphemism",
+    "tr": "örtmece",
+    "level": "C1"
+  },
+  {
+    "eng": "exacerbate",
+    "tr": "şiddetlendirmek",
+    "level": "C1"
+  },
+  {
+    "eng": "exaggerate",
+    "tr": "abartmak",
+    "level": "C1"
+  },
+  {
+    "eng": "exorbitant",
+    "tr": "fahiş",
+    "level": "C1"
+  },
+  {
+    "eng": "expedite",
+    "tr": "hızlandırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "extrapolate",
+    "tr": "tahmin yürütmek",
+    "level": "C1"
+  },
+  {
+    "eng": "exuberant",
+    "tr": "coşkun",
+    "level": "C1"
+  },
+  {
+    "eng": "facetious",
+    "tr": "şakacı",
+    "level": "C1"
+  },
+  {
+    "eng": "fallacy",
+    "tr": "yanılgı",
+    "level": "C1"
+  },
+  {
+    "eng": "fanaticism",
+    "tr": "fanatizm",
+    "level": "C1"
+  },
+  {
+    "eng": "fastidious",
+    "tr": "titiz",
+    "level": "C1"
+  },
+  {
+    "eng": "feign",
+    "tr": "numarasını yapmak",
+    "level": "C1"
+  },
+  {
+    "eng": "fervent",
+    "tr": "ateşli",
+    "level": "C1"
+  },
+  {
+    "eng": "fluctuate",
+    "tr": "dalgalanmak",
+    "level": "C1"
+  },
+  {
+    "eng": "formidable",
+    "tr": "zorlu",
+    "level": "C1"
+  },
+  {
+    "eng": "forthcoming",
+    "tr": "yaklaşan/açık sözlü",
+    "level": "C1"
+  },
+  {
+    "eng": "foster",
+    "tr": "desteklemek",
+    "level": "C1"
+  },
+  {
+    "eng": "fragile",
+    "tr": "kırılgan",
+    "level": "C1"
+  },
+  {
+    "eng": "friction",
+    "tr": "sürtüşme",
+    "level": "C1"
+  },
+  {
+    "eng": "frugal",
+    "tr": "tutumlu",
+    "level": "C1"
+  },
+  {
+    "eng": "furtive",
+    "tr": "gizli",
+    "level": "C1"
+  },
+  {
+    "eng": "futile",
+    "tr": "beyhude",
+    "level": "C1"
+  },
+  {
+    "eng": "garrulous",
+    "tr": "çok konuşan",
+    "level": "C1"
+  },
+  {
+    "eng": "gradual",
+    "tr": "kademeli",
+    "level": "C1"
+  },
+  {
+    "eng": "grandiloquent",
+    "tr": "şişirilmiş",
+    "level": "C1"
+  },
+  {
+    "eng": "gratuitous",
+    "tr": "gereksiz",
+    "level": "C1"
+  },
+  {
+    "eng": "gregarious",
+    "tr": "sosyal",
+    "level": "C1"
+  },
+  {
+    "eng": "groundbreaking",
+    "tr": "çığır açan",
+    "level": "C1"
+  },
+  {
+    "eng": "guileless",
+    "tr": "saf",
+    "level": "C1"
+  },
+  {
+    "eng": "hegemony",
+    "tr": "hegemonya",
+    "level": "C1"
+  },
+  {
+    "eng": "hinder",
+    "tr": "engellemek",
+    "level": "C1"
+  },
+  {
+    "eng": "holistic",
+    "tr": "bütüncül",
+    "level": "C1"
+  },
+  {
+    "eng": "homogeneous",
+    "tr": "homojen",
+    "level": "C1"
+  },
+  {
+    "eng": "hubris",
+    "tr": "kibir",
+    "level": "C1"
+  },
+  {
+    "eng": "hyperbole",
+    "tr": "abartma",
+    "level": "C1"
+  },
+  {
+    "eng": "hypocrisy",
+    "tr": "ikiyüzlülük",
+    "level": "C1"
+  },
+  {
+    "eng": "hypocrite",
+    "tr": "ikiyüzlü",
+    "level": "C1"
+  },
+  {
+    "eng": "iconoclast",
+    "tr": "ikonoklast",
+    "level": "C1"
+  },
+  {
+    "eng": "idiosyncratic",
+    "tr": "özgün",
+    "level": "C1"
+  },
+  {
+    "eng": "ignoble",
+    "tr": "alçak",
+    "level": "C1"
+  },
+  {
+    "eng": "imminent",
+    "tr": "yakın",
+    "level": "C1"
+  },
+  {
+    "eng": "impartial",
+    "tr": "tarafsız",
+    "level": "C1"
+  },
+  {
+    "eng": "impede",
+    "tr": "engellemek",
+    "level": "C1"
+  },
+  {
+    "eng": "impertinent",
+    "tr": "saygısız",
+    "level": "C1"
+  },
+  {
+    "eng": "implicit",
+    "tr": "örtük",
+    "level": "C1"
+  },
+  {
+    "eng": "incentive",
+    "tr": "teşvik",
+    "level": "C1"
+  },
+  {
+    "eng": "incite",
+    "tr": "kışkırtmak",
+    "level": "C1"
+  },
+  {
+    "eng": "incompatible",
+    "tr": "uyumsuz",
+    "level": "C1"
+  },
+  {
+    "eng": "inconsistent",
+    "tr": "tutarsız",
+    "level": "C1"
+  },
+  {
+    "eng": "incorrigible",
+    "tr": "ıslah olmaz",
+    "level": "C1"
+  },
+  {
+    "eng": "indigenous",
+    "tr": "yerli",
+    "level": "C1"
+  },
+  {
+    "eng": "indispensable",
+    "tr": "vazgeçilmez",
+    "level": "C1"
+  },
+  {
+    "eng": "indolent",
+    "tr": "tembel",
+    "level": "C1"
+  },
+  {
+    "eng": "induce",
+    "tr": "neden olmak",
+    "level": "C1"
+  },
+  {
+    "eng": "inept",
+    "tr": "beceriksiz",
+    "level": "C1"
+  },
+  {
+    "eng": "infamous",
+    "tr": "kötü ünlü",
+    "level": "C1"
+  },
+  {
+    "eng": "infer",
+    "tr": "çıkarım yapmak",
+    "level": "C1"
+  },
+  {
+    "eng": "inherent",
+    "tr": "doğasında olan",
+    "level": "C1"
+  },
+  {
+    "eng": "innate",
+    "tr": "doğuştan gelen",
+    "level": "C1"
+  },
+  {
+    "eng": "insinuate",
+    "tr": "ima etmek",
+    "level": "C1"
+  },
+  {
+    "eng": "insolent",
+    "tr": "küstah",
+    "level": "C1"
+  },
+  {
+    "eng": "insurgent",
+    "tr": "isyancı",
+    "level": "C1"
+  },
+  {
+    "eng": "integral",
+    "tr": "ayrılmaz",
+    "level": "C1"
+  },
+  {
+    "eng": "integrity",
+    "tr": "dürüstlük",
+    "level": "C1"
+  },
+  {
+    "eng": "intermittent",
+    "tr": "aralıklı",
+    "level": "C1"
+  },
+  {
+    "eng": "intrepid",
+    "tr": "cesur",
+    "level": "C1"
+  },
+  {
+    "eng": "intrinsic",
+    "tr": "içsel",
+    "level": "C1"
+  },
+  {
+    "eng": "invoke",
+    "tr": "çağırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "irascible",
+    "tr": "sinirli",
+    "level": "C1"
+  },
+  {
+    "eng": "irrevocable",
+    "tr": "geri alınamaz",
+    "level": "C1"
+  },
+  {
+    "eng": "jeopardise",
+    "tr": "tehlikeye atmak",
+    "level": "C1"
+  },
+  {
+    "eng": "jeopardize",
+    "tr": "tehlikeye atmak",
+    "level": "C1"
+  },
+  {
+    "eng": "jocular",
+    "tr": "şakacı",
+    "level": "C1"
+  },
+  {
+    "eng": "judicious",
+    "tr": "akıllı",
+    "level": "C1"
+  },
+  {
+    "eng": "laconic",
+    "tr": "az sözlü",
+    "level": "C1"
+  },
+  {
+    "eng": "laden",
+    "tr": "yüklü",
+    "level": "C1"
+  },
+  {
+    "eng": "lamentable",
+    "tr": "üzücü",
+    "level": "C1"
+  },
+  {
+    "eng": "languid",
+    "tr": "yorgun",
+    "level": "C1"
+  },
+  {
+    "eng": "laudable",
+    "tr": "övgüye değer",
+    "level": "C1"
+  },
+  {
+    "eng": "legitimate",
+    "tr": "meşru",
+    "level": "C1"
+  },
+  {
+    "eng": "lethargic",
+    "tr": "uyuşuk",
+    "level": "C1"
+  },
+  {
+    "eng": "leverage",
+    "tr": "kaldıraç etkisi",
+    "level": "C1"
+  },
+  {
+    "eng": "liable",
+    "tr": "sorumlu",
+    "level": "C1"
+  },
+  {
+    "eng": "loquacious",
+    "tr": "geveze",
+    "level": "C1"
+  },
+  {
+    "eng": "lucid",
+    "tr": "berrak",
+    "level": "C1"
+  },
+  {
+    "eng": "lugubrious",
+    "tr": "kasvetli",
+    "level": "C1"
+  },
+  {
+    "eng": "magnanimous",
+    "tr": "cömert",
+    "level": "C1"
+  },
+  {
+    "eng": "magnitude",
+    "tr": "büyüklük",
+    "level": "C1"
+  },
+  {
+    "eng": "malevolent",
+    "tr": "kötü niyetli",
+    "level": "C1"
+  },
+  {
+    "eng": "malleable",
+    "tr": "esnek",
+    "level": "C1"
+  },
+  {
+    "eng": "manifestation",
+    "tr": "tezahür",
+    "level": "C1"
+  },
+  {
+    "eng": "marginalise",
+    "tr": "dışlamak",
+    "level": "C1"
+  },
+  {
+    "eng": "mendacious",
+    "tr": "yalancı",
+    "level": "C1"
+  },
+  {
+    "eng": "mercurial",
+    "tr": "değişken",
+    "level": "C1"
+  },
+  {
+    "eng": "meticulous",
+    "tr": "titiz",
+    "level": "C1"
+  },
+  {
+    "eng": "misanthropic",
+    "tr": "insan düşmanı",
+    "level": "C1"
+  },
+  {
+    "eng": "mitigate",
+    "tr": "hafifletmek",
+    "level": "C1"
+  },
+  {
+    "eng": "morose",
+    "tr": "huysuz",
+    "level": "C1"
+  },
+  {
+    "eng": "mundane",
+    "tr": "sıradan",
+    "level": "C1"
+  },
+  {
+    "eng": "nebulous",
+    "tr": "belirsiz",
+    "level": "C1"
+  },
+  {
+    "eng": "nefarious",
+    "tr": "kötü niyetli",
+    "level": "C1"
+  },
+  {
+    "eng": "negligible",
+    "tr": "ihmal edilebilir",
+    "level": "C1"
+  },
+  {
+    "eng": "nihilistic",
+    "tr": "nihilistik",
+    "level": "C1"
+  },
+  {
+    "eng": "nonchalant",
+    "tr": "umursamaz",
+    "level": "C1"
+  },
+  {
+    "eng": "notorious",
+    "tr": "kötü şöhretli",
+    "level": "C1"
+  },
+  {
+    "eng": "nuance",
+    "tr": "nüans",
+    "level": "C1"
+  },
+  {
+    "eng": "nuanced",
+    "tr": "nüanslı",
+    "level": "C1"
+  },
+  {
+    "eng": "obdurate",
+    "tr": "inatçı",
+    "level": "C1"
+  },
+  {
+    "eng": "obsequious",
+    "tr": "yaltakçı",
+    "level": "C1"
+  },
+  {
+    "eng": "obsolete",
+    "tr": "eski",
+    "level": "C1"
+  },
+  {
+    "eng": "obstinate",
+    "tr": "inatçı",
+    "level": "C1"
+  },
+  {
+    "eng": "obstruct",
+    "tr": "engellemek",
+    "level": "C1"
+  },
+  {
+    "eng": "obtuse",
+    "tr": "anlayışsız",
+    "level": "C1"
+  },
+  {
+    "eng": "ominous",
+    "tr": "uğursuz",
+    "level": "C1"
+  },
+  {
+    "eng": "omit",
+    "tr": "atlamak",
+    "level": "C1"
+  },
+  {
+    "eng": "omnipotent",
+    "tr": "her şeye kadir",
+    "level": "C1"
+  },
+  {
+    "eng": "onerous",
+    "tr": "ağır",
+    "level": "C1"
+  },
+  {
+    "eng": "opaque",
+    "tr": "geçirimsiz",
+    "level": "C1"
+  },
+  {
+    "eng": "optimise",
+    "tr": "optimize etmek",
+    "level": "C1"
+  },
+  {
+    "eng": "ostentatious",
+    "tr": "gösterişli",
+    "level": "C1"
+  },
+  {
+    "eng": "ostracise",
+    "tr": "dışlamak",
+    "level": "C1"
+  },
+  {
+    "eng": "ostracize",
+    "tr": "dışlamak",
+    "level": "C1"
+  },
+  {
+    "eng": "outweigh",
+    "tr": "ağır basmak",
+    "level": "C1"
+  },
+  {
+    "eng": "palpable",
+    "tr": "belirgin",
+    "level": "C1"
+  },
+  {
+    "eng": "paradigm",
+    "tr": "paradigma",
+    "level": "C1"
+  },
+  {
+    "eng": "paradox",
+    "tr": "çelişki",
+    "level": "C1"
+  },
+  {
+    "eng": "paramount",
+    "tr": "son derece önemli",
+    "level": "C1"
+  },
+  {
+    "eng": "parochial",
+    "tr": "dar görüşlü",
+    "level": "C1"
+  },
+  {
+    "eng": "partisan",
+    "tr": "taraflı",
+    "level": "C1"
+  },
+  {
+    "eng": "patronizing",
+    "tr": "küçümseyici",
+    "level": "C1"
+  },
+  {
+    "eng": "pedantic",
+    "tr": "bilgiçlik taslayan",
+    "level": "C1"
+  },
+  {
+    "eng": "pejorative",
+    "tr": "olumsuz anlam",
+    "level": "C1"
+  },
+  {
+    "eng": "penchant",
+    "tr": "eğilim",
+    "level": "C1"
+  },
+  {
+    "eng": "permeate",
+    "tr": "nüfuz etmek",
+    "level": "C1"
+  },
+  {
+    "eng": "pernicious",
+    "tr": "zararlı",
+    "level": "C1"
+  },
+  {
+    "eng": "perpetrate",
+    "tr": "işlemek",
+    "level": "C1"
+  },
+  {
+    "eng": "perpetuate",
+    "tr": "sürdürmek",
+    "level": "C1"
+  },
+  {
+    "eng": "persist",
+    "tr": "ısrar etmek",
+    "level": "C1"
+  },
+  {
+    "eng": "petulant",
+    "tr": "huysuz",
+    "level": "C1"
+  },
+  {
+    "eng": "placate",
+    "tr": "yatıştırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "platitude",
+    "tr": "bayağı söz",
+    "level": "C1"
+  },
+  {
+    "eng": "plausible",
+    "tr": "makul",
+    "level": "C1"
+  },
+  {
+    "eng": "pompous",
+    "tr": "gösteriş meraklısı",
+    "level": "C1"
+  },
+  {
+    "eng": "portentous",
+    "tr": "görkemli",
+    "level": "C1"
+  },
+  {
+    "eng": "pragmatic",
+    "tr": "pragmatik",
+    "level": "C1"
+  },
+  {
+    "eng": "precarious",
+    "tr": "güvensiz",
+    "level": "C1"
+  },
+  {
+    "eng": "precede",
+    "tr": "önce gelmek",
+    "level": "C1"
+  },
+  {
+    "eng": "precocious",
+    "tr": "erken olgunlaşmış",
+    "level": "C1"
+  },
+  {
+    "eng": "predominant",
+    "tr": "baskın",
+    "level": "C1"
+  },
+  {
+    "eng": "presumptuous",
+    "tr": "küstah",
+    "level": "C1"
+  },
+  {
+    "eng": "pretentious",
+    "tr": "gösterişli",
+    "level": "C1"
+  },
+  {
+    "eng": "prevalent",
+    "tr": "yaygın",
+    "level": "C1"
+  },
+  {
+    "eng": "proclivity",
+    "tr": "eğilim",
+    "level": "C1"
+  },
+  {
+    "eng": "proficient",
+    "tr": "yetkin",
+    "level": "C1"
+  },
+  {
+    "eng": "profligate",
+    "tr": "savurgan",
+    "level": "C1"
+  },
+  {
+    "eng": "profound",
+    "tr": "derin/köklü",
+    "level": "C1"
+  },
+  {
+    "eng": "proliferate",
+    "tr": "çoğalmak",
+    "level": "C1"
+  },
+  {
+    "eng": "prone",
+    "tr": "eğilimli",
+    "level": "C1"
+  },
+  {
+    "eng": "propagate",
+    "tr": "yaymak",
+    "level": "C1"
+  },
+  {
+    "eng": "propensity",
+    "tr": "eğilim",
+    "level": "C1"
+  },
+  {
+    "eng": "propitious",
+    "tr": "elverişli",
+    "level": "C1"
+  },
+  {
+    "eng": "proximity",
+    "tr": "yakınlık",
+    "level": "C1"
+  },
+  {
+    "eng": "prudent",
+    "tr": "ihtiyatlı",
+    "level": "C1"
+  },
+  {
+    "eng": "pugnacious",
+    "tr": "kavgacı",
+    "level": "C1"
+  },
+  {
+    "eng": "querulous",
+    "tr": "şikayetçi",
+    "level": "C1"
+  },
+  {
+    "eng": "radical",
+    "tr": "radikal",
+    "level": "C1"
+  },
+  {
+    "eng": "rationale",
+    "tr": "gerekçe",
+    "level": "C1"
+  },
+  {
+    "eng": "recalcitrant",
+    "tr": "inatçı",
+    "level": "C1"
+  },
+  {
+    "eng": "reciprocal",
+    "tr": "karşılıklı",
+    "level": "C1"
+  },
+  {
+    "eng": "reclusive",
+    "tr": "münzevi",
+    "level": "C1"
+  },
+  {
+    "eng": "reconcile",
+    "tr": "uzlaştırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "rectify",
+    "tr": "düzeltmek",
+    "level": "C1"
+  },
+  {
+    "eng": "redundant",
+    "tr": "gereksiz/fazla",
+    "level": "C1"
+  },
+  {
+    "eng": "refute",
+    "tr": "çürütmek",
+    "level": "C1"
+  },
+  {
+    "eng": "relentless",
+    "tr": "amansız",
+    "level": "C1"
+  },
+  {
+    "eng": "relinquish",
+    "tr": "bırakmak",
+    "level": "C1"
+  },
+  {
+    "eng": "remorse",
+    "tr": "pişmanlık",
+    "level": "C1"
+  },
+  {
+    "eng": "resilient",
+    "tr": "dayanıklı",
+    "level": "C1"
+  },
+  {
+    "eng": "retaliate",
+    "tr": "misilleme yapmak",
+    "level": "C1"
+  },
+  {
+    "eng": "reticent",
+    "tr": "sessiz",
+    "level": "C1"
+  },
+  {
+    "eng": "rhetoric",
+    "tr": "retorik",
+    "level": "C1"
+  },
+  {
+    "eng": "rigorous",
+    "tr": "titiz",
+    "level": "C1"
+  },
+  {
+    "eng": "sanctimonious",
+    "tr": "sofu görünümlü",
+    "level": "C1"
+  },
+  {
+    "eng": "sardonic",
+    "tr": "alaycı",
+    "level": "C1"
+  },
+  {
+    "eng": "scrupulous",
+    "tr": "vicdanlı",
+    "level": "C1"
+  },
+  {
+    "eng": "scrutinise",
+    "tr": "incelemek",
+    "level": "C1"
+  },
+  {
+    "eng": "scrutinize",
+    "tr": "incelemek",
+    "level": "C1"
+  },
+  {
+    "eng": "serendipity",
+    "tr": "şans eseri keşif",
+    "level": "C1"
+  },
+  {
+    "eng": "skeptical",
+    "tr": "şüpheci",
+    "level": "C1"
+  },
+  {
+    "eng": "sophisticated",
+    "tr": "karmaşık/gelişmiş",
+    "level": "C1"
+  },
+  {
+    "eng": "sovereignty",
+    "tr": "egemenlik",
+    "level": "C1"
+  },
+  {
+    "eng": "speculation",
+    "tr": "spekülasyon",
+    "level": "C1"
+  },
+  {
+    "eng": "spontaneous",
+    "tr": "kendiliğinden",
+    "level": "C1"
+  },
+  {
+    "eng": "spurious",
+    "tr": "sahte",
+    "level": "C1"
+  },
+  {
+    "eng": "stagnant",
+    "tr": "durgun",
+    "level": "C1"
+  },
+  {
+    "eng": "stifle",
+    "tr": "bastırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "stipulate",
+    "tr": "şart koşmak",
+    "level": "C1"
+  },
+  {
+    "eng": "subjugate",
+    "tr": "boyun eğdirmek",
+    "level": "C1"
+  },
+  {
+    "eng": "subordinate",
+    "tr": "ast/bağımlı",
+    "level": "C1"
+  },
+  {
+    "eng": "substantial",
+    "tr": "önemli miktarda",
+    "level": "C1"
+  },
+  {
+    "eng": "subtle",
+    "tr": "ince/nüanslı",
+    "level": "C1"
+  },
+  {
+    "eng": "subvert",
+    "tr": "yıkmak",
+    "level": "C1"
+  },
+  {
+    "eng": "superficial",
+    "tr": "yüzeysel",
+    "level": "C1"
+  },
+  {
+    "eng": "suppress",
+    "tr": "bastırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "susceptible",
+    "tr": "duyarlı",
+    "level": "C1"
+  },
+  {
+    "eng": "sycophant",
+    "tr": "yaltakçı",
+    "level": "C1"
+  },
+  {
+    "eng": "tacit",
+    "tr": "zımni",
+    "level": "C1"
+  },
+  {
+    "eng": "taciturn",
+    "tr": "az konuşan",
+    "level": "C1"
+  },
+  {
+    "eng": "tangible",
+    "tr": "somut",
+    "level": "C1"
+  },
+  {
+    "eng": "tenacious",
+    "tr": "inatçı",
+    "level": "C1"
+  },
+  {
+    "eng": "tentative",
+    "tr": "geçici",
+    "level": "C1"
+  },
+  {
+    "eng": "tenuous",
+    "tr": "zayıf",
+    "level": "C1"
+  },
+  {
+    "eng": "terminate",
+    "tr": "sonlandırmak",
+    "level": "C1"
+  },
+  {
+    "eng": "terse",
+    "tr": "kısa ve öz",
+    "level": "C1"
+  },
+  {
+    "eng": "timorous",
+    "tr": "korkak",
+    "level": "C1"
+  },
+  {
+    "eng": "torpid",
+    "tr": "uyuşuk",
+    "level": "C1"
+  },
+  {
+    "eng": "transparent",
+    "tr": "şeffaf",
+    "level": "C1"
+  },
+  {
+    "eng": "truculent",
+    "tr": "saldırgan",
+    "level": "C1"
+  },
+  {
+    "eng": "turbulent",
+    "tr": "çalkantılı",
+    "level": "C1"
+  },
+  {
+    "eng": "tyrannical",
+    "tr": "zalim",
+    "level": "C1"
+  },
+  {
+    "eng": "ubiquitous",
+    "tr": "her yerde olan",
+    "level": "C1"
+  },
+  {
+    "eng": "unanimous",
+    "tr": "oybirliğiyle",
+    "level": "C1"
+  },
+  {
+    "eng": "uncanny",
+    "tr": "ürkütücü",
+    "level": "C1"
+  },
+  {
+    "eng": "unctuous",
+    "tr": "yağcı",
+    "level": "C1"
+  },
+  {
+    "eng": "undermine",
+    "tr": "baltalamak",
+    "level": "C1"
+  },
+  {
+    "eng": "unprecedented",
+    "tr": "benzersiz",
+    "level": "C1"
+  },
+  {
+    "eng": "vacuous",
+    "tr": "boş",
+    "level": "C1"
+  },
+  {
+    "eng": "validate",
+    "tr": "doğrulamak",
+    "level": "C1"
+  },
+  {
+    "eng": "vehement",
+    "tr": "şiddetli",
+    "level": "C1"
+  },
+  {
+    "eng": "venerable",
+    "tr": "saygın",
+    "level": "C1"
+  },
+  {
+    "eng": "venerate",
+    "tr": "saygı göstermek",
+    "level": "C1"
+  },
+  {
+    "eng": "verbose",
+    "tr": "gereksiz uzun",
+    "level": "C1"
+  },
+  {
+    "eng": "versatile",
+    "tr": "çok yönlü",
+    "level": "C1"
+  },
+  {
+    "eng": "viable",
+    "tr": "uygulanabilir",
+    "level": "C1"
+  },
+  {
+    "eng": "vindicate",
+    "tr": "haklı çıkarmak",
+    "level": "C1"
+  },
+  {
+    "eng": "virtually",
+    "tr": "neredeyse",
+    "level": "C1"
+  },
+  {
+    "eng": "vociferous",
+    "tr": "gürültücü",
+    "level": "C1"
+  },
+  {
+    "eng": "volatile",
+    "tr": "değişken",
+    "level": "C1"
+  },
+  {
+    "eng": "vulnerable",
+    "tr": "savunmasız",
+    "level": "C1"
+  },
+  {
+    "eng": "wane",
+    "tr": "azalmak",
+    "level": "C1"
+  },
+  {
+    "eng": "wary",
+    "tr": "dikkatli",
+    "level": "C1"
+  },
+  {
+    "eng": "whimsical",
+    "tr": "kaprisli",
+    "level": "C1"
+  },
+  {
+    "eng": "wistful",
+    "tr": "hüzünlü",
+    "level": "C1"
+  },
+  {
+    "eng": "withstand",
+    "tr": "dayanmak",
+    "level": "C1"
+  },
+  {
+    "eng": "zealot",
+    "tr": "aşırı tutucu",
+    "level": "C1"
+  },
+  {
+    "eng": "zealous",
+    "tr": "gayretli",
+    "level": "C1"
+  },
+  {
+    "eng": "abstruse",
+    "tr": "anlaşılması güç",
+    "level": "C2"
+  },
+  {
+    "eng": "acumen",
+    "tr": "keskin zeka",
+    "level": "C2"
+  },
+  {
+    "eng": "adroit",
+    "tr": "becerikli",
+    "level": "C2"
+  },
+  {
+    "eng": "aloof",
+    "tr": "mesafeli",
+    "level": "C2"
+  },
+  {
+    "eng": "altruism",
+    "tr": "özgecilik",
+    "level": "C2"
+  },
+  {
+    "eng": "amicable",
+    "tr": "dostane",
+    "level": "C2"
+  },
+  {
+    "eng": "antithesis",
+    "tr": "antitez",
+    "level": "C2"
+  },
+  {
+    "eng": "aphorism",
+    "tr": "özdeyiş",
+    "level": "C2"
+  },
+  {
+    "eng": "aplomb",
+    "tr": "özgüven",
+    "level": "C2"
+  },
+  {
+    "eng": "ardent",
+    "tr": "ateşli",
+    "level": "C2"
+  },
+  {
+    "eng": "ascetic",
+    "tr": "zahit",
+    "level": "C2"
+  },
+  {
+    "eng": "auspicious",
+    "tr": "uğurlu",
+    "level": "C2"
+  },
+  {
+    "eng": "avarice",
+    "tr": "açgözlülük",
+    "level": "C2"
+  },
+  {
+    "eng": "avid",
+    "tr": "hevesli",
+    "level": "C2"
+  },
+  {
+    "eng": "beguile",
+    "tr": "aldatmak",
+    "level": "C2"
+  },
+  {
+    "eng": "belittle",
+    "tr": "küçümsemek",
+    "level": "C2"
+  },
+  {
+    "eng": "bleak",
+    "tr": "kasvetli",
+    "level": "C2"
+  },
+  {
+    "eng": "brazen",
+    "tr": "utanmaz",
+    "level": "C2"
+  },
+  {
+    "eng": "burgeon",
+    "tr": "büyümek",
+    "level": "C2"
+  },
+  {
+    "eng": "cajole",
+    "tr": "tatlı dille ikna etmek",
+    "level": "C2"
+  },
+  {
+    "eng": "candour",
+    "tr": "açık sözlülük",
+    "level": "C2"
+  },
+  {
+    "eng": "catharsis",
+    "tr": "katarsis",
+    "level": "C2"
+  },
+  {
+    "eng": "cavalier",
+    "tr": "kayıtsız",
+    "level": "C2"
+  },
+  {
+    "eng": "charlatan",
+    "tr": "şarlatan",
+    "level": "C2"
+  },
+  {
+    "eng": "coercion",
+    "tr": "zorlama",
+    "level": "C2"
+  },
+  {
+    "eng": "condone",
+    "tr": "görmezden gelmek",
+    "level": "C2"
+  },
+  {
+    "eng": "consternation",
+    "tr": "dehşet",
+    "level": "C2"
+  },
+  {
+    "eng": "contemptuous",
+    "tr": "küçümseyici",
+    "level": "C2"
+  },
+  {
+    "eng": "contrite",
+    "tr": "pişman",
+    "level": "C2"
+  },
+  {
+    "eng": "copious",
+    "tr": "bol",
+    "level": "C2"
+  },
+  {
+    "eng": "credulous",
+    "tr": "saf",
+    "level": "C2"
+  },
+  {
+    "eng": "cursory",
+    "tr": "yüzeysel",
+    "level": "C2"
+  },
+  {
+    "eng": "dauntless",
+    "tr": "yılmaz",
+    "level": "C2"
+  },
+  {
+    "eng": "decorum",
+    "tr": "terbiye",
+    "level": "C2"
+  },
+  {
+    "eng": "deleterious",
+    "tr": "zararlı",
+    "level": "C2"
+  },
+  {
+    "eng": "delude",
+    "tr": "kandırmak",
+    "level": "C2"
+  },
+  {
+    "eng": "delusion",
+    "tr": "yanılsama",
+    "level": "C2"
+  },
+  {
+    "eng": "desultory",
+    "tr": "düzensiz",
+    "level": "C2"
+  },
+  {
+    "eng": "diatribe",
+    "tr": "sert eleştiri",
+    "level": "C2"
+  },
+  {
+    "eng": "disdain",
+    "tr": "küçümseme",
+    "level": "C2"
+  },
+  {
+    "eng": "dismal",
+    "tr": "kasvetli",
+    "level": "C2"
+  },
+  {
+    "eng": "dissemble",
+    "tr": "gizlemek",
+    "level": "C2"
+  },
+  {
+    "eng": "docile",
+    "tr": "uysal",
+    "level": "C2"
+  },
+  {
+    "eng": "doleful",
+    "tr": "kederli",
+    "level": "C2"
+  },
+  {
+    "eng": "dormant",
+    "tr": "uyuyan",
+    "level": "C2"
+  },
+  {
+    "eng": "eerie",
+    "tr": "ürkütücü",
+    "level": "C2"
+  },
+  {
+    "eng": "eminent",
+    "tr": "tanınmış",
+    "level": "C2"
+  },
+  {
+    "eng": "enigma",
+    "tr": "bulmaca",
+    "level": "C2"
+  },
+  {
+    "eng": "ennui",
+    "tr": "can sıkıntısı",
+    "level": "C2"
+  },
+  {
+    "eng": "equanimity",
+    "tr": "sükunet",
+    "level": "C2"
+  },
+  {
+    "eng": "extol",
+    "tr": "övmek",
+    "level": "C2"
+  },
+  {
+    "eng": "fabricate",
+    "tr": "uydurmak",
+    "level": "C2"
+  },
+  {
+    "eng": "fickle",
+    "tr": "değişken",
+    "level": "C2"
+  },
+  {
+    "eng": "flagrant",
+    "tr": "açık",
+    "level": "C2"
+  },
+  {
+    "eng": "flippant",
+    "tr": "saygısız",
+    "level": "C2"
+  },
+  {
+    "eng": "forbearance",
+    "tr": "sabır",
+    "level": "C2"
+  },
+  {
+    "eng": "fortuitous",
+    "tr": "rastlantısal",
+    "level": "C2"
+  },
+  {
+    "eng": "frugality",
+    "tr": "tuttumluluk",
+    "level": "C2"
+  },
+  {
+    "eng": "gallant",
+    "tr": "yiğit",
+    "level": "C2"
+  },
+  {
+    "eng": "garner",
+    "tr": "toplamak",
+    "level": "C2"
+  },
+  {
+    "eng": "gaunt",
+    "tr": "sıska",
+    "level": "C2"
+  },
+  {
+    "eng": "glib",
+    "tr": "dilli",
+    "level": "C2"
+  },
+  {
+    "eng": "gratify",
+    "tr": "memnun etmek",
+    "level": "C2"
+  },
+  {
+    "eng": "guile",
+    "tr": "kurnazlık",
+    "level": "C2"
+  },
+  {
+    "eng": "gusto",
+    "tr": "heves",
+    "level": "C2"
+  },
+  {
+    "eng": "hackneyed",
+    "tr": "bayat",
+    "level": "C2"
+  },
+  {
+    "eng": "haughty",
+    "tr": "kibirli",
+    "level": "C2"
+  },
+  {
+    "eng": "heinous",
+    "tr": "iğrenç",
+    "level": "C2"
+  },
+  {
+    "eng": "idiosyncrasy",
+    "tr": "kişisel özellik",
+    "level": "C2"
+  },
+  {
+    "eng": "immutable",
+    "tr": "değişmez",
+    "level": "C2"
+  },
+  {
+    "eng": "impasse",
+    "tr": "çıkmaz",
+    "level": "C2"
+  },
+  {
+    "eng": "imperious",
+    "tr": "buyurgan",
+    "level": "C2"
+  },
+  {
+    "eng": "implacable",
+    "tr": "yatıştırılamaz",
+    "level": "C2"
+  },
+  {
+    "eng": "impunity",
+    "tr": "cezasızlık",
+    "level": "C2"
+  },
+  {
+    "eng": "indulgent",
+    "tr": "hoşgörülü",
+    "level": "C2"
+  },
+  {
+    "eng": "inexorable",
+    "tr": "amansız",
+    "level": "C2"
+  },
+  {
+    "eng": "iniquity",
+    "tr": "haksızlık",
+    "level": "C2"
+  },
+  {
+    "eng": "insidious",
+    "tr": "sinsi",
+    "level": "C2"
+  },
+  {
+    "eng": "irascibility",
+    "tr": "çabuk öfkelenme",
+    "level": "C2"
+  },
+  {
+    "eng": "jubilant",
+    "tr": "sevinçli",
+    "level": "C2"
+  },
+  {
+    "eng": "laud",
+    "tr": "övmek",
+    "level": "C2"
+  },
+  {
+    "eng": "lavish",
+    "tr": "savurgan",
+    "level": "C2"
+  },
+  {
+    "eng": "levity",
+    "tr": "hafiflik",
+    "level": "C2"
+  },
+  {
+    "eng": "lurid",
+    "tr": "ürkütücü",
+    "level": "C2"
+  },
+  {
+    "eng": "machination",
+    "tr": "entrika",
+    "level": "C2"
+  },
+  {
+    "eng": "malice",
+    "tr": "kötü niyet",
+    "level": "C2"
+  },
+  {
+    "eng": "malicious",
+    "tr": "kötü niyetli",
+    "level": "C2"
+  },
+  {
+    "eng": "maudlin",
+    "tr": "aşırı duygusal",
+    "level": "C2"
+  },
+  {
+    "eng": "melancholy",
+    "tr": "melankoli",
+    "level": "C2"
+  },
+  {
+    "eng": "mendacity",
+    "tr": "yalancılık",
+    "level": "C2"
+  },
+  {
+    "eng": "mercenary",
+    "tr": "paralı asker",
+    "level": "C2"
+  },
+  {
+    "eng": "munificent",
+    "tr": "cömert",
+    "level": "C2"
+  },
+  {
+    "eng": "narcissistic",
+    "tr": "narsisist",
+    "level": "C2"
+  },
+  {
+    "eng": "noxious",
+    "tr": "zararlı",
+    "level": "C2"
+  },
+  {
+    "eng": "nullify",
+    "tr": "geçersiz kılmak",
+    "level": "C2"
+  },
+  {
+    "eng": "oblivious",
+    "tr": "farkında olmayan",
+    "level": "C2"
+  },
+  {
+    "eng": "odious",
+    "tr": "iğrenç",
+    "level": "C2"
+  },
+  {
+    "eng": "opprobrium",
+    "tr": "rezalet",
+    "level": "C2"
+  },
+  {
+    "eng": "ostensible",
+    "tr": "görünürde",
+    "level": "C2"
+  },
+  {
+    "eng": "overwrought",
+    "tr": "aşırı sinirli",
+    "level": "C2"
+  },
+  {
+    "eng": "palliate",
+    "tr": "hafifletmek",
+    "level": "C2"
+  },
+  {
+    "eng": "paltry",
+    "tr": "önemsiz",
+    "level": "C2"
+  },
+  {
+    "eng": "paranoid",
+    "tr": "paranoyak",
+    "level": "C2"
+  },
+  {
+    "eng": "pariah",
+    "tr": "dışlanan",
+    "level": "C2"
+  },
+  {
+    "eng": "penitent",
+    "tr": "tövbekar",
+    "level": "C2"
+  },
+  {
+    "eng": "plethora",
+    "tr": "bolluk",
+    "level": "C2"
+  },
+  {
+    "eng": "poignant",
+    "tr": "dokunaklı",
+    "level": "C2"
+  },
+  {
+    "eng": "prodigal",
+    "tr": "savurgan",
+    "level": "C2"
+  },
+  {
+    "eng": "prodigious",
+    "tr": "olağanüstü",
+    "level": "C2"
+  },
+  {
+    "eng": "prolific",
+    "tr": "verimli",
+    "level": "C2"
+  },
+  {
+    "eng": "provocative",
+    "tr": "kışkırtıcı",
+    "level": "C2"
+  },
+  {
+    "eng": "quandary",
+    "tr": "ikilem",
+    "level": "C2"
+  },
+  {
+    "eng": "rapacious",
+    "tr": "açgözlü",
+    "level": "C2"
+  },
+  {
+    "eng": "raucous",
+    "tr": "gürültülü",
+    "level": "C2"
+  },
+  {
+    "eng": "reckless",
+    "tr": "dikkatsiz",
+    "level": "C2"
+  },
+  {
+    "eng": "relentless",
+    "tr": "amansız",
+    "level": "C2"
+  },
+  {
+    "eng": "reprehensible",
+    "tr": "kınanacak",
+    "level": "C2"
+  },
+  {
+    "eng": "resentment",
+    "tr": "kırgınlık",
+    "level": "C2"
+  },
+  {
+    "eng": "resolute",
+    "tr": "kararlı",
+    "level": "C2"
+  },
+  {
+    "eng": "ruthless",
+    "tr": "acımasız",
+    "level": "C2"
+  },
+  {
+    "eng": "sagacious",
+    "tr": "bilge",
+    "level": "C2"
+  },
+  {
+    "eng": "sanguine",
+    "tr": "iyimser",
+    "level": "C2"
+  },
+  {
+    "eng": "satire",
+    "tr": "yergi",
+    "level": "C2"
+  },
+  {
+    "eng": "scathing",
+    "tr": "yakıcı",
+    "level": "C2"
+  },
+  {
+    "eng": "sceptical",
+    "tr": "şüpheci",
+    "level": "C2"
+  },
+  {
+    "eng": "sinister",
+    "tr": "uğursuz",
+    "level": "C2"
+  },
+  {
+    "eng": "slander",
+    "tr": "iftira",
+    "level": "C2"
+  },
+  {
+    "eng": "smug",
+    "tr": "kendini beğenmiş",
+    "level": "C2"
+  },
+  {
+    "eng": "solace",
+    "tr": "teselli",
+    "level": "C2"
+  },
+  {
+    "eng": "sophistry",
+    "tr": "safsata",
+    "level": "C2"
+  },
+  {
+    "eng": "spiteful",
+    "tr": "kinci",
+    "level": "C2"
+  },
+  {
+    "eng": "squander",
+    "tr": "israf etmek",
+    "level": "C2"
+  },
+  {
+    "eng": "stern",
+    "tr": "sert",
+    "level": "C2"
+  },
+  {
+    "eng": "stigmatise",
+    "tr": "damgalamak",
+    "level": "C2"
+  },
+  {
+    "eng": "stoic",
+    "tr": "stoacı",
+    "level": "C2"
+  },
+  {
+    "eng": "strife",
+    "tr": "çekişme",
+    "level": "C2"
+  },
+  {
+    "eng": "suave",
+    "tr": "zarif",
+    "level": "C2"
+  },
+  {
+    "eng": "sullen",
+    "tr": "somurtkan",
+    "level": "C2"
+  },
+  {
+    "eng": "sycophancy",
+    "tr": "yaltaklık",
+    "level": "C2"
+  },
+  {
+    "eng": "temerity",
+    "tr": "cüret",
+    "level": "C2"
+  },
+  {
+    "eng": "tirade",
+    "tr": "uzun sövgü",
+    "level": "C2"
+  },
+  {
+    "eng": "tortuous",
+    "tr": "dolambaçlı",
+    "level": "C2"
+  },
+  {
+    "eng": "transgress",
+    "tr": "sınır aşmak",
+    "level": "C2"
+  },
+  {
+    "eng": "trepidation",
+    "tr": "korku",
+    "level": "C2"
+  },
+  {
+    "eng": "tribulation",
+    "tr": "sıkıntı",
+    "level": "C2"
+  },
+  {
+    "eng": "trivial",
+    "tr": "önemsiz",
+    "level": "C2"
+  },
+  {
+    "eng": "tumultuous",
+    "tr": "gürültülü",
+    "level": "C2"
+  },
+  {
+    "eng": "tyranny",
+    "tr": "tiranlık",
+    "level": "C2"
+  },
+  {
+    "eng": "umbrage",
+    "tr": "gücenme",
+    "level": "C2"
+  },
+  {
+    "eng": "unruly",
+    "tr": "başına buyruk",
+    "level": "C2"
+  },
+  {
+    "eng": "usurp",
+    "tr": "gasp etmek",
+    "level": "C2"
+  },
+  {
+    "eng": "vacillate",
+    "tr": "kararsız kalmak",
+    "level": "C2"
+  },
+  {
+    "eng": "venomous",
+    "tr": "zehirli",
+    "level": "C2"
+  },
+  {
+    "eng": "vicarious",
+    "tr": "dolaylı",
+    "level": "C2"
+  },
+  {
+    "eng": "vilify",
+    "tr": "kötülemek",
+    "level": "C2"
+  },
+  {
+    "eng": "vindictive",
+    "tr": "öç almaya meyilli",
+    "level": "C2"
+  },
+  {
+    "eng": "vitriolic",
+    "tr": "yakıcı",
+    "level": "C2"
+  },
+  {
+    "eng": "wanton",
+    "tr": "keyfi",
+    "level": "C2"
+  },
+  {
+    "eng": "winsome",
+    "tr": "sevimli",
+    "level": "C2"
+  },
+  {
+    "eng": "xenophobia",
+    "tr": "yabancı düşmanlığı",
+    "level": "C2"
+  },
+  {
+    "eng": "yearn",
+    "tr": "özlemek",
+    "level": "C2"
+  },
+  {
+    "eng": "zeal",
+    "tr": "gayret",
+    "level": "C2"
+  },
+  {
+    "eng": "zealotry",
+    "tr": "fanatizm",
+    "level": "C2"
+  }
+]
